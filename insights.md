@@ -17,7 +17,7 @@ Diubah oleh tugas evaluasi berdasarkan data; dibaca tugas produksi. Batas keras:
 - slots_prioritas: 19:00, 16:00, 13:00, 22:00, 10:00
 - maks_per_hari: 5 (ramp-up: min(maks_per_hari, 2 + hari sejak 2026-12-02))
 - campuran_seri: 60% SALAH KAPRAH, 40% KAMUS JAKSEL
-- tes_aktif: belum ada
+- tes_aktif: DURASI (mulai 2026-12-03). Kontrol = 4 scene (hook → yang benar → contoh → kuis/CTA, ±13–18 detik). Varian "pendek" = 3 scene, ±8–11 detik: scene 1 hook + jawaban benar langsung terlihat di layar yang sama (kalimat salah merah di atas, kalimat benar hijau di bawah), scene 2 satu contoh, scene 3 kuis/CTA singkat. Buat kira-kira separuh video tiap hari sebagai varian "pendek" (catat "varian: pendek" di topics.md). Evaluasi setelah ≥ 6 video per kelompok, metrik utama: retensi kasar (avg view duration / durasi) dan saves+shares per 100 views.
 
 ## Patokan
 - Stayed to watch: < 40% buruk, 40–60% lumayan, > 60% bagus, > 70% sangat bagus.
@@ -25,6 +25,11 @@ Diubah oleh tugas evaluasi berdasarkan data; dibaca tugas produksi. Batas keras:
 - Subscriber per 1.000 views: < 1 rendah, 1–5 normal, > 5 bagus.
 
 ## Log evaluasi
+
+### 2026-12-02 21:20 (sumber: screenshot Instagram Insights dari Kev, ±4 jam setelah tayang)
+- Instagram Reel #01 (versi baru, 18 detik, 5 scene): 637 views / 524 viewers, 25 likes, 0 komentar, 6 shares, 9 saves, 4 follow. Average watch time 5 detik (±28% durasi).
+- Temuan: Instagram mendistribusikan jauh lebih cepat daripada TikTok (TikTok #01 dan #02 masih 0 views setelah 1–3 jam; akun TikTok baru dibuat hari ini). Saves + shares ±2,4 per 100 views = sinyal nilai konten bagus. Kelemahan utama: penonton keluar sekitar scene 2 (detik ±5).
+- Tindakan: pasang tes DURASI (lihat tes_aktif). YouTube #02 (format baru): 17 views pada jam pertama, belum bisa dinilai.
 
 ### 2026-12-02 (sumber: screenshot YouTube Studio dari Kev, ~3 jam setelah tayang)
 - #01 "I'm boring" ≠ "I'm bored" (format lama: 34 detik, teks kecil, narasi logat bule, pembuka pelan): 248 views, stayed to watch 21.8% (swiped away 78.2%), 2 likes, 0 komentar, 0 subscriber. 43 dari 48 view terakhir datang dari Shorts feed, 5 dari YouTube search.
