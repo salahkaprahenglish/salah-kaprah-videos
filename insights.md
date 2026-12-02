@@ -29,6 +29,12 @@ Diubah oleh tugas evaluasi berdasarkan data; dibaca tugas produksi. Batas keras:
 
 ## Log evaluasi
 
+### 2026-12-02 21:49 (sumber: screenshot YouTube Studio dari Kev)
+- YouTube #02 "Jangan pernah bilang I'm agree ke bule!" (format baru, 12 detik, hook konflik, kuis): 711 views dalam 2 jam 44 menit, 6 komentar, 8 likes. Pada jam pertama baru 17 views, lalu melonjak.
+- YouTube #01 (format lama, 34 detik): total 529 views (±300 di 3 jam pertama), 0 komentar.
+- Channel: 3 subscriber, 225 views 28 hari (angka ringkasan Studio tertinggal dari angka per video).
+- Temuan: format baru ±2,4× views format lama pada umur yang sama; kuis A/B di akhir memancing komentar (penonton menjawab "Im tired" / "A. Im tired"). Pola YouTube: jam pertama pelan, dorongan datang 1–3 jam kemudian. Pertahankan kuis A/B sebagai penutup default; ajakan lain (simpan/subscribe) dipakai sesekali saja.
+
 ### 2026-12-02 21:20 (sumber: screenshot Instagram Insights dari Kev, ±4 jam setelah tayang)
 - Instagram Reel #01 (versi baru, 18 detik, 5 scene): 637 views / 524 viewers, 25 likes, 0 komentar, 6 shares, 9 saves, 4 follow. Average watch time 5 detik (±28% durasi).
 - Temuan: Instagram mendistribusikan jauh lebih cepat daripada TikTok (TikTok #01 dan #02 masih 0 views setelah 1–3 jam; akun TikTok baru dibuat hari ini). Saves + shares ±2,4 per 100 views = sinyal nilai konten bagus. Kelemahan utama: penonton keluar sekitar scene 2 (detik ±5).
