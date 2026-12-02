@@ -5,6 +5,7 @@ Usage: python3 -I tools/make_short.py spec.json out.mp4
 Spec format:
 {
   "theme": "cream" | "mint" | "sky" | "peach",
+  "series": "SALAH KAPRAH #09"   (small tag top-left; series names: SALAH KAPRAH, KAMUS JAKSEL),
   "scenes": [
     {"chip": "JANGAN!",
      "voice": [["id", "Jangan pernah bilang"], ["en", "I'm agree"], ["id", "ke bule!"]],
@@ -157,7 +158,7 @@ def layout(scene):
     return els
 
 
-def render_scene(scene, idx, n_scenes, dur, bg, out_path, sfx_track, t0):
+def render_scene(scene, idx, n_scenes, dur, bg, out_path, sfx_track, t0, series=""):
     els = layout(scene)
     nframes = int(round(dur * FPS))
     n_content = sum(1 for e in els if e["kind"] != "chip")
@@ -217,6 +218,11 @@ def render_scene(scene, idx, n_scenes, dur, bg, out_path, sfx_track, t0):
         if z > 1.0005:
             cw, ch = W / z, H / z
             frame = frame.crop((int((W - cw) / 2), int((H - ch) / 2), int((W + cw) / 2), int((H + ch) / 2))).resize((W, H), Image.BILINEAR)
+        if series:  # small series tag, top-left, not zoomed so it stays put
+            d = ImageDraw.Draw(frame); sf_ = font("ExtraBold", 38)
+            tw = d.textlength(series, font=sf_)
+            d.rounded_rectangle((70, 230, 70 + tw + 44, 230 + 64), 32, fill=COL["ink"])
+            d.text((70 + 22, 230 + 32), series, font=sf_, fill=(255, 255, 255), anchor="lm")
         proc.stdin.write(frame.tobytes())
     proc.stdin.close()
     if proc.wait() != 0:
@@ -255,7 +261,7 @@ def main(spec_path, out_path):
     files, t0 = [], 0.0
     for i, sc in enumerate(scenes):
         part = f"{tmp}/s{i}.mp4"
-        render_scene(sc, i, len(scenes), durs[i], bg, part, sfx, t0)
+        render_scene(sc, i, len(scenes), durs[i], bg, part, sfx, t0, spec.get("series", ""))
         files.append(part); t0 += durs[i]
     audio = voice + 0.55 * sfx[: len(voice)]
     peak = float(np.max(np.abs(audio))) or 1.0
