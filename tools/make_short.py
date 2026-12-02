@@ -1,4 +1,4 @@
-"""Render one Salah Kaprah English short from a JSON spec.
+"""Render one Salah Kaprah English short from a JSON spec (animated version).
 
 Usage: python3 -I tools/make_short.py spec.json out.mp4
 
@@ -6,13 +6,19 @@ Spec format:
 {
   "theme": "cream" | "mint" | "sky" | "peach",
   "scenes": [
-    {"chip": "STOP",
-     "voice": [["id", "Stop bilang"], ["en", "I'm agree."]],
-     "blocks": [["Stop bilang", "Bold", 84, "muted"], ["I'm agree", "ExtraBold", 136, "red"], ["", "Bold", 30, "ink"]]}
+    {"chip": "JANGAN!",
+     "voice": [["id", "Jangan pernah bilang"], ["en", "I'm agree"], ["id", "ke bule!"]],
+     "blocks": [["Jangan pernah bilang", "Bold", 80, "ink"], ["I'm agree", "ExtraBold", 150, "red"], ["", "Bold", 24, "ink"]]}
   ]
 }
 voice: list of [lang, text]; lang "id" (Indonesian) or "en" (English).
 blocks: [text, weight (Bold|ExtraBold), size px, color (ink|red|green|muted)]; empty text = spacer.
+  An ExtraBold red block gets a red X icon (wrong); an ExtraBold green block gets a green check (right),
+  at most one icon of each kind per scene.
+
+Animation: in scene 1 everything is on screen from frame 0 (the hook must be readable at once);
+in later scenes the blocks pop in one after another while the narration runs. Each scene zooms in
+slowly. Small sound effects (pop, ding, buzz, whoosh) sit under the voice.
 Needs: kokoro-onnx, soundfile, pillow, ffmpeg, and model files in ~/models (see tools/setup.sh).
 """
 import os, sys, json, subprocess, tempfile, numpy as np, soundfile as sf
@@ -29,10 +35,182 @@ CHIP = (255, 205, 77)
 FONT_DIR = "/usr/share/fonts/opentype/inter/"
 MODELS = os.path.expanduser("~/models")
 VOICE = os.environ.get("SKE_VOICE", "af_heart")
+SR = 24000
+ICON = 76
 
 
 def font(w, s):
     return ImageFont.truetype(FONT_DIR + f"Inter-{w}.otf", s)
+
+
+# ---------- sound effects (synthesised, no external files) ----------
+def _env(n, attack, decay):
+    t = np.arange(n) / SR
+    return np.minimum(t / attack, 1.0) * np.exp(-t / decay)
+
+
+def sfx_pop():
+    n = int(SR * 0.09); t = np.arange(n) / SR
+    f = 900 - 500 * t / t[-1]
+    return 0.35 * np.sin(2 * np.pi * np.cumsum(f) / SR) * _env(n, 0.002, 0.025)
+
+
+def sfx_ding():
+    n = int(SR * 0.6); t = np.arange(n) / SR
+    s = np.sin(2 * np.pi * 1318.5 * t) + 0.5 * np.sin(2 * np.pi * 1975.5 * t)
+    return 0.22 * s * _env(n, 0.003, 0.18)
+
+
+def sfx_buzz():
+    n = int(SR * 0.22); t = np.arange(n) / SR
+    s = np.sign(np.sin(2 * np.pi * 140 * t)) * 0.6 + np.sin(2 * np.pi * 210 * t) * 0.4
+    return 0.16 * s * _env(n, 0.003, 0.09)
+
+
+def sfx_whoosh():
+    n = int(SR * 0.28); rng = np.random.default_rng(7)
+    noise = rng.standard_normal(n); out = np.zeros(n); a = 0.0
+    for i in range(n):  # sweeping one-pole low-pass
+        a += (0.02 + 0.25 * i / n) * (noise[i] - a); out[i] = a
+    t = np.arange(n) / n
+    return 0.25 * out * np.sin(np.pi * t) ** 2
+
+
+def mix(track, clip, at):
+    i = int(at * SR)
+    if i >= len(track):
+        return
+    j = min(len(track), i + len(clip))
+    track[i:j] += clip[: j - i]
+
+
+# ---------- drawing ----------
+def ease_back(x):
+    x = min(max(x, 0.0), 1.0); c1 = 1.70158; c3 = c1 + 1
+    return 1 + c3 * (x - 1) ** 3 + c1 * (x - 1) ** 2
+
+
+def make_icon(kind):
+    s = ICON; im = Image.new("RGBA", (s, s), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.ellipse((0, 0, s - 1, s - 1), fill=COL["red"] if kind == "x" else COL["green"])
+    w = max(6, s // 9); m = s * 0.3
+    if kind == "x":
+        d.line((m, m, s - m, s - m), fill="white", width=w)
+        d.line((m, s - m, s - m, m), fill="white", width=w)
+    else:
+        d.line((s * 0.27, s * 0.52, s * 0.44, s * 0.68), fill="white", width=w)
+        d.line((s * 0.43, s * 0.69, s * 0.74, s * 0.33), fill="white", width=w)
+    return im
+
+
+def sprite(text, f, color):
+    probe = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    l, t, r, b = probe.textbbox((0, 0), text, font=f, anchor="la")
+    im = Image.new("RGBA", (r - l + 8, b - t + 8), (0, 0, 0, 0))
+    ImageDraw.Draw(im).text((4 - l, 4 - t), text, font=f, fill=color, anchor="la")
+    return im, t
+
+
+def layout(scene):
+    probe = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    rows = []
+    for text, w, size, c in scene["blocks"]:
+        f = font(w, size)
+        # leave room for an icon next to coloured key lines
+        limit = W - 200 - (ICON + 20 if (w == "ExtraBold" and c in ("red", "green")) else 0)
+        while text and probe.textlength(text, font=f) > limit and size > 40:
+            size -= 4; f = font(w, size)
+        rows.append((text, w, f, size, c))
+    chip_h, gap = 90, 46
+    total = chip_h + gap + sum(int(r[3] * 1.2) for r in rows)
+    y = max(220, (H - total) // 2 - 120)
+    cf = font("ExtraBold", 46); tw = probe.textlength(scene["chip"], font=cf)
+    chip = Image.new("RGBA", (int(tw + 64), chip_h), (0, 0, 0, 0)); cd = ImageDraw.Draw(chip)
+    cd.rounded_rectangle((0, 0, int(tw + 63), chip_h - 1), 45, fill=CHIP)
+    cd.text(((tw + 64) / 2, chip_h / 2), scene["chip"], font=cf, fill=COL["ink"], anchor="mm")
+    els = [dict(img=chip, cx=W / 2, cy=y + chip_h / 2, kind="chip")]
+    y += chip_h + gap
+    used = set()
+    for text, w, f, size, c in rows:
+        if text:
+            img, top = sprite(text, f, COL[c])
+            kind = "text"
+            if w == "ExtraBold" and c in ("red", "green"):
+                k = "x" if c == "red" else "check"
+                if k not in used:
+                    used.add(k); kind = k
+            # shift text left when an icon sits to its right, so the pair stays centred
+            cx = W / 2 - ((ICON + 20) / 2 if kind in ("x", "check") else 0)
+            els.append(dict(img=img, cx=cx, cy=y + top + img.height / 2 - 4, kind=kind))
+        y += int(size * 1.2)
+    return els
+
+
+def render_scene(scene, idx, n_scenes, dur, bg, out_path, sfx_track, t0):
+    els = layout(scene)
+    nframes = int(round(dur * FPS))
+    n_content = sum(1 for e in els if e["kind"] != "chip")
+    if idx == 0:
+        times = [0.0] * len(els)
+    else:
+        step = min(0.45, dur * 0.55 / max(1, n_content))
+        times, k = [], 0
+        for e in els:
+            if e["kind"] == "chip":
+                times.append(0.0)
+            else:
+                times.append(0.12 + k * step); k += 1
+    icons = {"x": make_icon("x"), "check": make_icon("check")}
+    if idx > 0:
+        mix(sfx_track, sfx_whoosh(), t0)
+    for e, ta in zip(els, times):
+        if e["kind"] == "x":
+            mix(sfx_track, sfx_buzz(), t0 + ta + 0.15)
+        elif e["kind"] == "check":
+            mix(sfx_track, sfx_ding(), t0 + ta + 0.15)
+        elif e["kind"] == "text" and idx > 0:
+            mix(sfx_track, sfx_pop(), t0 + ta)
+    proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+                             "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "18",
+                             "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", str(FPS), out_path + ".tmp.mp4"],
+                            stdin=subprocess.PIPE)
+    for fi in range(nframes):
+        t = fi / FPS
+        frame = Image.new("RGB", (W, H), bg)
+        for e, ta in zip(els, times):
+            p = 1.0 if idx == 0 else (t - ta) / 0.25
+            if p < 0:
+                continue
+            img = e["img"]
+            if p < 1:
+                s = 0.6 + 0.4 * ease_back(p)
+                img = img.resize((max(1, int(img.width * s)), max(1, int(img.height * s))), Image.BILINEAR)
+                a = img.getchannel("A").point(lambda v, m=min(1.0, p * 2): int(v * m)); img.putalpha(a)
+            x = int(e["cx"] - img.width / 2); y = int(e["cy"] - img.height / 2)
+            frame.paste(img, (x, y), img)
+            if e["kind"] in ("x", "check"):
+                pi = 1.0 if idx == 0 else (t - ta - 0.15) / 0.25
+                if pi > 0:
+                    si = ease_back(pi) if pi < 1 else 1.0
+                    ic = icons[e["kind"]]
+                    if si != 1.0:
+                        ic = ic.resize((max(1, int(ICON * si)), max(1, int(ICON * si))), Image.BILINEAR)
+                    ix = int(e["cx"] + e["img"].width / 2 + 20 + ICON / 2 - ic.width / 2)
+                    iy = int(e["cy"] - ic.height / 2)
+                    frame.paste(ic, (ix, iy), ic)
+        d = ImageDraw.Draw(frame); x0 = W / 2 - (n_scenes * 40 - 22) / 2
+        for j in range(n_scenes):
+            cx = x0 + j * 40
+            d.ellipse((cx, 1500, cx + 18, 1518), fill=COL["ink"] if j <= idx else (214, 207, 194))
+        z = 1.0 + 0.045 * (t / max(dur, 0.1))  # slow zoom-in
+        if z > 1.0005:
+            cw, ch = W / z, H / z
+            frame = frame.crop((int((W - cw) / 2), int((H - ch) / 2), int((W + cw) / 2), int((H + ch) / 2))).resize((W, H), Image.BILINEAR)
+        proc.stdin.write(frame.tobytes())
+    proc.stdin.close()
+    if proc.wait() != 0:
+        raise RuntimeError("ffmpeg failed")
+    os.replace(out_path + ".tmp.mp4", out_path)
 
 
 def main(spec_path, out_path):
@@ -41,60 +219,34 @@ def main(spec_path, out_path):
     scenes = spec["scenes"]
     k = Kokoro(f"{MODELS}/kokoro-v1.0.int8.onnx", f"{MODELS}/voices-v1.0.bin")
     tmp = tempfile.mkdtemp()
-    parts, files, sr = [], [], 24000
+    voices, durs = [], []
     for i, sc in enumerate(scenes):
         ph = " ".join(k.tokenizer.phonemize(t, "en-us" if l == "en" else "id") for l, t in sc["voice"])
         s, sr = k.create(ph, voice=VOICE, speed=1.12, is_phonemes=True)
-        pad = np.zeros(int(sr * (0.2 if i < len(scenes) - 1 else 0.9)), np.float32)
-        s = np.concatenate([s.astype(np.float32), pad])
-        nf = int(np.ceil(len(s) / sr * FPS))
-        n = int(round(nf * sr / FPS))
+        lead = np.zeros(int(SR * (0.0 if i == 0 else 0.12)), np.float32)
+        pad = np.zeros(int(SR * (0.25 if i < len(scenes) - 1 else 0.9)), np.float32)
+        s = np.concatenate([lead, s.astype(np.float32), pad])
+        nf = int(np.ceil(len(s) / SR * FPS)); n = int(round(nf * SR / FPS))
         s = np.concatenate([s, np.zeros(max(0, n - len(s)), np.float32)])[:n]
-        parts.append(s)
-        dur = nf / FPS
-
-        im = Image.new("RGB", (W, H), bg); d = ImageDraw.Draw(im)
-        # fit each block to the width, then centre the whole stack (a little above middle,
-        # because the Shorts UI covers the bottom of the screen)
-        rows = []
-        for text, w, size, c in sc["blocks"]:
-            f = font(w, size)
-            while text and d.textlength(text, font=f) > W - 140 and size > 40:
-                size -= 4; f = font(w, size)
-            rows.append((text, f, size, c))
-        cf = font("ExtraBold", 46); chip_h = 90; gap = 46
-        total = chip_h + gap + sum(int(r[2] * 1.2) for r in rows)
-        y = max(220, (H - total) // 2 - 120)
-        tw = d.textlength(sc["chip"], font=cf)
-        d.rounded_rectangle((W / 2 - tw / 2 - 32, y, W / 2 + tw / 2 + 32, y + chip_h), 45, fill=CHIP)
-        d.text((W / 2, y + chip_h / 2), sc["chip"], font=cf, fill=COL["ink"], anchor="mm")
-        y += chip_h + gap
-        for text, f, size, c in rows:
-            if text:
-                d.text((W / 2, y), text, font=f, fill=COL[c], anchor="ma")
-            y += int(size * 1.2)
-        n = len(scenes); x0 = W / 2 - (n * 40 - 22) / 2
-        for j in range(n):
-            cx = x0 + j * 40
-            d.ellipse((cx, 1500, cx + 18, 1518), fill=COL["ink"] if j <= i else (214, 207, 194))
-        png = f"{tmp}/s{i}.png"; im.save(png)
-        part_tmp, part = f"{tmp}/s{i}.tmp.mp4", f"{tmp}/s{i}.mp4"
-        hexbg = "0x%02X%02X%02X" % bg
-        vf = f"format=yuv420p,loop=-1:1,trim=duration={dur:.4f}"
-        if i > 0:  # scene 1 is fully visible on frame 0
-            vf += f",fade=t=in:st=0:d=0.15:color={hexbg}"
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", png, "-vf", vf,
-                        "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-                        "-r", str(FPS), part_tmp], check=True)
-        os.replace(part_tmp, part); files.append(part)
-
-    sf.write(f"{tmp}/voice.wav", np.concatenate(parts), sr)
+        voices.append(s); durs.append(nf / FPS)
+    voice = np.concatenate(voices)
+    sfx = np.zeros(len(voice) + SR, np.float32)
+    files, t0 = [], 0.0
+    for i, sc in enumerate(scenes):
+        part = f"{tmp}/s{i}.mp4"
+        render_scene(sc, i, len(scenes), durs[i], bg, part, sfx, t0)
+        files.append(part); t0 += durs[i]
+    audio = voice + 0.55 * sfx[: len(voice)]
+    peak = float(np.max(np.abs(audio))) or 1.0
+    if peak > 0.98:
+        audio = audio * (0.98 / peak)
+    sf.write(f"{tmp}/audio.wav", audio, SR)
     with open(f"{tmp}/list.txt", "w") as fh:
         fh.writelines(f"file '{f}'\n" for f in files)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{tmp}/list.txt",
                     "-c", "copy", f"{tmp}/video.mp4"], check=True)
     out_tmp = out_path + ".tmp.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{tmp}/video.mp4", "-i", f"{tmp}/voice.wav",
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{tmp}/video.mp4", "-i", f"{tmp}/audio.wav",
                     "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",
                     out_tmp], check=True)
     os.replace(out_tmp, out_path)
