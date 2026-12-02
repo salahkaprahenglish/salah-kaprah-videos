@@ -5,8 +5,8 @@ Satu baris per video: `nomor | tanggal tayang | seri | topik | file`. Seri: SALA
 01 | 2026-12-02 | SALAH KAPRAH #01 | I'm boring vs I'm bored (-ed vs -ing) | (diunggah manual)
 02 | 2026-12-02 19:00 | SALAH KAPRAH #02 | I'm agree -> I agree | shorts/02-im-agree-s1.mp4
 03 | 2026-12-02 22:00 | SALAH KAPRAH #03 | I have ever been -> I have been / Have you ever | shorts/03-have-ever-been-s1.mp4
-04 | 2026-12-03 16:00 | SALAH KAPRAH #04 | borrow vs lend | shorts/04-borrow-vs-lend-s1.mp4
-05 | 2026-12-03 13:00 | SALAH KAPRAH #05 | variasi "How are you?" (How's it going, Long time no see) | shorts/05-how-are-you-s1.mp4
+04 | 2026-12-03 13:00 | SALAH KAPRAH #04 | borrow vs lend | shorts/04-borrow-vs-lend-s1.mp4
+05 | 2026-12-03 16:00 | SALAH KAPRAH #05 | variasi "How are you?" (How's it going, Long time no see) | shorts/05-how-are-you-s1.mp4
 09 | 2026-12-03 19:00 | KAMUS JAKSEL #1 | Jaksel: literally & honestly | shorts/09-jaksel-literally-honestly-s1.mp4
 06 | 2026-12-04 13:00 | SALAH KAPRAH #06 | arti "No worries" | shorts/06-no-worries-s1.mp4
 10 | 2026-12-04 16:00 | KAMUS JAKSEL #2 | Jaksel: "which is" ternyata benar | shorts/10-jaksel-which-is-s1.mp4
