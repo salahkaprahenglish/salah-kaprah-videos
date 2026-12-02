@@ -6,6 +6,13 @@ File ini diperbarui otomatis oleh tugas evaluasi harian. Tugas produksi harian W
 - Hook harus langsung konflik/plot twist di detik 0 (data video #01: 78% penonton swipe).
 - Belum cukup data untuk membandingkan seri SALAH KAPRAH vs KAMUS JAKSEL. Pertahankan campuran 60/40 sampai ada data minimal 5 video per seri.
 
+## Konfigurasi aktif
+Diubah oleh tugas evaluasi berdasarkan data; dibaca tugas produksi. Batas keras: maks 5 video/hari, jarak antar slot minimal 3 jam, semua slot antara 08:00 dan 23:00 WIB.
+- slots_prioritas: 19:00, 16:00, 13:00, 22:00, 10:00
+- maks_per_hari: 5 (ramp-up: min(maks_per_hari, 2 + hari sejak 2026-12-02))
+- campuran_seri: 60% SALAH KAPRAH, 40% KAMUS JAKSEL
+- tes_aktif: belum ada
+
 ## Patokan
 - Stayed to watch: < 40% buruk, 40–60% lumayan, > 60% bagus, > 70% sangat bagus.
 - Engagement per 100 views (like + komentar): < 1 rendah, 1–3 normal, > 3 bagus.
