@@ -1,0 +1,19 @@
+# Insights: apa yang jalan dan apa yang nggak
+
+File ini diperbarui otomatis oleh tugas evaluasi harian. Tugas produksi harian WAJIB membaca bagian "Rekomendasi aktif" sebelum memilih topik dan menulis hook.
+
+## Rekomendasi aktif
+- Hook harus langsung konflik/plot twist di detik 0 (data video #01: 78% penonton swipe).
+- Belum cukup data untuk membandingkan seri SALAH KAPRAH vs KAMUS JAKSEL. Pertahankan campuran 60/40 sampai ada data minimal 5 video per seri.
+
+## Patokan
+- Stayed to watch: < 40% buruk, 40–60% lumayan, > 60% bagus, > 70% sangat bagus.
+- Engagement per 100 views (like + komentar): < 1 rendah, 1–3 normal, > 3 bagus.
+- Subscriber per 1.000 views: < 1 rendah, 1–5 normal, > 5 bagus.
+
+## Log evaluasi
+
+### 2026-12-02 (sumber: screenshot YouTube Studio dari Kev, ~3 jam setelah tayang)
+- #01 "I'm boring" ≠ "I'm bored" (format lama: 34 detik, teks kecil, narasi logat bule, pembuka pelan): 248 views, stayed to watch 21.8% (swiped away 78.2%), 2 likes, 0 komentar, 0 subscriber. 43 dari 48 view terakhir datang dari Shorts feed, 5 dari YouTube search.
+- Kesimpulan: algoritma sudah mau mendorong (mayoritas dari Shorts feed), tapi hampir 8 dari 10 orang swipe di detik-detik awal. Masalah utama di hook dan tempo, bukan topik.
+- Sudah dijawab di format baru (#02 dst.): hook konflik besar di frame 0, 12–17 detik, animasi pop, SFX, narasi bahasa Inggris natural.
