@@ -12,6 +12,8 @@ Spec format:
   ]
 }
 voice: list of [lang, text]; lang "id" (Indonesian) or "en" (English).
+voice_mode (top level, default "en_only"): only the English segments are spoken, in a natural
+  English voice; Indonesian lines are written on screen only. Use "mixed" to speak both.
 blocks: [text, weight (Bold|ExtraBold), size px, color (ink|red|green|muted)]; empty text = spacer.
   An ExtraBold red block gets a red X icon (wrong); an ExtraBold green block gets a green check (right),
   at most one icon of each kind per scene.
@@ -220,9 +222,19 @@ def main(spec_path, out_path):
     k = Kokoro(f"{MODELS}/kokoro-v1.0.int8.onnx", f"{MODELS}/voices-v1.0.bin")
     tmp = tempfile.mkdtemp()
     voices, durs = [], []
+    mode = spec.get("voice_mode", "en_only")
     for i, sc in enumerate(scenes):
-        ph = " ".join(k.tokenizer.phonemize(t, "en-us" if l == "en" else "id") for l, t in sc["voice"])
-        s, sr = k.create(ph, voice=VOICE, speed=1.12, is_phonemes=True)
+        segs = [(l, t) for l, t in sc["voice"] if mode != "en_only" or l == "en"]
+        if segs:
+            ph = " ".join(k.tokenizer.phonemize(t, "en-us" if l == "en" else "id") for l, t in segs)
+            s, sr = k.create(ph, voice=VOICE, speed=1.0 if mode == "en_only" else 1.12, is_phonemes=True)
+        else:
+            s = np.zeros(0, np.float32)
+        # with Indonesian shown only as text, give viewers time to read the screen
+        chars = sum(len(b[0]) for b in sc["blocks"])
+        min_len = (1.3 + 0.04 * chars) if mode == "en_only" else 0.0
+        if len(s) < min_len * SR:
+            s = np.concatenate([s.astype(np.float32), np.zeros(int(min_len * SR) - len(s), np.float32)])
         lead = np.zeros(int(SR * (0.0 if i == 0 else 0.12)), np.float32)
         pad = np.zeros(int(SR * (0.25 if i < len(scenes) - 1 else 0.9)), np.float32)
         s = np.concatenate([lead, s.astype(np.float32), pad])
