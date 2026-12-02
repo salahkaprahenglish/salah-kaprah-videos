@@ -6,6 +6,12 @@ File ini diperbarui otomatis oleh tugas evaluasi harian. Tugas produksi harian W
 - Hook harus langsung konflik/plot twist di detik 0 (data video #01: 78% penonton swipe).
 - Belum cukup data untuk membandingkan seri SALAH KAPRAH vs KAMUS JAKSEL. Pertahankan campuran 60/40 sampai ada data minimal 5 video per seri.
 
+## Target utama (ditetapkan Kev, 2026-12-02)
+YPP tier pertama (fan funding + shopping) sekitar awal 2027 (target 31 Januari 2027): 500 subscriber + 3 juta views Shorts publik dalam 90 hari terakhir (+ minimal 3 upload publik dalam 90 hari).
+- Laju yang dibutuhkan (dari 2026-12-03 s.d. 2027-01-31, ±60 hari): ±50.000 views Shorts per hari dan ±8–9 subscriber per hari rata-rata.
+- Setiap laporan evaluasi wajib menampilkan progres: total subscriber vs 500, views Shorts 90 hari vs 3.000.000, laju harian aktual vs laju yang dibutuhkan, dan perkiraan tanggal tercapai kalau laju sekarang bertahan.
+- Kalau laju jauh di bawah target selama 7 hari berturut-turut, prioritaskan eksperimen yang lebih berani (format hook baru, topik yang lebih viral/debat, seri baru) daripada perbaikan kecil.
+
 ## Konfigurasi aktif
 Diubah oleh tugas evaluasi berdasarkan data; dibaca tugas produksi. Batas keras: maks 5 video/hari, jarak antar slot minimal 3 jam, semua slot antara 08:00 dan 23:00 WIB.
 - slots_prioritas: 19:00, 16:00, 13:00, 22:00, 10:00
