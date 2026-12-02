@@ -221,8 +221,8 @@ def render_scene(scene, idx, n_scenes, dur, bg, out_path, sfx_track, t0, series=
         if series:  # small series tag, top-left, not zoomed so it stays put
             d = ImageDraw.Draw(frame); sf_ = font("ExtraBold", 38)
             tw = d.textlength(series, font=sf_)
-            d.rounded_rectangle((70, 230, 70 + tw + 44, 230 + 64), 32, fill=COL["ink"])
-            d.text((70 + 22, 230 + 32), series, font=sf_, fill=(255, 255, 255), anchor="lm")
+            d.rounded_rectangle((70, 400, 70 + tw + 44, 400 + 64), 32, fill=COL["ink"])
+            d.text((70 + 22, 400 + 32), series, font=sf_, fill=(255, 255, 255), anchor="lm")
         proc.stdin.write(frame.tobytes())
     proc.stdin.close()
     if proc.wait() != 0:
