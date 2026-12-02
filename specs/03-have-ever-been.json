@@ -1,10 +1,139 @@
-{"theme":"mint","scenes":[
- {"chip":"SALAH FATAL","voice":[["id","Ditanya pernah ke Bali, jangan jawab"],["en","I have ever been to Bali!"]],
-  "blocks":[["Jangan jawab","Bold",80,"ink"],["“I have ever","ExtraBold",130,"red"],["been to Bali”","ExtraBold",130,"red"]]},
- {"chip":"YANG BENAR","voice":[["en","I have been to Bali."],["id","Tanpa"],["en","ever."]],
-  "blocks":[["I have been","ExtraBold",130,"green"],["to Bali.","ExtraBold",130,"green"],["","Bold",24,"ink"],["tanpa “ever”","Bold",80,"ink"]]},
- {"chip":"EVER BUAT NANYA","voice":[["id","Ever itu buat nanya."],["en","Have you ever been to Bali?"]],
-  "blocks":[["Have you ever","ExtraBold",124,"green"],["been to Bali?","ExtraBold",124,"green"]]},
- {"chip":"KUIS","voice":[["id","Yang benar?"],["en","I have ever seen snow,"],["id","atau"],["en","I have seen snow?"]],
-  "blocks":[["Yang benar:","Bold",80,"ink"],["","Bold",24,"ink"],["A. I have ever seen snow","ExtraBold",90,"ink"],["B. I have seen snow","ExtraBold",90,"ink"],["","Bold",24,"ink"],["Jawab di komentar","Bold",66,"muted"]]}
-]}
+{
+ "theme": "mint",
+ "scenes": [
+  {
+   "chip": "SALAH FATAL",
+   "voice": [
+    [
+     "en",
+     "Don't say, I have ever been to Bali!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Jangan jawab",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "“I have ever",
+     "ExtraBold",
+     130,
+     "red"
+    ],
+    [
+     "been to Bali”",
+     "ExtraBold",
+     130,
+     "red"
+    ]
+   ]
+  },
+  {
+   "chip": "YANG BENAR",
+   "voice": [
+    [
+     "en",
+     "Say, I have been to Bali. No ever."
+    ]
+   ],
+   "blocks": [
+    [
+     "I have been",
+     "ExtraBold",
+     130,
+     "green"
+    ],
+    [
+     "to Bali.",
+     "ExtraBold",
+     130,
+     "green"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "tanpa “ever”",
+     "Bold",
+     80,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "EVER BUAT NANYA",
+   "voice": [
+    [
+     "en",
+     "Use ever in questions. Have you ever been to Bali?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Have you ever",
+     "ExtraBold",
+     124,
+     "green"
+    ],
+    [
+     "been to Bali?",
+     "ExtraBold",
+     124,
+     "green"
+    ]
+   ]
+  },
+  {
+   "chip": "KUIS",
+   "voice": [
+    [
+     "en",
+     "Quiz! I have ever seen snow, or, I have seen snow? Comment below!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Yang benar:",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "A. I have ever seen snow",
+     "ExtraBold",
+     90,
+     "ink"
+    ],
+    [
+     "B. I have seen snow",
+     "ExtraBold",
+     90,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "Jawab di komentar",
+     "Bold",
+     66,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

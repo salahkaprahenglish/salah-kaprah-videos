@@ -227,7 +227,7 @@ def main(spec_path, out_path):
         segs = [(l, t) for l, t in sc["voice"] if mode != "en_only" or l == "en"]
         if segs:
             ph = " ".join(k.tokenizer.phonemize(t, "en-us" if l == "en" else "id") for l, t in segs)
-            s, sr = k.create(ph, voice=VOICE, speed=1.0 if mode == "en_only" else 1.12, is_phonemes=True)
+            s, sr = k.create(ph, voice=VOICE, speed=1.05 if mode == "en_only" else 1.12, is_phonemes=True)
         else:
             s = np.zeros(0, np.float32)
         # with Indonesian shown only as text, give viewers time to read the screen
