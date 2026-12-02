@@ -3,11 +3,12 @@
 File ini diperbarui otomatis oleh tugas evaluasi harian. Tugas produksi harian WAJIB membaca bagian "Rekomendasi aktif" sebelum memilih topik dan menulis hook.
 
 ## Rekomendasi aktif
-- Komentar pertama: isi firstCommentText dengan pertanyaan kuis/debat video itu (mis. "Jawabanmu A atau B? 👇"), supaya kolom komentar langsung hidup. Kalau Metricool menolak firstCommentText untuk salah satu platform, hapus field itu dan jadwalkan ulang tanpa komentar.
-- Caption TikTok/IG ramah pencarian: kalimat pertama caption memuat kata kunci yang orang ketik (mis. "arti I'm bored", "beda borrow dan lend", "bahasa Inggris yang benar"), lalu 4–5 hashtag niche (#belajarbahasainggris #bahasainggris #englishtips #grammarbahasainggris + 1 topik). Jangan pakai hashtag spam (#fyp #viral #foryou).
-- Platform: Instagram paling cepat merespons di hari pertama (lihat log 2026-12-02). TikTok akun baru (0 views di hari pertama) dan YouTube format baru belum bisa dinilai sebelum 48 jam; jangan ubah strategi platform sebelum ada data 3 hari.
-- Hook harus langsung konflik/plot twist di detik 0 (data video #01: 78% penonton swipe).
-- Belum cukup data untuk membandingkan seri SALAH KAPRAH vs KAMUS JAKSEL. Pertahankan campuran 60/40 sampai ada data minimal 5 video per seri.
+- Komentar pertama WAJIB: isi firstCommentText dengan kuis A/B video itu (format: "Kuis: ... A) ... atau B) ...? Jawab A atau B 👇"). Metricool menerima field ini untuk IG+TikTok+YouTube sekaligus (dites 2026-12-03, semua 10 post terjadwal sudah diisi). IG: 3 video, 0 komentar; YouTube #02 dengan kuis A/B: 6 komentar.
+- Scene 1 (hook) maksimal ±8 kata di layar, kalimat salah paling besar, bisa dibaca < 1 detik. Data IG (Metricool): 58–66% penonton skip di 3 detik pertama; rata-rata tonton 31–54% durasi.
+- Topik "perasaan sehari-hari" (-ed vs -ing) paling kuat sejauh ini (IG #01: rata-rata tonton 9,6 dtk = 54% durasi, save+share 2,3/100 views, 7 follow). Baru 1 video, belum kesimpulan; buat 1 lanjutan: interested vs interesting atau excited vs exciting (beda dari #11 overwhelmed).
+- Caption TikTok/IG ramah pencarian: kalimat pertama memuat kata kunci yang orang ketik (mis. "arti I'm bored", "beda borrow dan lend"), lalu 4–5 hashtag niche (#belajarbahasainggris #bahasainggris #englishtips #grammarbahasainggris + 1 topik). Tanpa #fyp/#viral/#foryou.
+- Platform: IG paling cepat (views per jam: #01 ±104, #02 ±63, #03 ±36). TikTok masih 0 views; Metricool hanya melihat #01 di TikTok, jadi #02/#03 mungkin tidak terunggah. Data YouTube per video belum masuk Metricool (jeda sinkron 2–3 hari); pakai screenshot Kev. Jangan ubah strategi platform sebelum ada data 3 hari.
+- Campuran seri tetap 60/40 sampai tiap seri punya ≥ 5 video dengan data (KAMUS JAKSEL baru tayang mulai 2026-12-03 19:00).
 
 ## Target utama (ditetapkan Kev, 2026-12-02)
 YPP tier pertama (fan funding + shopping) sekitar awal 2027 (target 31 Januari 2027): 500 subscriber + 3 juta views Shorts publik dalam 90 hari terakhir (+ minimal 3 upload publik dalam 90 hari).
@@ -20,7 +21,7 @@ Diubah oleh tugas evaluasi berdasarkan data; dibaca tugas produksi. Batas keras:
 - slots_prioritas: 19:00, 16:00, 13:00, 22:00, 10:00
 - maks_per_hari: 5 (ramp-up: min(maks_per_hari, 2 + hari sejak 2026-12-02))
 - campuran_seri: 60% SALAH KAPRAH, 40% KAMUS JAKSEL
-- tes_aktif: DURASI (mulai 2026-12-03). Kontrol = 4 scene (hook → yang benar → contoh → kuis/CTA, ±13–18 detik). Varian "pendek" = 3 scene, ±8–11 detik: scene 1 hook + jawaban benar langsung terlihat di layar yang sama (kalimat salah merah di atas, kalimat benar hijau di bawah), scene 2 satu contoh, scene 3 kuis/CTA singkat. Buat kira-kira separuh video tiap hari sebagai varian "pendek" (catat "varian: pendek" di topics.md). Evaluasi setelah ≥ 6 video per kelompok, metrik utama: retensi kasar (avg view duration / durasi) dan saves+shares per 100 views.
+- tes_aktif: DURASI (mulai 2026-12-03). Kontrol = 4 scene (hook → yang benar → contoh → kuis/CTA, ±13–18 detik). Varian "pendek" = 3 scene, ±8–11 detik: scene 1 hook + jawaban benar langsung terlihat di layar yang sama (kalimat salah merah di atas, kalimat benar hijau di bawah), scene 2 satu contoh, scene 3 kuis/CTA singkat. Catat "varian: pendek" atau "varian: kontrol" di topics.md. Status 2026-12-03: 10 video yang sudah terjadwal s.d. 2026-12-05 16:00 semuanya KONTROL, jadi SEMUA video baru dibuat varian "pendek" sampai ada ≥ 6 video pendek; setelah itu kembali separuh-separuh. Evaluasi setelah ≥ 6 video per kelompok dengan umur ≥ 24 jam (perkiraan ±2026-12-08), metrik utama: retensi kasar (avg watch time / durasi), skip rate 3 detik IG (Metricool IGRE30), dan saves+shares per 100 views.
 
 ## Patokan
 - Stayed to watch: < 40% buruk, 40–60% lumayan, > 60% bagus, > 70% sangat bagus.
@@ -28,6 +29,12 @@ Diubah oleh tugas evaluasi berdasarkan data; dibaca tugas produksi. Batas keras:
 - Subscriber per 1.000 views: < 1 rendah, 1–5 normal, > 5 bagus.
 
 ## Log evaluasi
+
+### 2026-12-03 06:45 (sumber: Metricool, evaluasi harian otomatis)
+- Data: IG per Reel masuk; YouTube per video kosong di Metricool (belum sinkron, subscriber tercatat 2 per 2026-12-02); TikTok hanya #01 tercatat, 0 views; IG followers di Metricool masih angka lama (10, 2026-12-01).
+- IG terbaik→terlemah (umur 8–14 jam, belum setara): #01 boring/bored 1.416 views, 50 likes, 16 share, 16 save, tonton 9,6 dtk (54% dari 17,9 dtk), skip 3 dtk 66%; #02 I'm agree 741 views, 22 likes, 1 share, 12 save, 5,6 dtk (37%), skip 58%; #03 have ever been 307 views, 6 likes, 0 share, 4 save, 4,5 dtk (31%), skip 66%. Komentar IG 0 di ketiganya.
+- Temuan: skip 3 detik di IG tinggi (58–66%); #01 (versi IG 5 scene) justru ditonton paling lama, jadi durasi belum tentu masalah utamanya, topik yang relatable bisa lebih menentukan. Semua kelompok < 3 video: belum ada kesimpulan per seri/jam/hook.
+- Diterapkan: firstCommentText kuis A/B diisi ke 10 post terjadwal (2026-12-03 s.d. 2026-12-05), diterima Metricool untuk IG+TikTok+YouTube. tes DURASI: semua video baru dibuat varian pendek dulu karena 10 video kontrol sudah antre. Rekomendasi topik lanjutan -ed/-ing. Tidak ada perubahan tool hari ini.
 
 ### 2026-12-03 05:22 (sumber: screenshot profil TikTok dari Kev)
 - TikTok: #01, #02 dan #03 semuanya 0 views (umur 7–12 jam), 0 follower, 0 likes. Semua video tampil publik di grid profil.
