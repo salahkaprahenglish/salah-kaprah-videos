@@ -1,10 +1,10 @@
 {"theme":"sky","scenes":[
- {"chip":"HATI-HATI","voice":[["id","Mau pinjam pulpen teman, terus bilang"],["en","Can you borrow me your pen?"]],
-  "blocks":[["Mau pinjam pulpen:","Bold",80,"muted"],["“Can you borrow","ExtraBold",108,"red"],["me your pen?”","ExtraBold",108,"red"]]},
- {"chip":"BEDANYA","voice":[["en","Borrow"],["id","itu meminjam, kamu yang ambil."],["en","Lend"],["id","itu meminjamkan, kamu yang kasih."]],
-  "blocks":[["borrow","ExtraBold",130,"green"],["= meminjam (ambil)","Bold",72,"ink"],["","Bold",30,"ink"],["lend","ExtraBold",130,"green"],["= meminjamkan (kasih)","Bold",72,"ink"]]},
+ {"chip":"MALU-MALUIN","voice":[["id","Mau pinjam pulpen, jangan bilang"],["en","Can you borrow me your pen?"]],
+  "blocks":[["Jangan bilang","Bold",80,"ink"],["“Can you borrow","ExtraBold",116,"red"],["me your pen?”","ExtraBold",116,"red"]]},
+ {"chip":"BEDANYA","voice":[["en","Borrow,"],["id","kamu yang ambil."],["en","Lend,"],["id","kamu yang kasih."]],
+  "blocks":[["borrow","ExtraBold",140,"green"],["= kamu yang ambil","Bold",74,"ink"],["","Bold",30,"ink"],["lend","ExtraBold",140,"green"],["= kamu yang kasih","Bold",74,"ink"]]},
  {"chip":"YANG BENAR","voice":[["en","Can you lend me your pen? Can I borrow your pen?"]],
-  "blocks":[["Can you lend me","ExtraBold",104,"green"],["your pen?","ExtraBold",104,"green"],["","Bold",30,"ink"],["Can I borrow","ExtraBold",104,"green"],["your pen?","ExtraBold",104,"green"]]},
- {"chip":"KUIS","voice":[["id","Temanmu minta uang. Kamu bilang:"],["en","I can lend you,"],["id","atau"],["en","I can borrow you?"],["id","Jawab di komentar."]],
-  "blocks":[["Teman minta uang:","Bold",76,"ink"],["","Bold",30,"ink"],["A. I can lend you","ExtraBold",96,"ink"],["B. I can borrow you","ExtraBold",96,"ink"],["","Bold",30,"ink"],["Jawab di komentar","Bold",66,"muted"]]}
+  "blocks":[["Can you lend me","ExtraBold",112,"green"],["your pen?","ExtraBold",112,"green"],["","Bold",30,"ink"],["Can I borrow","ExtraBold",112,"green"],["your pen?","ExtraBold",112,"green"]]},
+ {"chip":"KUIS","voice":[["id","Teman minta uang, kamu bilang?"],["en","I can lend you,"],["id","atau"],["en","I can borrow you?"]],
+  "blocks":[["Teman minta uang:","Bold",80,"ink"],["","Bold",24,"ink"],["A. I can lend you","ExtraBold",100,"ink"],["B. I can borrow you","ExtraBold",100,"ink"],["","Bold",24,"ink"],["Jawab di komentar","Bold",66,"muted"]]}
 ]}

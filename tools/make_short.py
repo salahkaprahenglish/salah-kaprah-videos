@@ -44,8 +44,8 @@ def main(spec_path, out_path):
     parts, files, sr = [], [], 24000
     for i, sc in enumerate(scenes):
         ph = " ".join(k.tokenizer.phonemize(t, "en-us" if l == "en" else "id") for l, t in sc["voice"])
-        s, sr = k.create(ph, voice=VOICE, speed=1.05, is_phonemes=True)
-        pad = np.zeros(int(sr * (0.35 if i < len(scenes) - 1 else 1.2)), np.float32)
+        s, sr = k.create(ph, voice=VOICE, speed=1.12, is_phonemes=True)
+        pad = np.zeros(int(sr * (0.2 if i < len(scenes) - 1 else 0.9)), np.float32)
         s = np.concatenate([s.astype(np.float32), pad])
         nf = int(np.ceil(len(s) / sr * FPS))
         n = int(round(nf * sr / FPS))
@@ -54,25 +54,35 @@ def main(spec_path, out_path):
         dur = nf / FPS
 
         im = Image.new("RGB", (W, H), bg); d = ImageDraw.Draw(im)
-        cf = font("ExtraBold", 44); tw = d.textlength(sc["chip"], font=cf)
-        d.rounded_rectangle((90, 300, 90 + tw + 60, 384), 42, fill=CHIP)
-        d.text((120, 342), sc["chip"], font=cf, fill=COL["ink"], anchor="lm")
-        y = 470
+        # fit each block to the width, then centre the whole stack (a little above middle,
+        # because the Shorts UI covers the bottom of the screen)
+        rows = []
         for text, w, size, c in sc["blocks"]:
             f = font(w, size)
+            while text and d.textlength(text, font=f) > W - 140 and size > 40:
+                size -= 4; f = font(w, size)
+            rows.append((text, f, size, c))
+        cf = font("ExtraBold", 46); chip_h = 90; gap = 46
+        total = chip_h + gap + sum(int(r[2] * 1.2) for r in rows)
+        y = max(220, (H - total) // 2 - 120)
+        tw = d.textlength(sc["chip"], font=cf)
+        d.rounded_rectangle((W / 2 - tw / 2 - 32, y, W / 2 + tw / 2 + 32, y + chip_h), 45, fill=CHIP)
+        d.text((W / 2, y + chip_h / 2), sc["chip"], font=cf, fill=COL["ink"], anchor="mm")
+        y += chip_h + gap
+        for text, f, size, c in rows:
             if text:
-                # shrink to fit the width if needed
-                while d.textlength(text, font=f) > W - 180 and size > 40:
-                    size -= 4; f = font(w, size)
-                d.text((90, y), text, font=f, fill=COL[c], anchor="la")
-            y += int(size * 1.22)
-        for j in range(len(scenes)):
-            cx = 90 + j * 40
-            d.ellipse((cx, 1460, cx + 18, 1478), fill=COL["ink"] if j <= i else (214, 207, 194))
+                d.text((W / 2, y), text, font=f, fill=COL[c], anchor="ma")
+            y += int(size * 1.2)
+        n = len(scenes); x0 = W / 2 - (n * 40 - 22) / 2
+        for j in range(n):
+            cx = x0 + j * 40
+            d.ellipse((cx, 1500, cx + 18, 1518), fill=COL["ink"] if j <= i else (214, 207, 194))
         png = f"{tmp}/s{i}.png"; im.save(png)
         part_tmp, part = f"{tmp}/s{i}.tmp.mp4", f"{tmp}/s{i}.mp4"
         hexbg = "0x%02X%02X%02X" % bg
-        vf = f"format=yuv420p,loop=-1:1,trim=duration={dur:.4f},fade=t=in:st=0:d=0.2:color={hexbg}"
+        vf = f"format=yuv420p,loop=-1:1,trim=duration={dur:.4f}"
+        if i > 0:  # scene 1 is fully visible on frame 0
+            vf += f",fade=t=in:st=0:d=0.15:color={hexbg}"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", png, "-vf", vf,
                         "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p",
                         "-r", str(FPS), part_tmp], check=True)

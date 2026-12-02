@@ -1,0 +1,10 @@
+{"theme":"cream","scenes":[
+ {"chip":"JANGAN!","voice":[["id","Jangan pernah bilang"],["en","I'm agree"],["id","ke bule!"]],
+  "blocks":[["Jangan pernah bilang","Bold",80,"ink"],["“I'm agree”","ExtraBold",150,"red"],["ke bule!","Bold",80,"ink"]]},
+ {"chip":"YANG BENAR","voice":[["en","I agree."],["id","Agree itu kata kerja, nggak butuh"],["en","am."]],
+  "blocks":[["I agree","ExtraBold",160,"green"],["","Bold",24,"ink"],["agree = kata kerja","Bold",74,"ink"],["nggak butuh “am”","Bold",74,"ink"]]},
+ {"chip":"CONTOH","voice":[["en","I agree with you. She agrees with me."]],
+  "blocks":[["I agree with you.","ExtraBold",104,"green"],["","Bold",24,"ink"],["She agrees with me.","ExtraBold",104,"green"]]},
+ {"chip":"KUIS","voice":[["id","Nggak setuju, bilangnya?"],["en","I'm not agree,"],["id","atau"],["en","I don't agree?"]],
+  "blocks":[["Nggak setuju:","Bold",80,"ink"],["","Bold",24,"ink"],["A. I'm not agree","ExtraBold",104,"ink"],["B. I don't agree","ExtraBold",104,"ink"],["","Bold",24,"ink"],["Jawab di komentar","Bold",66,"muted"]]}
+]}
