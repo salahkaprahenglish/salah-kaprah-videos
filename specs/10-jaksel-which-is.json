@@ -1,0 +1,151 @@
+{
+ "theme": "mint",
+ "scenes": [
+  {
+   "chip": "PLOT TWIST",
+   "voice": [
+    [
+     "en",
+     "Is, which is, really wrong English? Here's the twist!"
+    ]
+   ],
+   "blocks": [
+    [
+     "“Macet banget,",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "which is",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "malesin”",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "Salah grammar?",
+     "Bold",
+     72,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JAWABANNYA",
+   "voice": [
+    [
+     "en",
+     "Actually, it's correct! Which is, can comment on a whole sentence."
+    ]
+   ],
+   "blocks": [
+    [
+     "Ternyata benar!",
+     "ExtraBold",
+     116,
+     "green"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "“which is” boleh",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "nunjuk satu kalimat",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "sebelumnya",
+     "Bold",
+     76,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "VERSI FULL ENGLISH",
+   "voice": [
+    [
+     "en",
+     "The traffic is terrible today, which is so annoying."
+    ]
+   ],
+   "blocks": [
+    [
+     "The traffic is",
+     "ExtraBold",
+     104,
+     "ink"
+    ],
+    [
+     "terrible today,",
+     "ExtraBold",
+     104,
+     "ink"
+    ],
+    [
+     "which is so",
+     "ExtraBold",
+     104,
+     "green"
+    ],
+    [
+     "annoying.",
+     "ExtraBold",
+     104,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "TIM MANA?",
+   "voice": [
+    [
+     "en",
+     "Team mix it up, or team full English? Comment below!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Tim campur-campur",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "atau",
+     "Bold",
+     72,
+     "muted"
+    ],
+    [
+     "tim full English?",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "Komen di bawah!",
+     "Bold",
+     72,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

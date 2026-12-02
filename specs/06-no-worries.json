@@ -1,0 +1,139 @@
+{
+ "theme": "mint",
+ "scenes": [
+  {
+   "chip": "JANGAN SALAH",
+   "voice": [
+    [
+     "en",
+     "When someone says, no worries, they're not worried at all!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Bule bilang ini,",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "“No worries!”",
+     "ExtraBold",
+     140,
+     "alert"
+    ],
+    [
+     "bukan lagi khawatir!",
+     "Bold",
+     80,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "ARTINYA",
+   "voice": [
+    [
+     "en",
+     "It means, no problem, or, you're welcome."
+    ]
+   ],
+   "blocks": [
+    [
+     "No worries",
+     "ExtraBold",
+     140,
+     "green"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "= santai aja",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "= nggak masalah",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "= sama-sama",
+     "Bold",
+     80,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "CONTOH",
+   "voice": [
+    [
+     "en",
+     "Sorry I'm late! No worries, it happens."
+    ]
+   ],
+   "blocks": [
+    [
+     "“Sorry I'm late!”",
+     "Bold",
+     84,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "No worries,",
+     "ExtraBold",
+     124,
+     "green"
+    ],
+    [
+     "it happens.",
+     "ExtraBold",
+     124,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "SUBSCRIBE",
+   "voice": [
+    [
+     "en",
+     "Subscribe and level up your English every day!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Subscribe biar",
+     "ExtraBold",
+     104,
+     "ink"
+    ],
+    [
+     "bahasa Inggrismu",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "naik level tiap hari!",
+     "Bold",
+     80,
+     "ink"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "theme": "peach",
+ "scenes": [
+  {
+   "chip": "GANTI DONG",
+   "voice": [
+    [
+     "en",
+     "Tired of saying, how are you? Try these casual ones!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Bosan cuma bisa",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "“How are you?”",
+     "ExtraBold",
+     140,
+     "alert"
+    ],
+    [
+     "Coba yang lebih santai:",
+     "Bold",
+     70,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TEMAN AKRAB",
+   "voice": [
+    [
+     "en",
+     "For close friends: How's it going?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Buat teman akrab:",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "How's it going?",
+     "ExtraBold",
+     130,
+     "green"
+    ]
+   ]
+  },
+  {
+   "chip": "LAMA NGGAK KETEMU",
+   "voice": [
+    [
+     "en",
+     "Long time no see! What have you been up to?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Lama nggak ketemu:",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "Long time no see!",
+     "ExtraBold",
+     112,
+     "green"
+    ],
+    [
+     "What have you",
+     "ExtraBold",
+     112,
+     "ink"
+    ],
+    [
+     "been up to?",
+     "ExtraBold",
+     112,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "SIMPAN!",
+   "voice": [
+    [
+     "en",
+     "Save this video for your next chat!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Simpan video ini",
+     "ExtraBold",
+     104,
+     "ink"
+    ],
+    [
+     "biar nggak kaku",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "pas ngobrol!",
+     "Bold",
+     80,
+     "ink"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "theme": "peach",
+ "scenes": [
+  {
+   "chip": "JANGAN KEBALIK",
+   "voice": [
+    [
+     "en",
+     "Worth, or, worth it? Lots of people mix them up!"
+    ]
+   ],
+   "blocks": [
+    [
+     "“worth”",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "atau",
+     "Bold",
+     72,
+     "muted"
+    ],
+    [
+     "“worth it”?",
+     "ExtraBold",
+     130,
+     "ink"
+    ],
+    [
+     "Banyak yang kebalik!",
+     "Bold",
+     72,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "WORTH IT",
+   "voice": [
+    [
+     "en",
+     "At the end of a sentence, say, worth it. It's pricey, but totally worth it!"
+    ]
+   ],
+   "blocks": [
+    [
+     "worth it",
+     "ExtraBold",
+     140,
+     "green"
+    ],
+    [
+     "= sepadan (di akhir)",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "“Mahal, tapi",
+     "Bold",
+     72,
+     "muted"
+    ],
+    [
+     "worth it banget!”",
+     "Bold",
+     72,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "WORTH + ANGKA",
+   "voice": [
+    [
+     "en",
+     "Before a price or a noun, just say, worth. This phone is worth five million."
+    ]
+   ],
+   "blocks": [
+    [
+     "worth + harga",
+     "ExtraBold",
+     116,
+     "green"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "This phone is worth",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "five million.",
+     "ExtraBold",
+     104,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "SUBSCRIBE",
+   "voice": [
+    [
+     "en",
+     "Subscribe to keep your English, and your Jaksel, valid!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Subscribe biar",
+     "ExtraBold",
+     104,
+     "ink"
+    ],
+    [
+     "English & Jaksel-mu",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "makin valid!",
+     "ExtraBold",
+     104,
+     "ink"
+    ]
+   ]
+  }
+ ]
+}

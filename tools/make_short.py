@@ -14,7 +14,8 @@ Spec format:
 voice: list of [lang, text]; lang "id" (Indonesian) or "en" (English).
 voice_mode (top level, default "en_only"): only the English segments are spoken, in a natural
   English voice; Indonesian lines are written on screen only. Use "mixed" to speak both.
-blocks: [text, weight (Bold|ExtraBold), size px, color (ink|red|green|muted)]; empty text = spacer.
+blocks: [text, weight (Bold|ExtraBold), size px, color (ink|red|green|muted|alert)]; empty text = spacer.
+  "alert" is the same red with NO icon: use it for hook words that are not mistakes.
   An ExtraBold red block gets a red X icon (wrong); an ExtraBold green block gets a green check (right),
   at most one icon of each kind per scene.
 
@@ -32,7 +33,7 @@ THEMES = {
     "cream": (246, 241, 231), "mint": (232, 243, 236),
     "sky": (231, 240, 248), "peach": (250, 236, 226),
 }
-COL = {"ink": (29, 29, 27), "red": (206, 64, 44), "green": (39, 128, 84), "muted": (110, 104, 96)}
+COL = {"ink": (29, 29, 27), "red": (206, 64, 44), "alert": (206, 64, 44), "green": (39, 128, 84), "muted": (110, 104, 96)}
 CHIP = (255, 205, 77)
 FONT_DIR = "/usr/share/fonts/opentype/inter/"
 MODELS = os.path.expanduser("~/models")

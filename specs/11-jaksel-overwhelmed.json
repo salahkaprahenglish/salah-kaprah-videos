@@ -1,0 +1,151 @@
+{
+ "theme": "sky",
+ "scenes": [
+  {
+   "chip": "SERING SALAH",
+   "voice": [
+    [
+     "en",
+     "Everyone says, overwhelming. But do you use it right?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Sering bilang",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "“overwhelming”",
+     "ExtraBold",
+     120,
+     "alert"
+    ],
+    [
+     "tapi udah bener?",
+     "Bold",
+     80,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "ARTINYA",
+   "voice": [
+    [
+     "en",
+     "It's not just tired. It's when too many things hit you at once."
+    ]
+   ],
+   "blocks": [
+    [
+     "bukan cuma capek",
+     "Bold",
+     80,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "kewalahan",
+     "ExtraBold",
+     136,
+     "green"
+    ],
+    [
+     "karena terlalu banyak",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "hal sekaligus",
+     "Bold",
+     72,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "-ING vs -ED",
+   "voice": [
+    [
+     "en",
+     "This week is overwhelming. I feel overwhelmed."
+    ]
+   ],
+   "blocks": [
+    [
+     "This week is",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "overwhelming.",
+     "ExtraBold",
+     110,
+     "ink"
+    ],
+    [
+     "= penyebabnya",
+     "Bold",
+     66,
+     "muted"
+    ],
+    [
+     "I feel",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "overwhelmed.",
+     "ExtraBold",
+     110,
+     "green"
+    ],
+    [
+     "= perasaanmu",
+     "Bold",
+     66,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SIMPAN!",
+   "voice": [
+    [
+     "en",
+     "Save this for your next venting session!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Simpan video ini",
+     "ExtraBold",
+     104,
+     "ink"
+    ],
+    [
+     "biar nggak salah",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "pas lagi curhat!",
+     "Bold",
+     80,
+     "ink"
+    ]
+   ]
+  }
+ ]
+}

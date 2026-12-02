@@ -1,0 +1,133 @@
+{
+ "theme": "sky",
+ "scenes": [
+  {
+   "chip": "SALAH KAPRAH",
+   "voice": [
+    [
+     "en",
+     "Most people get this word wrong. Actually!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Banyak yang salah",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "arti kata ini:",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "“Actually”",
+     "ExtraBold",
+     150,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "ARTINYA",
+   "voice": [
+    [
+     "en",
+     "It doesn't mean, up to date. It means, in fact."
+    ]
+   ],
+   "blocks": [
+    [
+     "bukan “aktual”",
+     "ExtraBold",
+     116,
+     "red"
+    ],
+    [
+     "",
+     "Bold",
+     30,
+     "ink"
+    ],
+    [
+     "= sebenarnya",
+     "ExtraBold",
+     116,
+     "green"
+    ],
+    [
+     "= faktanya",
+     "Bold",
+     80,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "CONTOH",
+   "voice": [
+    [
+     "en",
+     "Actually, I don't agree with that."
+    ]
+   ],
+   "blocks": [
+    [
+     "Actually, I don't",
+     "ExtraBold",
+     112,
+     "green"
+    ],
+    [
+     "agree with that.",
+     "ExtraBold",
+     112,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "Sebenarnya, aku nggak setuju.",
+     "Bold",
+     66,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JUJUR!",
+   "voice": [
+    [
+     "en",
+     "Did you know this? Tell me in the comments!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Baru tahu",
+     "ExtraBold",
+     112,
+     "ink"
+    ],
+    [
+     "atau udah tahu?",
+     "ExtraBold",
+     112,
+     "ink"
+    ],
+    [
+     "Jawab di komentar!",
+     "Bold",
+     72,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

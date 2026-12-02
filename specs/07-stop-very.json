@@ -1,0 +1,127 @@
+{
+ "theme": "cream",
+ "scenes": [
+  {
+   "chip": "STOP",
+   "voice": [
+    [
+     "en",
+     "Stop saying, very, all the time!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Stop bilang",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "“very” terus!",
+     "ExtraBold",
+     150,
+     "red"
+    ]
+   ]
+  },
+  {
+   "chip": "GANTI #1",
+   "voice": [
+    [
+     "en",
+     "Very tired? Say, exhausted."
+    ]
+   ],
+   "blocks": [
+    [
+     "very tired",
+     "ExtraBold",
+     120,
+     "red"
+    ],
+    [
+     "",
+     "Bold",
+     30,
+     "ink"
+    ],
+    [
+     "exhausted",
+     "ExtraBold",
+     130,
+     "green"
+    ]
+   ]
+  },
+  {
+   "chip": "GANTI #2",
+   "voice": [
+    [
+     "en",
+     "Very hungry? Starving. Very cold? Freezing."
+    ]
+   ],
+   "blocks": [
+    [
+     "very hungry →",
+     "Bold",
+     80,
+     "muted"
+    ],
+    [
+     "starving",
+     "ExtraBold",
+     124,
+     "green"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "very cold →",
+     "Bold",
+     80,
+     "muted"
+    ],
+    [
+     "freezing",
+     "ExtraBold",
+     124,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "KOMENTAR",
+   "voice": [
+    [
+     "en",
+     "Write a sentence with, starving, in the comments!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Tulis 1 kalimat",
+     "ExtraBold",
+     104,
+     "ink"
+    ],
+    [
+     "pakai “starving”",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "di komentar!",
+     "Bold",
+     80,
+     "ink"
+    ]
+   ]
+  }
+ ]
+}

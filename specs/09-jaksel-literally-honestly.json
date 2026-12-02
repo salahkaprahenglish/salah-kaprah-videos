@@ -1,0 +1,151 @@
+{
+ "theme": "peach",
+ "scenes": [
+  {
+   "chip": "KAMUS JAKSEL",
+   "voice": [
+    [
+     "en",
+     "Don't call yourself a Jaksel kid until you know these two words!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Jangan ngaku",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "anak Jaksel",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "kalau belum tahu",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "arti 2 kata ini!",
+     "Bold",
+     80,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "KATA #1",
+   "voice": [
+    [
+     "en",
+     "Literally. It means, for real, not exaggerating. I literally just got here!"
+    ]
+   ],
+   "blocks": [
+    [
+     "literally",
+     "ExtraBold",
+     140,
+     "green"
+    ],
+    [
+     "= beneran, harfiah",
+     "Bold",
+     78,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "“Gue literally",
+     "Bold",
+     72,
+     "muted"
+    ],
+    [
+     "baru nyampe!”",
+     "Bold",
+     72,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KATA #2",
+   "voice": [
+    [
+     "en",
+     "Honestly. It means, to be honest. Honestly, this place is a bit overpriced."
+    ]
+   ],
+   "blocks": [
+    [
+     "honestly",
+     "ExtraBold",
+     140,
+     "green"
+    ],
+    [
+     "= jujur aja",
+     "Bold",
+     78,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "“Honestly, tempat ini",
+     "Bold",
+     72,
+     "muted"
+    ],
+    [
+     "agak overprice sih.”",
+     "Bold",
+     72,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JUJUR!",
+   "voice": [
+    [
+     "en",
+     "Which one do you use the most? Tell me in the comments!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Kamu paling sering",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "pakai yang mana?",
+     "ExtraBold",
+     104,
+     "ink"
+    ],
+    [
+     "Tulis di komentar!",
+     "Bold",
+     72,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

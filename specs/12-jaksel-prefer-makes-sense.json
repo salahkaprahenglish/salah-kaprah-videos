@@ -1,0 +1,133 @@
+{
+ "theme": "cream",
+ "scenes": [
+  {
+   "chip": "KAMUS JAKSEL",
+   "voice": [
+    [
+     "en",
+     "Jaksel slang, translated into normal Indonesian!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Bahasa Jaksel",
+     "ExtraBold",
+     120,
+     "alert"
+    ],
+    [
+     "diterjemahin ke",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "bahasa manusia",
+     "ExtraBold",
+     104,
+     "ink"
+    ],
+    [
+     "biasa!",
+     "Bold",
+     80,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "KATA #1",
+   "voice": [
+    [
+     "en",
+     "Prefer. It means, I'd rather choose."
+    ]
+   ],
+   "blocks": [
+    [
+     "prefer",
+     "ExtraBold",
+     150,
+     "green"
+    ],
+    [
+     "= lebih milih",
+     "Bold",
+     84,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "KATA #2 & #3",
+   "voice": [
+    [
+     "en",
+     "Makes sense. That's logical. At least. The minimum."
+    ]
+   ],
+   "blocks": [
+    [
+     "makes sense",
+     "ExtraBold",
+     116,
+     "green"
+    ],
+    [
+     "= masuk akal",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "at least",
+     "ExtraBold",
+     116,
+     "ink"
+    ],
+    [
+     "= setidaknya, minimal",
+     "Bold",
+     76,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "TANTANGAN",
+   "voice": [
+    [
+     "en",
+     "Use all three in one sentence. Comment below!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Bikin 1 kalimat",
+     "ExtraBold",
+     104,
+     "ink"
+    ],
+    [
+     "pakai 3 kata tadi",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "di komentar!",
+     "Bold",
+     80,
+     "ink"
+    ]
+   ]
+  }
+ ]
+}
