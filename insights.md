@@ -3,6 +3,9 @@
 File ini diperbarui otomatis oleh tugas evaluasi harian. Tugas produksi harian WAJIB membaca bagian "Rekomendasi aktif" sebelum memilih topik dan menulis hook.
 
 ## Rekomendasi aktif
+- Komentar pertama: isi firstCommentText dengan pertanyaan kuis/debat video itu (mis. "Jawabanmu A atau B? 👇"), supaya kolom komentar langsung hidup. Kalau Metricool menolak firstCommentText untuk salah satu platform, hapus field itu dan jadwalkan ulang tanpa komentar.
+- Caption TikTok/IG ramah pencarian: kalimat pertama caption memuat kata kunci yang orang ketik (mis. "arti I'm bored", "beda borrow dan lend", "bahasa Inggris yang benar"), lalu 4–5 hashtag niche (#belajarbahasainggris #bahasainggris #englishtips #grammarbahasainggris + 1 topik). Jangan pakai hashtag spam (#fyp #viral #foryou).
+- Platform: Instagram paling cepat merespons di hari pertama (lihat log 2026-12-02). TikTok akun baru (0 views di hari pertama) dan YouTube format baru belum bisa dinilai sebelum 48 jam; jangan ubah strategi platform sebelum ada data 3 hari.
 - Hook harus langsung konflik/plot twist di detik 0 (data video #01: 78% penonton swipe).
 - Belum cukup data untuk membandingkan seri SALAH KAPRAH vs KAMUS JAKSEL. Pertahankan campuran 60/40 sampai ada data minimal 5 video per seri.
 
