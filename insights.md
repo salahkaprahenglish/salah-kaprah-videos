@@ -29,6 +29,10 @@ Diubah oleh tugas evaluasi berdasarkan data; dibaca tugas produksi. Batas keras:
 
 ## Log evaluasi
 
+### 2026-12-02 21:50 (sumber: screenshot IG Reel insights dari Kev)
+- IG #01 "I'm boring" (umur ±4,7 jam): 744 views, 575 viewers, 33 likes, 0 komentar, 6 share, 10 save, 4 follow, rata-rata tonton 5 detik. Dibanding 21:20: +107 views, +8 likes, +1 save dalam 30 menit, masih naik.
+- Temuan: di IG, save dan share kuat (save 1,3% dari views), tapi komentar 0. Perlu pemancing komentar di IG (kuis di caption/komentar pertama). Watch time 5 detik: hook kuat, tapi tengah video perlu dipercepat. Ini mendukung tes DURASI versi "pendek".
+
 ### 2026-12-02 21:49 (sumber: screenshot YouTube Studio dari Kev)
 - YouTube #02 "Jangan pernah bilang I'm agree ke bule!" (format baru, 12 detik, hook konflik, kuis): 711 views dalam 2 jam 44 menit, 6 komentar, 8 likes. Pada jam pertama baru 17 views, lalu melonjak.
 - YouTube #01 (format lama, 34 detik): total 529 views (±300 di 3 jam pertama), 0 komentar.
