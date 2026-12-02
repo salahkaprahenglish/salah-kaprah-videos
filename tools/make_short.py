@@ -122,7 +122,15 @@ def layout(scene):
         limit = W - 200 - (ICON + 20 if (w == "ExtraBold" and c in ("red", "green")) else 0)
         while text and probe.textlength(text, font=f) > limit and size > 40:
             size -= 4; f = font(w, size)
-        rows.append((text, w, f, size, c))
+        rows.append((text, w, f, size, c, scene["blocks"][len(rows)][2]))
+    # lines that share a style (e.g. quiz options A/B) shrink together, so they stay the same size
+    for key in {(r[1], r[5]) for r in rows if r[0]}:
+        group = [i for i, r in enumerate(rows) if r[0] and (r[1], r[5]) == key]
+        m = min(rows[i][3] for i in group)
+        for i in group:
+            t, w, _, _, c, o = rows[i]
+            rows[i] = (t, w, font(w, m), m, c, o)
+    rows = [r[:5] for r in rows]
     chip_h, gap = 90, 46
     total = chip_h + gap + sum(int(r[3] * 1.2) for r in rows)
     y = max(220, (H - total) // 2 - 120)
