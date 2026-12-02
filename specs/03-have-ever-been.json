@@ -1,0 +1,10 @@
+{"theme":"mint","scenes":[
+ {"chip":"SALAH KAPRAH","voice":[["id","Masih bilang"],["en","I have ever been to Bali?"]],
+  "blocks":[["Masih bilang","Bold",84,"muted"],["“I have ever","ExtraBold",112,"red"],["been to Bali”?","ExtraBold",112,"red"]]},
+ {"chip":"YANG BENAR","voice":[["id","Di kalimat biasa, buang"],["en","ever."],["en","I have been to Bali."]],
+  "blocks":[["I have been","ExtraBold",120,"green"],["to Bali.","ExtraBold",120,"green"],["","Bold",30,"ink"],["tanpa “ever”","Bold",76,"ink"]]},
+ {"chip":"KAPAN PAKAI EVER","voice":[["id","Ever dipakai buat pertanyaan."],["en","Have you ever been to Bali?"]],
+  "blocks":[["Have you ever","ExtraBold",112,"green"],["been to Bali?","ExtraBold",112,"green"],["","Bold",30,"ink"],["“ever” = pernah, di pertanyaan","Bold",64,"ink"]]},
+ {"chip":"KUIS","voice":[["id","Mana yang benar?"],["en","I have ever seen snow,"],["id","atau"],["en","I have seen snow?"],["id","Jawab di komentar."]],
+  "blocks":[["Mana yang benar?","Bold",76,"ink"],["","Bold",30,"ink"],["A. I have ever seen snow","ExtraBold",84,"ink"],["B. I have seen snow","ExtraBold",84,"ink"],["","Bold",30,"ink"],["Jawab di komentar","Bold",66,"muted"]]}
+]}
