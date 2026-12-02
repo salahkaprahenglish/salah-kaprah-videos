@@ -29,6 +29,10 @@ Diubah oleh tugas evaluasi berdasarkan data; dibaca tugas produksi. Batas keras:
 
 ## Log evaluasi
 
+### 2026-12-03 05:19 (sumber: screenshot YouTube Studio dari Kev)
+- YouTube #02 "I'm agree" (durasi 16 detik, umur ±10 jam): 1,0K views, watch time 1,0 jam, jadi rata-rata ±3,6 detik per view (±22% durasi). Dari 711 views pukul 21:49, bertambah ±300 dalam semalam.
+- Temuan: jangkauan bagus, tapi kebanyakan penonton swipe di 3–4 detik pertama. Prioritas: perkuat detik 0–3 (kalimat salah dan pertanyaan langsung terlihat, teks lebih besar) dan perpendek durasi. Ini mendukung tes DURASI versi "pendek" (8–11 detik).
+
 ### 2026-12-02 21:50 (sumber: screenshot IG Reel insights dari Kev)
 - IG #01 "I'm boring" (umur ±4,7 jam): 744 views, 575 viewers, 33 likes, 0 komentar, 6 share, 10 save, 4 follow, rata-rata tonton 5 detik. Dibanding 21:20: +107 views, +8 likes, +1 save dalam 30 menit, masih naik.
 - Temuan: di IG, save dan share kuat (save 1,3% dari views), tapi komentar 0. Perlu pemancing komentar di IG (kuis di caption/komentar pertama). Watch time 5 detik: hook kuat, tapi tengah video perlu dipercepat. Ini mendukung tes DURASI versi "pendek".
