@@ -29,6 +29,10 @@ Diubah oleh tugas evaluasi berdasarkan data; dibaca tugas produksi. Batas keras:
 
 ## Log evaluasi
 
+### 2026-12-03 05:22 (sumber: screenshot profil TikTok dari Kev)
+- TikTok: #01, #02 dan #03 semuanya 0 views (umur 7–12 jam), 0 follower, 0 likes. Semua video tampil publik di grid profil.
+- Temuan: 0 views setelah 12 jam berarti video tidak didistribusikan sama sekali (akun baru/dibatasi atau post lewat API ditahan). Tindakan: Kev cek status akun dan uji 1 video yang diunggah manual dari aplikasi TikTok. Jangan ubah strategi platform lain; IG dan YouTube jalan normal.
+
 ### 2026-12-03 05:21 (sumber: screenshot IG Reel insights dari Kev)
 - IG #01 "I'm boring" (umur ±12 jam): 1.455 views, 1.218 viewers, 50 likes, 0 komentar, 1 repost, 16 share, 17 save, 7 follow, rata-rata tonton 9 detik (naik dari 5 detik pukul 21:50). Semalam bertambah ±700 views; share naik 6→16, save naik 10→17.
 - Temuan: IG adalah platform terkuat sejauh ini (views ±1,5× YouTube #02, share/save jauh lebih tinggi). Penonton malam/subuh menonton lebih lama. Komentar tetap 0, jadi pemancing komentar khusus IG (pertanyaan kuis di caption + komentar pertama) jadi prioritas. Kandidat slot tambahan: jadwal posting IG malam.
