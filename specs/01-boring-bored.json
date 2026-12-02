@@ -1,0 +1,12 @@
+{"theme":"sky","series":"SALAH KAPRAH #01","scenes":[
+ {"chip":"JANGAN!","voice":[["en","Feeling bored? Never say, I'm boring!"]],
+  "blocks":[["Lagi bosan,","Bold",84,"ink"],["jangan bilang","Bold",84,"ink"],["“I'm boring”!","ExtraBold",136,"red"]]},
+ {"chip":"ARTINYA","voice":[["en","I'm boring, means, I am a boring person."]],
+  "blocks":[["I'm boring","ExtraBold",130,"alert"],["","Bold",24,"ink"],["= aku orang yang","Bold",78,"ink"],["membosankan","ExtraBold",104,"ink"]]},
+ {"chip":"YANG BENAR","voice":[["en","If you feel bored, just say, I'm bored."]],
+  "blocks":[["I'm bored","ExtraBold",150,"green"],["","Bold",24,"ink"],["= aku lagi bosan","Bold",80,"ink"]]},
+ {"chip":"CARA INGAT","voice":[["en","E D is how you feel. I N G is what makes you feel it."]],
+  "blocks":[["-ED","ExtraBold",140,"ink"],["= perasaanmu","Bold",76,"ink"],["","Bold",24,"ink"],["-ING","ExtraBold",140,"ink"],["= penyebabnya","Bold",76,"ink"]]},
+ {"chip":"KUIS","voice":[["en","After a long day at work. I'm tired, or, I'm tiring? Comment below!"]],
+  "blocks":[["Habis kerja seharian:","Bold",76,"ink"],["","Bold",24,"ink"],["A. I'm tired","ExtraBold",104,"ink"],["B. I'm tiring","ExtraBold",104,"ink"],["","Bold",24,"ink"],["Jawab di komentar","Bold",66,"muted"]]}
+]}
