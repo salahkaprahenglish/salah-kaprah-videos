@@ -29,6 +29,10 @@ Diubah oleh tugas evaluasi berdasarkan data; dibaca tugas produksi. Batas keras:
 
 ## Log evaluasi
 
+### 2026-12-03 05:21 (sumber: screenshot IG Reel insights dari Kev)
+- IG #01 "I'm boring" (umur ±12 jam): 1.455 views, 1.218 viewers, 50 likes, 0 komentar, 1 repost, 16 share, 17 save, 7 follow, rata-rata tonton 9 detik (naik dari 5 detik pukul 21:50). Semalam bertambah ±700 views; share naik 6→16, save naik 10→17.
+- Temuan: IG adalah platform terkuat sejauh ini (views ±1,5× YouTube #02, share/save jauh lebih tinggi). Penonton malam/subuh menonton lebih lama. Komentar tetap 0, jadi pemancing komentar khusus IG (pertanyaan kuis di caption + komentar pertama) jadi prioritas. Kandidat slot tambahan: jadwal posting IG malam.
+
 ### 2026-12-03 05:19 (sumber: screenshot YouTube Studio dari Kev)
 - YouTube #02 "I'm agree" (durasi 16 detik, umur ±10 jam): 1,0K views, watch time 1,0 jam, jadi rata-rata ±3,6 detik per view (±22% durasi). Dari 711 views pukul 21:49, bertambah ±300 dalam semalam.
 - Temuan: jangkauan bagus, tapi kebanyakan penonton swipe di 3–4 detik pertama. Prioritas: perkuat detik 0–3 (kalimat salah dan pertanyaan langsung terlihat, teks lebih besar) dan perpendek durasi. Ini mendukung tes DURASI versi "pendek" (8–11 detik).
