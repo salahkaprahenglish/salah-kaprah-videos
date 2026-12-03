@@ -191,7 +191,7 @@ def layout(scene):
     extra = table_els(scene.get("table")) + bar_els(scene.get("bars"))
     chip_h, gap = 90, 46
     total = chip_h + gap + sum(int(r[3] * 1.2) for r in rows) + sum(e["h"] + e["gap"] for e in extra)
-    y = max(220, (H - total) // 2 - 120) if H > W else max(140, (H - total) // 2 - 20)
+    y = max(490, (H - total) // 2 - 120) if H > W else max(140, (H - total) // 2 - 20)
     cf = font("ExtraBold", 46); tw = probe.textlength(scene["chip"], font=cf)
     chip = Image.new("RGBA", (int(tw + 64), chip_h), (0, 0, 0, 0)); cd = ImageDraw.Draw(chip)
     cd.rounded_rectangle((0, 0, int(tw + 63), chip_h - 1), 45, fill=CHIP)

@@ -1,0 +1,181 @@
+{
+ "theme": "cream",
+ "series": "PILIH INSTANSI #4",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "CPNS 2024",
+   "voice": [
+    [
+     "id",
+     "Ini lima instansi pusat yang paling diserbu pelamar di CPNS dua ribu dua puluh empat!"
+    ]
+   ],
+   "blocks": [
+    [
+     "5 instansi",
+     "ExtraBold",
+     130,
+     "ink"
+    ],
+    [
+     "paling diserbu",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "pelamar CPNS",
+     "Bold",
+     80,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JUMLAH PELAMAR",
+   "voice": [
+    [
+     "id",
+     "Kemenkumham paling banyak, sekitar empat ratus sembilan puluh ribu pelamar. Disusul Kemenag, Kemenkes, Kejaksaan, dan Kominfo."
+    ]
+   ],
+   "blocks": [
+    [
+     "Data 6 Sep 2024, detikFinance",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kemenkumham",
+      490442,
+      "490 rb",
+      true
+     ],
+     [
+      "Kemenag",
+      209241,
+      "209 rb"
+     ],
+     [
+      "Kemenkes",
+      94155,
+      "94 rb"
+     ],
+     [
+      "Kejaksaan",
+      76204,
+      "76 rb"
+     ],
+     [
+      "Kominfo",
+      72696,
+      "73 rb"
+     ]
+    ],
+    "size": 46
+   }
+  },
+  {
+   "chip": "PLOT TWIST",
+   "voice": [
+    [
+     "id",
+     "Tapi banyak pelamar belum tentu paling ketat. Kalau dibagi jumlah kursi, Kominfo ternyata nomor dua paling ketat, sekitar tujuh belas orang per kursi!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Dibagi jumlah kursi:",
+     "Bold",
+     64,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Instansi",
+      "Kursi",
+      "Per kursi"
+     ],
+     [
+      "Kemenkumham",
+      "9.070",
+      "±54"
+     ],
+     [
+      "Kominfo",
+      "4.215",
+      "±17"
+     ],
+     [
+      "Kemenkes",
+      "8.607",
+      "±11"
+     ],
+     [
+      "Kemenag",
+      "20.772",
+      "±10"
+     ],
+     [
+      "Kejaksaan",
+      "9.694",
+      "±8"
+     ]
+    ],
+    "highlight": [
+     2
+    ],
+    "size": 42
+   }
+  },
+  {
+   "chip": "KAMU?",
+   "voice": [
+    [
+     "id",
+     "Instansi incaranmu ada di daftar ini? Tulis di komentar!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Incaranmu",
+     "ExtraBold",
+     120,
+     "ink"
+    ],
+    [
+     "yang mana?",
+     "ExtraBold",
+     120,
+     "alert"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Tulis di komentar",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "nama instansi 2024, sekarang ada yang berubah",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
