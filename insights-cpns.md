@@ -22,6 +22,7 @@ YPP tier pertama: 500 subscriber + 3 juta views Shorts publik dalam 90 hari ATAU
 - Hook scene 1 maksimal ±8 kata, angka/kata kunci paling besar.
 - Komentar pertama selalu berisi kuis A/B atau pertanyaan ("Kamu daftar di instansi apa?").
 - Caption: kalimat pertama memuat kata kunci yang dicari (gaji cpns 2026, formasi cpns, jadwal skd, latihan soal tiu) + 4-5 hashtag niche (#cpns2026 #infocpns + topik). Tanpa #fyp/#viral.
+- Short maksimal ±28 detik (narasi per scene 1 kalimat pendek). Data pertama: Short 38 detik ditonton rata-rata ±11 detik (±30%).
 - Video panjang: target 6-8 menit, 25-40 scene, banyak tabel/grafik, bab bernomor di awal.
 
 ## Konfigurasi aktif
@@ -33,4 +34,8 @@ YPP tier pertama: 500 subscriber + 3 juta views Shorts publik dalam 90 hari ATAU
 - tes_aktif: belum ada (tunggu ≥ 3 hari data).
 
 ## Log evaluasi
-(belum ada)
+
+### 2026-12-03 13:43 (sumber: screenshot YouTube Studio dari Kev)
+- C01 "Gaji CPNS S1 sebulan berapa?" (Short 38 detik, suara Ardi, umur ±78 menit): 188 views, 183 dari Shorts feed, stayed to watch 43,6% (swiped 56,4%), watch time 0,6 jam (±11,5 detik per view, ±30% durasi), 1 like, 0 subscriber. Mulai naik ±50 menit setelah tayang.
+- Temuan: video CPNS pertama langsung didorong Shorts feed walau channel baru ganti niche. Stayed to watch 43,6% jauh di atas video Inggris format lama (21,8%), masuk kisaran "lumayan". Kelemahan: durasi 38 detik terlalu panjang untuk rata-rata tonton ±11 detik.
+- Diterapkan: rekomendasi Short maks ±28 detik.
