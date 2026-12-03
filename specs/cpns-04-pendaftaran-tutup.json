@@ -1,0 +1,142 @@
+{
+ "theme": "peach",
+ "series": "ROAD TO NIP #1",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "CPNS 2026",
+   "voice": [
+    [
+     "id",
+     "Pendaftaran CPNS 2026 tutup dua puluh satu Desember! Ini jadwal pentingnya."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pendaftaran tutup",
+     "ExtraBold",
+     120,
+     "ink"
+    ],
+    [
+     "21 Desember!",
+     "ExtraBold",
+     160,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "JADWAL",
+   "voice": [
+    [
+     "id",
+     "Pengumuman administrasi sekitar awal Januari, ujian SKD bulan Februari, lalu SKB akhir Maret sampai April."
+    ]
+   ],
+   "blocks": [
+    [
+     "Administrasi: 5–8 Jan",
+     "ExtraBold",
+     84,
+     "ink"
+    ],
+    [
+     "SKD: 2–21 Feb",
+     "ExtraBold",
+     84,
+     "alert"
+    ],
+    [
+     "SKB: 30 Mar–12 Apr",
+     "ExtraBold",
+     84,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "GARIS FINIS",
+   "voice": [
+    [
+     "id",
+     "Hasil akhir sekitar pertengahan April, dan NIP direncanakan mulai Juni 2027. Jadwal ini masih bisa berubah, ya."
+    ]
+   ],
+   "blocks": [
+    [
+     "Hasil akhir: 15–20 Apr",
+     "ExtraBold",
+     84,
+     "ink"
+    ],
+    [
+     "NIP: mulai 1 Jun 2027",
+     "ExtraBold",
+     84,
+     "alert"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "jadwal bisa berubah",
+     "Bold",
+     54,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KUIS",
+   "voice": [
+    [
+     "id",
+     "Kamu sudah daftar belum? Jawab A atau B di komentar!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Kamu sudah daftar?",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "A) Sudah",
+     "ExtraBold",
+     110,
+     "ink"
+    ],
+    [
+     "B) Belum",
+     "ExtraBold",
+     110,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Jawab A atau B di komentar",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

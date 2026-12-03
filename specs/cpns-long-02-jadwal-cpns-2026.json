@@ -1,0 +1,443 @@
+{
+ "format": "landscape",
+ "theme": "sky",
+ "series": "ROAD TO NIP",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "CPNS 2026",
+   "voice": [
+    [
+     "id",
+     "Pendaftaran CPNS 2026 sudah dibuka! Ini jadwal lengkapnya, dari pendaftaran sampai penetapan NIP, plus apa yang harus kamu siapkan di tiap tahap."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jadwal lengkap CPNS 2026",
+     "ExtraBold",
+     120,
+     "ink"
+    ],
+    [
+     "dari daftar sampai NIP",
+     "ExtraBold",
+     120,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "FORMASI",
+   "voice": [
+    [
+     "id",
+     "Tahun ini ada seratus lima puluh empat ribu lima puluh dua formasi CPNS."
+    ]
+   ],
+   "blocks": [
+    [
+     "154.052",
+     "ExtraBold",
+     200,
+     "alert"
+    ],
+    [
+     "formasi CPNS 2026",
+     "Bold",
+     84,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "CATATAN",
+   "voice": [
+    [
+     "id",
+     "Satu catatan penting. Jadwal setelah pendaftaran masih bisa berubah, jadi selalu cek pengumuman resmi di SSCASN."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jadwal setelah pendaftaran",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "masih bisa berubah",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "cek resmi: sscasn.bkn.go.id",
+     "Bold",
+     60,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TAHAP 1",
+   "voice": [
+    [
+     "id",
+     "Tahap pertama, pendaftaran. Dibuka dua puluh tujuh November, dan tutup dua puluh satu Desember 2026."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pendaftaran",
+     "ExtraBold",
+     140,
+     "ink"
+    ],
+    [
+     "27 Nov s.d. 21 Des 2026",
+     "ExtraBold",
+     110,
+     "alert"
+    ],
+    [
+     "lewat sscasn.bkn.go.id",
+     "Bold",
+     60,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SARAN",
+   "voice": [
+    [
+     "id",
+     "Saranku, jangan daftar di hari terakhir. Menjelang penutupan, situsnya biasanya ramai banget."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jangan daftar mepet!",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "menjelang penutupan biasanya ramai",
+     "Bold",
+     68,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "TAHAP 2",
+   "voice": [
+    [
+     "id",
+     "Tahap kedua, seleksi administrasi. Hasilnya diumumkan sekitar lima sampai delapan Januari 2027."
+    ]
+   ],
+   "blocks": [
+    [
+     "Seleksi administrasi",
+     "ExtraBold",
+     120,
+     "ink"
+    ],
+    [
+     "Hasil: 5 s.d. 8 Jan 2027",
+     "ExtraBold",
+     104,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "MASA SANGGAH",
+   "voice": [
+    [
+     "id",
+     "Kalau tidak lolos administrasi, masih ada masa sanggah, sekitar sembilan sampai tiga belas Januari."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tidak lolos administrasi?",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "Sanggah: 9 s.d. 13 Jan",
+     "ExtraBold",
+     110,
+     "alert"
+    ],
+    [
+     "hasil setelah sanggah: 14 s.d. 16 Jan",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TAHAP 3",
+   "voice": [
+    [
+     "id",
+     "Tahap ketiga, yang paling menentukan, ujian SKD. Rencananya tanggal dua sampai dua puluh satu Februari 2027. Jadwal dan lokasi ujianmu diumumkan sekitar akhir Januari."
+    ]
+   ],
+   "blocks": [
+    [
+     "Ujian SKD",
+     "ExtraBold",
+     150,
+     "ink"
+    ],
+    [
+     "2 s.d. 21 Feb 2027",
+     "ExtraBold",
+     120,
+     "alert"
+    ],
+    [
+     "jadwal & lokasi: 27 Jan s.d. 1 Feb",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SKD",
+   "voice": [
+    [
+     "id",
+     "SKD terdiri dari tiga tes, TWK, TIU, dan TKP, dikerjakan di komputer dengan sistem CAT."
+    ]
+   ],
+   "blocks": [
+    [
+     "TWK  •  TIU  •  TKP",
+     "ExtraBold",
+     130,
+     "ink"
+    ],
+    [
+     "dikerjakan dengan sistem CAT",
+     "Bold",
+     72,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "HASIL SKD",
+   "voice": [
+    [
+     "id",
+     "Hasil SKD diumumkan sekitar satu sampai tujuh Maret 2027."
+    ]
+   ],
+   "blocks": [
+    [
+     "Hasil SKD",
+     "Bold",
+     90,
+     "ink"
+    ],
+    [
+     "1 s.d. 7 Mar 2027",
+     "ExtraBold",
+     140,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "TAHAP 4",
+   "voice": [
+    [
+     "id",
+     "Tahap keempat, ujian SKB, sesuai bidang jabatan. SKB dengan CAT sekitar tiga puluh Maret sampai enam April, dan yang non CAT sekitar tiga sampai dua belas April."
+    ]
+   ],
+   "blocks": [
+    [
+     "Ujian SKB",
+     "ExtraBold",
+     150,
+     "ink"
+    ],
+    [
+     "CAT: 30 Mar s.d. 6 Apr",
+     "ExtraBold",
+     104,
+     "alert"
+    ],
+    [
+     "non-CAT: 3 s.d. 12 Apr 2027",
+     "Bold",
+     64,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "PENGUMUMAN AKHIR",
+   "voice": [
+    [
+     "id",
+     "Nilai SKD dan SKB digabung, lalu hasil akhirnya diumumkan sekitar lima belas sampai dua puluh April 2027."
+    ]
+   ],
+   "blocks": [
+    [
+     "Hasil akhir",
+     "Bold",
+     90,
+     "ink"
+    ],
+    [
+     "15 s.d. 20 Apr 2027",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "nilai SKD + SKB digabung",
+     "Bold",
+     60,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "GARIS FINIS",
+   "voice": [
+    [
+     "id",
+     "Setelah itu pengisian data, dan penetapan NIP direncanakan mulai satu Juni 2027. Ini garis finisnya!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Penetapan NIP",
+     "ExtraBold",
+     140,
+     "ink"
+    ],
+    [
+     "mulai 1 Jun 2027",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "rencana, bisa bergeser",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "RINGKASNYA",
+   "voice": [
+    [
+     "id",
+     "Jadi ringkasnya. Desember daftar, Januari administrasi, Februari SKD, Maret sampai April SKB, dan Juni NIP."
+    ]
+   ],
+   "blocks": [
+    [
+     "Des: daftar",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "Jan: administrasi",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "Feb: SKD",
+     "ExtraBold",
+     76,
+     "alert"
+    ],
+    [
+     "Mar s.d. Apr: SKB",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "Jun: NIP",
+     "Bold",
+     76,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "MULAI SEKARANG",
+   "voice": [
+    [
+     "id",
+     "Dari sekarang ke SKD tinggal sekitar dua bulan. Jadi mulai latihan soal dari sekarang, jangan tunggu pengumuman administrasi."
+    ]
+   ],
+   "blocks": [
+    [
+     "SKD tinggal ±2 bulan",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "mulai latihan soal dari sekarang",
+     "Bold",
+     72,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "KOMENTAR",
+   "voice": [
+    [
+     "id",
+     "Kamu daftar di instansi apa? Tulis di komentar ya. Subscribe juga, karena sebentar lagi kita bagikan latihan soal SKD tiap hari!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Kamu daftar di mana?",
+     "ExtraBold",
+     120,
+     "ink"
+    ],
+    [
+     "Tulis di komentar",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "Subscribe untuk latihan SKD harian",
+     "Bold",
+     60,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

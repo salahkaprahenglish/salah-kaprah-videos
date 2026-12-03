@@ -13,6 +13,8 @@ Spec format:
   ]
 }
 voice: list of [lang, text]; lang "id" (Indonesian) or "en" (English).
+format (top level, optional): "landscape" renders 1920x1080 (long YouTube video, many scenes,
+  progress bar instead of dots). Default is the 1080x1920 short.
 music (top level, optional): true adds a soft synthesised background loop (use for text-only
   videos: voice lists may be empty, then each scene lasts long enough to read its text).
 voice_mode (top level, default "en_only"): only the English segments are spoken, in a natural
@@ -184,7 +186,7 @@ def layout(scene):
     rows = [r[:5] for r in rows]
     chip_h, gap = 90, 46
     total = chip_h + gap + sum(int(r[3] * 1.2) for r in rows)
-    y = max(220, (H - total) // 2 - 120)
+    y = max(220, (H - total) // 2 - 120) if H > W else max(140, (H - total) // 2 - 20)
     cf = font("ExtraBold", 46); tw = probe.textlength(scene["chip"], font=cf)
     chip = Image.new("RGBA", (int(tw + 64), chip_h), (0, 0, 0, 0)); cd = ImageDraw.Draw(chip)
     cd.rounded_rectangle((0, 0, int(tw + 63), chip_h - 1), 45, fill=CHIP)
@@ -259,10 +261,15 @@ def render_scene(scene, idx, n_scenes, dur, bg, out_path, sfx_track, t0, series=
                     ix = int(e["cx"] + e["img"].width / 2 + 20 + ICON / 2 - ic.width / 2)
                     iy = int(e["cy"] - ic.height / 2)
                     frame.paste(ic, (ix, iy), ic)
-        d = ImageDraw.Draw(frame); x0 = W / 2 - (n_scenes * 40 - 22) / 2
-        for j in range(n_scenes):
-            cx = x0 + j * 40
-            d.ellipse((cx, 1500, cx + 18, 1518), fill=COL["ink"] if j <= idx else (214, 207, 194))
+        d = ImageDraw.Draw(frame)
+        if W > H:  # landscape (long video): thin progress bar at the bottom instead of dots
+            d.rectangle((0, H - 10, W, H), fill=(214, 207, 194))
+            d.rectangle((0, H - 10, int(W * (idx + t / max(dur, 0.1)) / n_scenes), H), fill=COL["ink"])
+        else:
+            x0 = W / 2 - (n_scenes * 40 - 22) / 2
+            for j in range(n_scenes):
+                cx = x0 + j * 40
+                d.ellipse((cx, 1500, cx + 18, 1518), fill=COL["ink"] if j <= idx else (214, 207, 194))
         z = 1.0 + 0.045 * (t / max(dur, 0.1))  # slow zoom-in
         if z > 1.0005:
             cw, ch = W / z, H / z
@@ -270,8 +277,9 @@ def render_scene(scene, idx, n_scenes, dur, bg, out_path, sfx_track, t0, series=
         if series:  # small series tag, top-left, not zoomed so it stays put
             d = ImageDraw.Draw(frame); sf_ = font("ExtraBold", 38)
             tw = d.textlength(series, font=sf_)
-            d.rounded_rectangle((70, 400, 70 + tw + 44, 400 + 64), 32, fill=COL["ink"])
-            d.text((70 + 22, 400 + 32), series, font=sf_, fill=(255, 255, 255), anchor="lm")
+            ty = 400 if H > W else 50
+            d.rounded_rectangle((70, ty, 70 + tw + 44, ty + 64), 32, fill=COL["ink"])
+            d.text((70 + 22, ty + 32), series, font=sf_, fill=(255, 255, 255), anchor="lm")
         proc.stdin.write(frame.tobytes())
     proc.stdin.close()
     if proc.wait() != 0:
@@ -280,7 +288,10 @@ def render_scene(scene, idx, n_scenes, dur, bg, out_path, sfx_track, t0, series=
 
 
 def main(spec_path, out_path):
+    global W, H
     spec = json.load(open(spec_path))
+    if spec.get("format") == "landscape":  # 16:9 long video for YouTube
+        W, H = 1920, 1080
     bg = THEMES.get(spec.get("theme", "cream"), THEMES["cream"])
     scenes = spec["scenes"]
     k = Kokoro(f"{MODELS}/kokoro-v1.0.int8.onnx", f"{MODELS}/voices-v1.0.bin")

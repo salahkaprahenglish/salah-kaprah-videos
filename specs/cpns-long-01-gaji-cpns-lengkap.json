@@ -1,0 +1,641 @@
+{
+ "format": "landscape",
+ "theme": "mint",
+ "series": "GAJI CPNS 2026",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "CPNS 2026",
+   "voice": [
+    [
+     "id",
+     "Kamu lagi daftar CPNS 2026? Sebelum pilih instansi, kamu harus tahu dulu, gaji CPNS itu sebenarnya berapa. Di video ini kita hitung bareng, langkah demi langkah."
+    ]
+   ],
+   "blocks": [
+    [
+     "Gaji CPNS S1",
+     "ExtraBold",
+     140,
+     "ink"
+    ],
+    [
+     "sebenarnya berapa?",
+     "ExtraBold",
+     140,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "ISI VIDEO",
+   "voice": [
+    [
+     "id",
+     "Ada lima hal yang kita bahas. Gaji pokok, aturan delapan puluh persen untuk CPNS, tunjangan kinerja, contoh hitungan, dan cara cek instansi incaranmu."
+    ]
+   ],
+   "blocks": [
+    [
+     "1. Gaji pokok",
+     "Bold",
+     68,
+     "ink"
+    ],
+    [
+     "2. Aturan 80% untuk CPNS",
+     "Bold",
+     68,
+     "ink"
+    ],
+    [
+     "3. Tunjangan kinerja (tukin)",
+     "Bold",
+     68,
+     "ink"
+    ],
+    [
+     "4. Contoh hitungan",
+     "Bold",
+     68,
+     "ink"
+    ],
+    [
+     "5. Cara cek instansimu",
+     "Bold",
+     68,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "1. GAJI POKOK",
+   "voice": [
+    [
+     "id",
+     "Pertama, gaji pokok. Gaji pokok PNS diatur dalam Peraturan Pemerintah nomor 5 tahun 2024, dan tabelnya sama untuk semua instansi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Diatur PP 5/2024",
+     "ExtraBold",
+     120,
+     "ink"
+    ],
+    [
+     "tabelnya sama di semua instansi",
+     "Bold",
+     72,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "GAJI POKOK",
+   "voice": [
+    [
+     "id",
+     "Besarnya ditentukan oleh dua hal, golongan dan masa kerja. Makin tinggi golongan dan makin lama masa kerjamu, makin besar gaji pokoknya."
+    ]
+   ],
+   "blocks": [
+    [
+     "Ditentukan oleh:",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "golongan + masa kerja",
+     "ExtraBold",
+     120,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "LULUSAN S1",
+   "voice": [
+    [
+     "id",
+     "Lulusan S satu masuk golongan tiga A. Gaji pokok terendahnya dua juta tujuh ratus delapan puluh lima ribu tujuh ratus rupiah."
+    ]
+   ],
+   "blocks": [
+    [
+     "Golongan III/a",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "Rp2.785.700",
+     "ExtraBold",
+     170,
+     "ink"
+    ],
+    [
+     "gaji pokok terendah III/a",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "PER DESEMBER 2026",
+   "voice": [
+    [
+     "id",
+     "Sampai sekarang, belum ada kenaikan gaji pokok lagi sejak 2024. Jadi tabelnya masih pakai PP 5 tahun 2024."
+    ]
+   ],
+   "blocks": [
+    [
+     "Belum ada kenaikan",
+     "ExtraBold",
+     120,
+     "alert"
+    ],
+    [
+     "sejak 2024",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "tabel masih PP 5/2024",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "2. ATURAN 80%",
+   "voice": [
+    [
+     "id",
+     "Kedua, ini yang sering bikin kaget. Selama masih CPNS, kamu belum terima gaji pokok penuh."
+    ]
+   ],
+   "blocks": [
+    [
+     "CPNS belum terima",
+     "Bold",
+     90,
+     "ink"
+    ],
+    [
+     "gaji pokok penuh",
+     "ExtraBold",
+     140,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "ATURAN 80%",
+   "voice": [
+    [
+     "id",
+     "CPNS cuma dapat delapan puluh persen dari gaji pokok. Aturannya ada di PP 7 tahun 1977. Setelah diangkat jadi PNS, baru dapat seratus persen."
+    ]
+   ],
+   "blocks": [
+    [
+     "CPNS dapat 80%",
+     "ExtraBold",
+     140,
+     "ink"
+    ],
+    [
+     "sampai diangkat jadi PNS",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "PP 7/1977 Pasal 5",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "CONTOH S1",
+   "voice": [
+    [
+     "id",
+     "Jadi untuk S satu, delapan puluh persen dari dua koma tujuh delapan juta, hasilnya sekitar dua koma dua juta rupiah."
+    ]
+   ],
+   "blocks": [
+    [
+     "80% × Rp2.785.700",
+     "Bold",
+     90,
+     "ink"
+    ],
+    [
+     "= Rp2.228.560",
+     "ExtraBold",
+     150,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "3. TUKIN",
+   "voice": [
+    [
+     "id",
+     "Ketiga, tunjangan kinerja atau tukin. Nah, inilah yang bikin gaji PNS beda jauh antar instansi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tunjangan kinerja",
+     "ExtraBold",
+     140,
+     "ink"
+    ],
+    [
+     "pembeda utama gaji PNS",
+     "Bold",
+     80,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "TUKIN",
+   "voice": [
+    [
+     "id",
+     "Tiap kementerian dan lembaga punya Peraturan Presiden sendiri soal tukin. Kalau di pemerintah daerah, namanya TPP, tambahan penghasilan pegawai, dan aturannya beda tiap daerah."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tiap instansi punya",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "Perpres sendiri",
+     "ExtraBold",
+     140,
+     "ink"
+    ],
+    [
+     "Pemda: TPP, beda tiap daerah",
+     "Bold",
+     60,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KELAS JABATAN",
+   "voice": [
+    [
+     "id",
+     "Besarnya tukin ikut kelas jabatan. Makin tinggi kelas jabatannya, makin besar tukinnya."
+    ]
+   ],
+   "blocks": [
+    [
+     "Besarnya ikut",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "kelas jabatan",
+     "ExtraBold",
+     160,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "CONTOH KEMENKUM",
+   "voice": [
+    [
+     "id",
+     "Contohnya di Kementerian Hukum. Kelas jabatan tujuh, tukinnya tiga koma sembilan juta. Kelas delapan, empat koma enam juta."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kelas 7: Rp3.915.950",
+     "ExtraBold",
+     104,
+     "ink"
+    ],
+    [
+     "Kelas 8: Rp4.595.150",
+     "ExtraBold",
+     104,
+     "ink"
+    ],
+    [
+     "Permenkum 39/2025",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JABATAN S1",
+   "voice": [
+    [
+     "id",
+     "Formasi S satu biasanya ada di kelas tujuh, misalnya penelaah teknis kebijakan, atau kelas delapan untuk jabatan ahli pertama, misalnya penyuluh hukum ahli pertama."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kelas 7, misalnya:",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "Penelaah Teknis Kebijakan",
+     "ExtraBold",
+     84,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Kelas 8, misalnya:",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "Penyuluh Hukum Ahli Pertama",
+     "ExtraBold",
+     84,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "TUKIN CPNS",
+   "voice": [
+    [
+     "id",
+     "Di Kementerian Hukum, CPNS juga cuma dapat delapan puluh persen tukin. Aturan ini ditetapkan masing-masing instansi, jadi cek aturan instansi incaranmu."
+    ]
+   ],
+   "blocks": [
+    [
+     "Di Kemenkum, CPNS",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "dapat 80% tukin",
+     "ExtraBold",
+     140,
+     "alert"
+    ],
+    [
+     "aturan tiap instansi bisa beda",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "4. HITUNG",
+   "voice": [
+    [
+     "id",
+     "Keempat, sekarang kita hitung. Contohnya CPNS lulusan S satu di Kementerian Hukum."
+    ]
+   ],
+   "blocks": [
+    [
+     "Contoh: CPNS S1",
+     "ExtraBold",
+     130,
+     "ink"
+    ],
+    [
+     "di Kemenkum",
+     "ExtraBold",
+     130,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "AHLI PERTAMA (KELAS 8)",
+   "voice": [
+    [
+     "id",
+     "Kalau jabatannya ahli pertama kelas delapan, gaji pokok dua koma dua juta, ditambah tukin tiga koma tujuh juta. Totalnya sekitar lima koma sembilan juta sebulan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Gaji pokok 80%: Rp2.228.560",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "Tukin 80%: Rp3.676.120",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Total ±Rp5,9 juta",
+     "ExtraBold",
+     130,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "PELAKSANA (KELAS 7)",
+   "voice": [
+    [
+     "id",
+     "Kalau pelaksana kelas tujuh, tukinnya sekitar tiga koma satu juta. Totalnya sekitar lima koma empat juta sebulan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Gaji pokok 80%: Rp2.228.560",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "Tukin 80%: Rp3.132.760",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Total ±Rp5,4 juta",
+     "ExtraBold",
+     130,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "BELUM TERMASUK",
+   "voice": [
+    [
+     "id",
+     "Ingat, ini belum termasuk tunjangan lain, seperti tunjangan keluarga dan tunjangan beras. Juga belum dikurangi potongan iuran. Jadi angka yang masuk rekening bisa sedikit beda."
+    ]
+   ],
+   "blocks": [
+    [
+     "+ tunjangan keluarga",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "+ tunjangan beras",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "− potongan iuran",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "angka bersih bisa sedikit beda",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "5. CEK SENDIRI",
+   "voice": [
+    [
+     "id",
+     "Kelima, cara cek sendiri. Cari Perpres tukin instansi incaranmu, lihat kelas jabatan formasi yang kamu pilih, lalu kalikan delapan puluh persen selama masih CPNS."
+    ]
+   ],
+   "blocks": [
+    [
+     "1. Cari Perpres tukin instansinya",
+     "Bold",
+     68,
+     "ink"
+    ],
+    [
+     "2. Cek kelas jabatan formasimu",
+     "Bold",
+     68,
+     "ink"
+    ],
+    [
+     "3. Kalikan 80% selama CPNS",
+     "Bold",
+     68,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "INGAT",
+   "voice": [
+    [
+     "id",
+     "Tapi ingat, instansi dengan gaji besar sering juga paling ramai pelamar. Jadi cek juga persaingannya, ya."
+    ]
+   ],
+   "blocks": [
+    [
+     "Gaji besar",
+     "ExtraBold",
+     130,
+     "ink"
+    ],
+    [
+     "belum tentu peluang besar",
+     "ExtraBold",
+     110,
+     "alert"
+    ],
+    [
+     "cek juga jumlah pelamarnya",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KOMENTAR",
+   "voice": [
+    [
+     "id",
+     "Instansi incaranmu apa? Tulis di komentar, nanti kita hitungkan gajinya di video berikutnya. Jangan lupa subscribe, biar nggak ketinggalan info CPNS 2026!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Instansi incaranmu apa?",
+     "ExtraBold",
+     110,
+     "ink"
+    ],
+    [
+     "Tulis di komentar, nanti kita hitungkan!",
+     "Bold",
+     68,
+     "ink"
+    ],
+    [
+     "Subscribe biar nggak ketinggalan",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
