@@ -13,6 +13,10 @@ Spec format:
   ]
 }
 voice: list of [lang, text]; lang "id" (Indonesian) or "en" (English).
+table (per scene, optional): {"rows": [["Instansi", "Tukin"], ["Kemenkum", "Rp4,6 jt"]], "highlight": [1]}
+  rounded table under the blocks; row 0 = dark header, highlighted rows yellow, rows pop in one by one.
+bars (per scene, optional): {"items": [["Kemenkumham", 54, "54/kursi", true], ["Kejaksaan", 8, "8/kursi"]]}
+  animated horizontal bar chart under the blocks (4th item true = red highlight).
 format (top level, optional): "landscape" renders 1920x1080 (long YouTube video, many scenes,
   progress bar instead of dots). Default is the 1080x1920 short.
 music (top level, optional): true adds a soft synthesised background loop (use for text-only
@@ -184,8 +188,9 @@ def layout(scene):
             t, w, _, _, c, o = rows[i]
             rows[i] = (t, w, font(w, m), m, c, o)
     rows = [r[:5] for r in rows]
+    extra = table_els(scene.get("table")) + bar_els(scene.get("bars"))
     chip_h, gap = 90, 46
-    total = chip_h + gap + sum(int(r[3] * 1.2) for r in rows)
+    total = chip_h + gap + sum(int(r[3] * 1.2) for r in rows) + sum(e["h"] + e["gap"] for e in extra)
     y = max(220, (H - total) // 2 - 120) if H > W else max(140, (H - total) // 2 - 20)
     cf = font("ExtraBold", 46); tw = probe.textlength(scene["chip"], font=cf)
     chip = Image.new("RGBA", (int(tw + 64), chip_h), (0, 0, 0, 0)); cd = ImageDraw.Draw(chip)
@@ -206,7 +211,72 @@ def layout(scene):
             cx = W / 2 - ((ICON + 20) / 2 if kind in ("x", "check") else 0)
             els.append(dict(img=img, cx=cx, cy=y + top + img.height / 2 - 4, kind=kind))
         y += int(size * 1.2)
+    if extra:
+        y += 34
+    for e in extra:
+        e["cx"] = W / 2; e["cy"] = y + e["h"] / 2
+        y += e["h"] + e["gap"]
+        els.append(e)
     return els
+
+
+def _fit(text, w, size, maxw):
+    probe = ImageDraw.Draw(Image.new("RGB", (1, 1))); f = font(w, size)
+    while probe.textlength(text, font=f) > maxw and size > 24:
+        size -= 2; f = font(w, size)
+    return f
+
+
+def table_els(tb):
+    """scene["table"] = {"rows": [[header...], [cells...], ...], "highlight": [row idx], "size": px}.
+    Row 0 is the header. Each row pops in on its own (one after another)."""
+    if not tb:
+        return []
+    rows = tb["rows"]; hl = set(tb.get("highlight", []))
+    size = tb.get("size", 50 if H > W else 54)
+    tw = W - 140 if H > W else min(1500, W - 300)
+    n = len(rows[0]); first = tw * (0.5 if n > 2 else 0.56); other = (tw - first) / max(1, n - 1)
+    rh = int(size * 1.85); out = []
+    for i, r in enumerate(rows):
+        im = Image.new("RGBA", (int(tw), rh), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        if i == 0:
+            fill, tc, wt = COL["ink"], (255, 255, 255), "ExtraBold"
+        elif i in hl:
+            fill, tc, wt = CHIP, COL["ink"], "ExtraBold"
+        else:
+            fill, tc, wt = (255, 255, 255) if i % 2 else (250, 248, 243), COL["ink"], "Bold"
+        d.rounded_rectangle((0, 3, tw - 1, rh - 4), 18, fill=fill)
+        x = 28
+        for j, cell in enumerate(r):
+            cw = first if j == 0 else other
+            f = _fit(str(cell), wt, size, cw - 40)
+            if j == 0:
+                d.text((x, rh / 2), str(cell), font=f, fill=tc, anchor="lm")
+            else:
+                d.text((first + other * j - 28, rh / 2), str(cell), font=f, fill=tc, anchor="rm")
+        out.append(dict(img=im, kind="text", h=rh, gap=6))
+    return out
+
+
+def bar_els(bars):
+    """scene["bars"] = {"items": [[label, value, value_text, highlight?], ...], "size": px}.
+    Horizontal bars that grow from the left, longest = biggest value."""
+    if not bars:
+        return []
+    items = bars["items"]; size = bars.get("size", 50 if H > W else 52)
+    tw = W - 160 if H > W else min(1500, W - 300)
+    vmax = max(float(it[1]) for it in items) or 1.0
+    out = []
+    for it in items:
+        label, val, vt = it[0], float(it[1]), str(it[2]); hlt = len(it) > 3 and it[3]
+        lf = _fit(label, "Bold", size, tw); vf = font("ExtraBold", int(size * 1.1))
+        lab, _ = sprite(label, lf, COL["ink"]); vs, _ = sprite(vt, vf, COL["alert"] if hlt else COL["ink"])
+        bh = int(size * 1.25); vw = vs.width + 24
+        full = max(30, int((tw - vw) * val / vmax))
+        h = lab.height + 8 + bh
+        out.append(dict(img=lab, kind="bar", h=h, gap=26, tw=tw, bh=bh, full=full, vs=vs,
+                        color=COL["alert"] if hlt else COL["ink"]))
+    return out
 
 
 def render_scene(scene, idx, n_scenes, dur, bg, out_path, sfx_track, t0, series=""):
@@ -231,7 +301,7 @@ def render_scene(scene, idx, n_scenes, dur, bg, out_path, sfx_track, t0, series=
             mix(sfx_track, sfx_buzz(), t0 + ta + 0.15)
         elif e["kind"] == "check":
             mix(sfx_track, sfx_ding(), t0 + ta + 0.15)
-        elif e["kind"] == "text" and idx > 0:
+        elif e["kind"] in ("text", "bar") and idx > 0:
             mix(sfx_track, sfx_pop(), t0 + ta)
     proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                              "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "18",
@@ -249,6 +319,16 @@ def render_scene(scene, idx, n_scenes, dur, bg, out_path, sfx_track, t0, series=
                 s = 0.6 + 0.4 * ease_back(p)
                 img = img.resize((max(1, int(img.width * s)), max(1, int(img.height * s))), Image.BILINEAR)
                 a = img.getchannel("A").point(lambda v, m=min(1.0, p * 2): int(v * m)); img.putalpha(a)
+            if e["kind"] == "bar":  # label left-aligned, bar grows from the left, value at its tip
+                left = int(e["cx"] - e["tw"] / 2); top = int(e["cy"] - e["h"] / 2)
+                frame.paste(img, (left, top), img)
+                g = 1.0 if idx == 0 else min(1.0, max(0.0, (t - ta - 0.1) / 0.7))
+                g = 1 - (1 - g) ** 3
+                by = top + e["img"].height + 8; bw = max(1, int(e["full"] * g))
+                ImageDraw.Draw(frame).rounded_rectangle((left, by, left + bw, by + e["bh"]), e["bh"] // 2, fill=e["color"])
+                if g > 0.6:
+                    vs = e["vs"]; frame.paste(vs, (left + bw + 18, by + e["bh"] // 2 - vs.height // 2), vs)
+                continue
             x = int(e["cx"] - img.width / 2); y = int(e["cy"] - img.height / 2)
             frame.paste(img, (x, y), img)
             if e["kind"] in ("x", "check"):
