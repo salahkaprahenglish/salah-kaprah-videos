@@ -5,7 +5,12 @@
  "scenes": [
   {
    "chip": "CPNS 2024",
-   "voice": [],
+   "voice": [
+    [
+     "id",
+     "Satu kursi CPNS direbut lima puluh empat orang! Ini instansinya."
+    ]
+   ],
    "blocks": [
     [
      "1 kursi direbut",
@@ -29,7 +34,12 @@
   },
   {
    "chip": "KEMENKUMHAM",
-   "voice": [],
+   "voice": [
+    [
+     "id",
+     "Di CPNS dua ribu dua puluh empat, Kemenkumham dilamar sekitar empat ratus sembilan puluh ribu orang. Padahal kursinya cuma sembilan ribuan."
+    ]
+   ],
    "blocks": [
     [
      "490.442 pelamar",
@@ -59,7 +69,12 @@
   },
   {
    "chip": "KEJAKSAAN",
-   "voice": [],
+   "voice": [
+    [
+     "id",
+     "Bandingkan dengan Kejaksaan. Tujuh puluh enam ribu pelamar, kursinya juga sembilan ribuan. Cuma sekitar delapan orang per kursi!"
+    ]
+   ],
    "blocks": [
     [
      "76.204 pelamar",
@@ -101,7 +116,12 @@
   },
   {
    "chip": "TIM MANA?",
-   "voice": [],
+   "voice": [
+    [
+     "id",
+     "Kalau kamu, pilih instansi favorit, atau yang peluangnya besar? Tulis alasanmu di komentar!"
+    ]
+   ],
    "blocks": [
     [
      "Kamu pilih...",
@@ -141,5 +161,6 @@
     ]
    ]
   }
- ]
+ ],
+ "voice_mode": "id_edge"
 }

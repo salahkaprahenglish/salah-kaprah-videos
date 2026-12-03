@@ -5,7 +5,12 @@
  "scenes": [
   {
    "chip": "KENAPA?",
-   "voice": [],
+   "voice": [
+    [
+     "id",
+     "Golongannya sama, tapi kok gaji PNS bisa beda jauh?"
+    ]
+   ],
    "blocks": [
     [
      "Golongan sama,",
@@ -23,7 +28,12 @@
   },
   {
    "chip": "GAJI POKOK",
-   "voice": [],
+   "voice": [
+    [
+     "id",
+     "Gaji pokok PNS itu pakai satu tabel yang sama, di semua instansi."
+    ]
+   ],
    "blocks": [
     [
      "Gaji pokok PNS",
@@ -53,7 +63,12 @@
   },
   {
    "chip": "YANG BEDA",
-   "voice": [],
+   "voice": [
+    [
+     "id",
+     "Yang bikin beda itu tunjangan kinerja, atau tukin. Tiap instansi punya Perpres sendiri, dan besarnya ikut kelas jabatan."
+    ]
+   ],
    "blocks": [
     [
      "Tunjangan",
@@ -95,7 +110,12 @@
   },
   {
    "chip": "KUIS",
-   "voice": [],
+   "voice": [
+    [
+     "id",
+     "Nah, biar gajimu besar, yang harus kamu cek dulu apa? A, gaji pokok, atau B, tukin instansi? Jawab di komentar!"
+    ]
+   ],
    "blocks": [
     [
      "Biar gajimu besar,",
@@ -141,5 +161,6 @@
     ]
    ]
   }
- ]
+ ],
+ "voice_mode": "id_edge"
 }

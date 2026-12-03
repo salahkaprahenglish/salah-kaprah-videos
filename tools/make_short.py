@@ -17,6 +17,10 @@ music (top level, optional): true adds a soft synthesised background loop (use f
   videos: voice lists may be empty, then each scene lasts long enough to read its text).
 voice_mode (top level, default "en_only"): only the English segments are spoken, in a natural
   English voice; Indonesian lines are written on screen only. Use "mixed" to speak both.
+  "id_edge": only the "id" segments are spoken, by a native Indonesian neural voice (edge-tts,
+  default id-ID-ArdiNeural, rate +12%, pitch +4Hz; override with edge_voice / edge_rate / edge_pitch).
+  Needs `pip install edge-tts` and network access to speech.platform.bing.com. Write numbers in
+  words in the voice text (screen keeps the exact figures).
 blocks: [text, weight (Bold|ExtraBold), size px, color (ink|red|green|muted|alert)]; empty text = spacer.
   "alert" is the same red with NO icon: use it for hook words that are not mistakes.
   An ExtraBold red block gets a red X icon (wrong); an ExtraBold green block gets a green check (right),
@@ -103,6 +107,26 @@ def music_bed(n):
         mix(out, 0.05 * hat, k * beat + beat / 2)
         k += 1
     return out
+
+
+def tts_edge(text, voice, rate, pitch):
+    """Indonesian narration via Microsoft Edge neural voices (needs speech.platform.bing.com allowed)."""
+    d = tempfile.mkdtemp(); mp3 = f"{d}/v.mp3"; wav = f"{d}/v.wav"
+    proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
+    env = dict(os.environ); ca = "/root/.ccr/ca-bundle.crt"
+    if os.path.exists(ca):
+        env["SSL_CERT_FILE"] = ca
+    cmd = ["edge-tts", "--voice", voice, f"--rate={rate}", f"--pitch={pitch}", "--text", text, "--write-media", mp3]
+    if proxy:
+        cmd += ["--proxy", proxy]
+    for _ in range(3):
+        if subprocess.run(cmd, env=env, capture_output=True).returncode == 0 and os.path.getsize(mp3) > 1000:
+            break
+    else:
+        raise RuntimeError("edge-tts failed: " + text[:40])
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-ac", "1", "-ar", str(SR), wav], check=True)
+    a, _ = sf.read(wav, dtype="float32")
+    return a
 
 
 def mix(track, clip, at):
@@ -265,7 +289,12 @@ def main(spec_path, out_path):
     mode = spec.get("voice_mode", "en_only")
     for i, sc in enumerate(scenes):
         segs = [(l, t) for l, t in sc["voice"] if mode != "en_only" or l == "en"]
-        if segs:
+        if mode == "id_edge":
+            segs = [(l, t) for l, t in sc["voice"] if l == "id"]
+        if mode == "id_edge" and segs:
+            s = tts_edge(" ".join(t for _, t in segs), spec.get("edge_voice", "id-ID-ArdiNeural"),
+                         spec.get("edge_rate", "+12%"), spec.get("edge_pitch", "+4Hz"))
+        elif segs:
             ph = " ".join(k.tokenizer.phonemize(t, "en-us" if l == "en" else "id") for l, t in segs)
             s, sr = k.create(ph, voice=VOICE, speed=1.05 if mode == "en_only" else 1.12, is_phonemes=True)
         else:
@@ -292,7 +321,7 @@ def main(spec_path, out_path):
     if spec.get("music"):  # optional background loop, mainly for text-only videos
         bed = music_bed(len(voice)); fade = min(len(bed), int(SR * 0.8))
         bed[-fade:] *= np.linspace(1, 0, fade)
-        audio = audio + float(spec.get("music_gain", 0.8)) * bed
+        audio = audio + float(spec.get("music_gain", 0.35 if mode == "id_edge" else 0.8)) * bed
     peak = float(np.max(np.abs(audio))) or 1.0
     if peak > 0.98:
         audio = audio * (0.98 / peak)

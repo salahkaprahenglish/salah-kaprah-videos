@@ -5,7 +5,12 @@
  "scenes": [
   {
    "chip": "CPNS 2026",
-   "voice": [],
+   "voice": [
+    [
+     "id",
+     "Eh, gaji CPNS S satu itu sebulan berapa sih? Kita hitung pakai contoh Kementerian Hukum!"
+    ]
+   ],
    "blocks": [
     [
      "Gaji CPNS S1",
@@ -35,7 +40,12 @@
   },
   {
    "chip": "GAJI POKOK",
-   "voice": [],
+   "voice": [
+    [
+     "id",
+     "Gaji pokok golongan tiga A, dua koma tujuh delapan juta. Tapi CPNS cuma dapat delapan puluh persen, jadi sekitar dua koma dua juta."
+    ]
+   ],
    "blocks": [
     [
      "Golongan III/a",
@@ -65,7 +75,12 @@
   },
   {
    "chip": "TUKIN KELAS 8",
-   "voice": [],
+   "voice": [
+    [
+     "id",
+     "Terus ada tunjangan kinerja kelas delapan, empat koma enam juta. CPNS juga dapat delapan puluh persen, sekitar tiga koma tujuh juta."
+    ]
+   ],
    "blocks": [
     [
      "Ahli Pertama",
@@ -95,7 +110,12 @@
   },
   {
    "chip": "TOTAL",
-   "voice": [],
+   "voice": [
+    [
+     "id",
+     "Totalnya sekitar lima koma sembilan juta sebulan! Itu belum termasuk tunjangan lain dan potongan, ya."
+    ]
+   ],
    "blocks": [
     [
      "±Rp5,9 juta",
@@ -143,7 +163,12 @@
   },
   {
    "chip": "MENURUTMU?",
-   "voice": [],
+   "voice": [
+    [
+     "id",
+     "Menurutmu, segini cukup atau kurang? Jawab A atau B di komentar!"
+    ]
+   ],
    "blocks": [
     [
      "Rp5,9 juta itu...",
@@ -183,5 +208,6 @@
     ]
    ]
   }
- ]
+ ],
+ "voice_mode": "id_edge"
 }
