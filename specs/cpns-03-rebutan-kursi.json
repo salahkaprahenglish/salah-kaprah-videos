@@ -1,0 +1,145 @@
+{
+ "theme": "peach",
+ "series": "PILIH INSTANSI #3",
+ "music": true,
+ "scenes": [
+  {
+   "chip": "CPNS 2024",
+   "voice": [],
+   "blocks": [
+    [
+     "1 kursi direbut",
+     "Bold",
+     96,
+     "ink"
+    ],
+    [
+     "54 orang",
+     "ExtraBold",
+     170,
+     "alert"
+    ],
+    [
+     "di instansi ini",
+     "Bold",
+     80,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KEMENKUMHAM",
+   "voice": [],
+   "blocks": [
+    [
+     "490.442 pelamar",
+     "ExtraBold",
+     100,
+     "ink"
+    ],
+    [
+     "9.070 kursi",
+     "ExtraBold",
+     100,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "±54 orang per kursi",
+     "Bold",
+     80,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "KEJAKSAAN",
+   "voice": [],
+   "blocks": [
+    [
+     "76.204 pelamar",
+     "ExtraBold",
+     100,
+     "ink"
+    ],
+    [
+     "9.694 kursi",
+     "ExtraBold",
+     100,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "±8 orang per kursi",
+     "Bold",
+     80,
+     "alert"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Data 6 Sep 2024, detikFinance",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TIM MANA?",
+   "voice": [],
+   "blocks": [
+    [
+     "Kamu pilih...",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "A) Instansi favorit",
+     "ExtraBold",
+     88,
+     "ink"
+    ],
+    [
+     "B) Peluang besar",
+     "ExtraBold",
+     88,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Tulis alasanmu di komentar",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

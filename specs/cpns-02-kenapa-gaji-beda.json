@@ -1,0 +1,145 @@
+{
+ "theme": "sky",
+ "series": "PILIH INSTANSI #2",
+ "music": true,
+ "scenes": [
+  {
+   "chip": "KENAPA?",
+   "voice": [],
+   "blocks": [
+    [
+     "Golongan sama,",
+     "ExtraBold",
+     120,
+     "ink"
+    ],
+    [
+     "gaji beda jauh?",
+     "ExtraBold",
+     124,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "GAJI POKOK",
+   "voice": [],
+   "blocks": [
+    [
+     "Gaji pokok PNS",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "sama di semua",
+     "ExtraBold",
+     104,
+     "ink"
+    ],
+    [
+     "instansi",
+     "ExtraBold",
+     104,
+     "ink"
+    ],
+    [
+     "(tabel PP 5/2024)",
+     "Bold",
+     52,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "YANG BEDA",
+   "voice": [],
+   "blocks": [
+    [
+     "Tunjangan",
+     "ExtraBold",
+     120,
+     "alert"
+    ],
+    [
+     "kinerja (tukin)",
+     "ExtraBold",
+     104,
+     "alert"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Tiap instansi punya",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "Perpres sendiri,",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "besarnya ikut kelas jabatan",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KUIS",
+   "voice": [],
+   "blocks": [
+    [
+     "Biar gajimu besar,",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "yang dicek dulu?",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "A) Gaji pokok",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "B) Tukin instansi",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Jawab A atau B di komentar",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

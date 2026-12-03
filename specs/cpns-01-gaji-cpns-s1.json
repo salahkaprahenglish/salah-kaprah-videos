@@ -1,0 +1,187 @@
+{
+ "theme": "mint",
+ "series": "PILIH INSTANSI #1",
+ "music": true,
+ "scenes": [
+  {
+   "chip": "CPNS 2026",
+   "voice": [],
+   "blocks": [
+    [
+     "Gaji CPNS S1",
+     "ExtraBold",
+     130,
+     "ink"
+    ],
+    [
+     "sebulan berapa?",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "",
+     "Bold",
+     30,
+     "ink"
+    ],
+    [
+     "Contoh: Kemenkum",
+     "Bold",
+     64,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "GAJI POKOK",
+   "voice": [],
+   "blocks": [
+    [
+     "Golongan III/a",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "Rp2.785.700",
+     "ExtraBold",
+     120,
+     "ink"
+    ],
+    [
+     "CPNS dapat 80%",
+     "Bold",
+     72,
+     "muted"
+    ],
+    [
+     "= Rp2.228.560",
+     "ExtraBold",
+     104,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "TUKIN KELAS 8",
+   "voice": [],
+   "blocks": [
+    [
+     "Ahli Pertama",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "Rp4.595.150",
+     "ExtraBold",
+     120,
+     "ink"
+    ],
+    [
+     "CPNS dapat 80%",
+     "Bold",
+     72,
+     "muted"
+    ],
+    [
+     "= Rp3.676.120",
+     "ExtraBold",
+     104,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "TOTAL",
+   "voice": [],
+   "blocks": [
+    [
+     "±Rp5,9 juta",
+     "ExtraBold",
+     140,
+     "alert"
+    ],
+    [
+     "per bulan",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "belum termasuk tunjangan",
+     "Bold",
+     48,
+     "muted"
+    ],
+    [
+     "lain dan potongan",
+     "Bold",
+     48,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "PP 5/2024, Permenkum 39/2025",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "MENURUTMU?",
+   "voice": [],
+   "blocks": [
+    [
+     "Rp5,9 juta itu...",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "A) Cukup",
+     "ExtraBold",
+     110,
+     "ink"
+    ],
+    [
+     "B) Kurang",
+     "ExtraBold",
+     110,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Jawab A atau B di komentar",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

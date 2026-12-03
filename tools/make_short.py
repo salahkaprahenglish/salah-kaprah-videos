@@ -13,6 +13,8 @@ Spec format:
   ]
 }
 voice: list of [lang, text]; lang "id" (Indonesian) or "en" (English).
+music (top level, optional): true adds a soft synthesised background loop (use for text-only
+  videos: voice lists may be empty, then each scene lasts long enough to read its text).
 voice_mode (top level, default "en_only"): only the English segments are spoken, in a natural
   English voice; Indonesian lines are written on screen only. Use "mixed" to speak both.
 blocks: [text, weight (Bold|ExtraBold), size px, color (ink|red|green|muted|alert)]; empty text = spacer.
@@ -78,6 +80,29 @@ def sfx_whoosh():
         a += (0.02 + 0.25 * i / n) * (noise[i] - a); out[i] = a
     t = np.arange(n) / n
     return 0.25 * out * np.sin(np.pi * t) ** 2
+
+
+def music_bed(n):
+    """Soft synthesised loop (pad chords + light kick/hat, 92 bpm) for videos without narration."""
+    t = np.arange(n) / SR; out = np.zeros(n, np.float32)
+    beat = 60 / 92; bar = beat * 4
+    chords = [(220.0, 261.63, 329.63), (174.61, 220.0, 261.63), (130.81, 196.0, 261.63), (196.0, 246.94, 293.66)]
+    for b in range(int(n / SR / bar) + 1):
+        i0 = int(b * bar * SR); i1 = min(n, int((b + 1) * bar * SR))
+        if i0 >= n:
+            break
+        tt = t[i0:i1] - t[i0]; env = np.minimum(tt / 0.4, 1) * np.minimum((bar - tt) / 0.4, 1)
+        for f in chords[b % 4]:
+            out[i0:i1] += 0.05 * env * (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(2 * np.pi * 2 * f * tt))
+    kick = (np.sin(2 * np.pi * np.cumsum(np.linspace(110, 45, int(SR * 0.18))) / SR) * _env(int(SR * 0.18), 0.002, 0.06)).astype(np.float32)
+    rng = np.random.default_rng(3); hat = (rng.standard_normal(int(SR * 0.04)) * _env(int(SR * 0.04), 0.001, 0.008)).astype(np.float32)
+    k = 0
+    while k * beat < n / SR:
+        if k % 2 == 0:
+            mix(out, 0.32 * kick, k * beat)
+        mix(out, 0.05 * hat, k * beat + beat / 2)
+        k += 1
+    return out
 
 
 def mix(track, clip, at):
@@ -264,6 +289,10 @@ def main(spec_path, out_path):
         render_scene(sc, i, len(scenes), durs[i], bg, part, sfx, t0, spec.get("series", ""))
         files.append(part); t0 += durs[i]
     audio = voice + 0.55 * sfx[: len(voice)]
+    if spec.get("music"):  # optional background loop, mainly for text-only videos
+        bed = music_bed(len(voice)); fade = min(len(bed), int(SR * 0.8))
+        bed[-fade:] *= np.linspace(1, 0, fade)
+        audio = audio + float(spec.get("music_gain", 0.8)) * bed
     peak = float(np.max(np.abs(audio))) or 1.0
     if peak > 0.98:
         audio = audio * (0.98 / peak)
