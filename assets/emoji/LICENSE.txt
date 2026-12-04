@@ -1,0 +1,5 @@
+Emoji images in this folder are Twemoji graphics, Copyright 2019 Twitter, Inc and other contributors
+(maintained at github.com/jdecked/twemoji, npm package @twemoji/svg 15.0.0), licensed under
+CC-BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Attribution to include in video descriptions that use them: "Ikon: Twemoji (CC-BY 4.0)".
+Rendered to PNG (360px) from the original SVGs; no other changes.

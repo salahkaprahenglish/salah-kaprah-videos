@@ -13,6 +13,14 @@ Spec format:
   ]
 }
 voice: list of [lang, text]; lang "id" (Indonesian) or "en" (English).
+icon (per scene, optional): sticker name from assets/emoji/index.json (Twemoji, CC-BY 4.0: put
+  "Ikon: Twemoji (CC-BY 4.0)" in the description), e.g. "uang", "kalender", "kaget", "kalkulator";
+  floats above the chip; "icon_size" px to override.
+count (block option): 5th item {"count": true} makes the number in that line roll up from 0 with
+  ticks and a ding, e.g. ["Rp5.904.680", "ExtraBold", 130, "alert", {"count": true}]. Use it in
+  scene 2+ (the hook in scene 1 must be readable at frame 0).
+Automatic: soft drifting background shapes, top progress bar on shorts, big hook line in scene 1
+  gently pulses.
 table (per scene, optional): {"rows": [["Instansi", "Tukin"], ["Kemenkum", "Rp4,6 jt"]], "highlight": [1]}
   rounded table under the blocks; row 0 = dark header, highlighted rows yellow, rows pop in one by one.
 bars (per scene, optional): {"items": [["Kemenkumham", 54, "54/kursi", true], ["Kejaksaan", 8, "8/kursi"]]}
@@ -162,6 +170,59 @@ def make_icon(kind):
     return im
 
 
+EMOJI_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "emoji")
+_emoji_cache = {}
+
+
+def emoji_img(name, size):
+    """Twemoji sticker by name (see assets/emoji/index.json), cached per size."""
+    key = (name, size)
+    if key not in _emoji_cache:
+        path = os.path.join(EMOJI_DIR, f"{name}.png")
+        if not os.path.exists(path):
+            raise ValueError(f"unknown icon '{name}', see assets/emoji/index.json")
+        _emoji_cache[key] = Image.open(path).convert("RGBA").resize((size, size), Image.LANCZOS)
+    return _emoji_cache[key]
+
+
+def count_text(text, frac):
+    """Return text with its main number scaled by frac (0..1), keeping Indonesian formatting
+    (thousands '.', decimals ',') and the prefix/suffix. 'Rp5.904.680' -> 'Rp2.952.340' at 0.5."""
+    import re
+    m = re.search(r"\d[\d.]*(,\d+)?", text)
+    if not m:
+        return text
+    num = m.group(0); dec = len(m.group(1)) - 1 if m.group(1) else 0
+    val = float(num.replace(".", "").replace(",", ".")) * frac
+    if dec:
+        out = f"{val:,.{dec}f}".replace(",", "#").replace(".", ",").replace("#", ".")
+    else:
+        out = f"{int(round(val)):,}".replace(",", ".")
+    return text[:m.start()] + out + text[m.end():]
+
+
+def blob_layer(bg, seed):
+    """Soft drifting circles in a slightly darker/lighter tint of the background (pre-rendered)."""
+    from PIL import ImageFilter
+    rng = np.random.default_rng(seed); out = []
+    for k in range(3):
+        r = int(rng.uniform(0.22, 0.34) * min(W, H))
+        tint = tuple(max(0, min(255, c + (-10 if k % 2 == 0 else 9))) for c in bg)
+        sz = r * 2 + 160
+        mask = Image.new("L", (sz, sz), 0)
+        ImageDraw.Draw(mask).ellipse((80, 80, 80 + 2 * r, 80 + 2 * r), fill=200)
+        im = Image.new("RGBA", (sz, sz), tint + (0,))
+        im.putalpha(mask.filter(ImageFilter.GaussianBlur(45)))
+        out.append(dict(img=im, x=rng.uniform(0.1, 0.9) * W, y=rng.uniform(0.15, 0.85) * H,
+                        ax=rng.uniform(40, 90), ay=rng.uniform(40, 90), sp=rng.uniform(0.15, 0.3), ph=rng.uniform(0, 6.28)))
+    return out
+
+
+def sfx_tick():
+    n = int(SR * 0.025); t = np.arange(n) / SR
+    return 0.12 * np.sin(2 * np.pi * 2200 * t) * _env(n, 0.001, 0.006)
+
+
 def sprite(text, f, color):
     probe = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
     l, t, r, b = probe.textbbox((0, 0), text, font=f, anchor="la")
@@ -173,7 +234,8 @@ def sprite(text, f, color):
 def layout(scene):
     probe = ImageDraw.Draw(Image.new("RGB", (1, 1)))
     rows = []
-    for text, w, size, c in scene["blocks"]:
+    opts = [b[4] if len(b) > 4 and isinstance(b[4], dict) else {} for b in scene["blocks"]]
+    for text, w, size, c, *_ in scene["blocks"]:
         f = font(w, size)
         # leave room for an icon next to coloured key lines
         limit = W - 200 - (ICON + 20 if (w == "ExtraBold" and c in ("red", "green")) else 0)
@@ -190,19 +252,29 @@ def layout(scene):
     rows = [r[:5] for r in rows]
     extra = table_els(scene.get("table")) + bar_els(scene.get("bars"))
     chip_h, gap = 90, 46
-    total = chip_h + gap + sum(int(r[3] * 1.2) for r in rows) + sum(e["h"] + e["gap"] for e in extra)
+    isz = int(scene.get("icon_size", 230 if H > W else 170)) if scene.get("icon") else 0
+    total = (isz + 24 if isz else 0) + chip_h + gap + sum(int(r[3] * 1.2) for r in rows) + sum(e["h"] + e["gap"] for e in extra)
     y = max(490, (H - total) // 2 - 120) if H > W else max(140, (H - total) // 2 - 20)
+    icon_el = []
+    if isz:
+        icon_el = [dict(img=emoji_img(scene["icon"], isz), cx=W / 2, cy=y + isz / 2, kind="icon")]
+        y += isz + 24
     cf = font("ExtraBold", 46); tw = probe.textlength(scene["chip"], font=cf)
     chip = Image.new("RGBA", (int(tw + 64), chip_h), (0, 0, 0, 0)); cd = ImageDraw.Draw(chip)
     cd.rounded_rectangle((0, 0, int(tw + 63), chip_h - 1), 45, fill=CHIP)
     cd.text(((tw + 64) / 2, chip_h / 2), scene["chip"], font=cf, fill=COL["ink"], anchor="mm")
-    els = [dict(img=chip, cx=W / 2, cy=y + chip_h / 2, kind="chip")]
+    els = icon_el + [dict(img=chip, cx=W / 2, cy=y + chip_h / 2, kind="chip")]
     y += chip_h + gap
     used = set()
-    for text, w, f, size, c in rows:
+    for (text, w, f, size, c), op in zip(rows, opts):
         if text:
             img, top = sprite(text, f, COL[c])
             kind = "text"
+            if op.get("count"):  # number rolls up from 0; re-rendered per frame
+                els.append(dict(img=img, cx=W / 2, cy=y + top + img.height / 2 - 4, kind="count",
+                                text=text, font=f, color=COL[c], top=top))
+                y += int(size * 1.2)
+                continue
             if w == "ExtraBold" and c in ("red", "green"):
                 k = "x" if c == "red" else "check"
                 if k not in used:
@@ -294,6 +366,12 @@ def render_scene(scene, idx, n_scenes, dur, bg, out_path, sfx_track, t0, series=
             else:
                 times.append(0.12 + k * step); k += 1
     icons = {"x": make_icon("x"), "check": make_icon("check")}
+    blobs = blob_layer(bg, 11 + idx) if scene.get("_blobs", True) else []
+    for e, ta in zip(els, times):  # rolling numbers tick while they count
+        if e["kind"] == "count":
+            for k in range(14):
+                mix(sfx_track, sfx_tick(), t0 + ta + 0.1 + k * 0.06)
+            mix(sfx_track, sfx_ding(), t0 + ta + 0.1 + 0.9)
     if idx > 0:
         mix(sfx_track, sfx_whoosh(), t0)
     for e, ta in zip(els, times):
@@ -310,11 +388,30 @@ def render_scene(scene, idx, n_scenes, dur, bg, out_path, sfx_track, t0, series=
     for fi in range(nframes):
         t = fi / FPS
         frame = Image.new("RGB", (W, H), bg)
+        tt = t0 + t
+        for b in blobs:
+            bx = b["x"] + b["ax"] * np.sin(b["sp"] * tt * 2 + b["ph"]); by_ = b["y"] + b["ay"] * np.cos(b["sp"] * tt * 1.6 + b["ph"])
+            frame.paste(b["img"], (int(bx - b["img"].width / 2), int(by_ - b["img"].height / 2)), b["img"])
         for e, ta in zip(els, times):
-            p = 1.0 if idx == 0 else (t - ta) / 0.25
+            p = 1.0 if (idx == 0 and e["kind"] != "count") else (t - ta) / 0.25
             if p < 0:
                 continue
             img = e["img"]
+            if e["kind"] == "count":
+                g = min(1.0, max(0.0, (t - ta - 0.1) / 0.9)); g = 1 - (1 - g) ** 3
+                img, _ = sprite(count_text(e["text"], g), e["font"], e["color"])
+            if e["kind"] == "icon":  # gentle float + wobble, bounce in on later scenes
+                bob = 10 * np.sin(2 * np.pi * 0.7 * t)
+                img = img.rotate(4 * np.sin(2 * np.pi * 0.5 * t), resample=Image.BICUBIC)
+                if p < 1:
+                    s_ = 0.3 + 0.7 * ease_back(p)
+                    img = img.resize((max(1, int(img.width * s_)), max(1, int(img.height * s_))), Image.BILINEAR)
+                frame.paste(img, (int(e["cx"] - img.width / 2), int(e["cy"] - img.height / 2 + bob)), img)
+                continue
+            if idx == 0 and e["kind"] in ("text", "x") and e["img"].height > 110 and p >= 1:
+                # hook: the big line breathes so the first frame is not static
+                s_ = 1 + 0.035 * np.sin(2 * np.pi * 1.4 * t)
+                img = img.resize((int(img.width * s_), int(img.height * s_)), Image.BILINEAR)
             if p < 1:
                 s = 0.6 + 0.4 * ease_back(p)
                 img = img.resize((max(1, int(img.width * s)), max(1, int(img.height * s))), Image.BILINEAR)
@@ -346,6 +443,9 @@ def render_scene(scene, idx, n_scenes, dur, bg, out_path, sfx_track, t0, series=
             d.rectangle((0, H - 10, W, H), fill=(214, 207, 194))
             d.rectangle((0, H - 10, int(W * (idx + t / max(dur, 0.1)) / n_scenes), H), fill=COL["ink"])
         else:
+            # thin progress bar on top (shows the end is near) + scene dots
+            d.rectangle((0, 0, W, 12), fill=(214, 207, 194))
+            d.rectangle((0, 0, int(W * (idx + t / max(dur, 0.1)) / n_scenes), 12), fill=COL["alert"])
             x0 = W / 2 - (n_scenes * 40 - 22) / 2
             for j in range(n_scenes):
                 cx = x0 + j * 40
