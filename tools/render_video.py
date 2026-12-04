@@ -153,7 +153,7 @@ def main(spec_path, out_path):
             nb = sum(1 for b in sc["blocks"] if b[0])
             tb = sc["table"]; t0 = 0.0 if i == 0 else 0.3 + 0.3 * nb
             ats = [fr(t0 + r * 0.16) for r in range(len(tb["rows"]))]
-            out["table"] = {"rows": tb["rows"], "highlight": tb.get("highlight", []), "size": tb.get("size", 46 if not landscape else 50), "at": ats}
+            out["table"] = {"rows": tb["rows"], "highlight": tb.get("highlight", []), "size": max(tb.get("size", 46), 40 if not landscape else 42), "at": ats}
             if i > 0:
                 sfx_events += [(start_s + a_ / FPS, "pop") for a_ in ats]
             prev = t0 + len(tb["rows"]) * 0.16
@@ -161,7 +161,7 @@ def main(spec_path, out_path):
             nb = sum(1 for b in sc["blocks"] if b[0])
             bb = sc["bars"]; t0 = 0.0 if i == 0 else 0.3 + 0.3 * nb
             ats = [fr(t0 + r * 0.25) for r in range(len(bb["items"]))]
-            out["bars"] = {"items": bb["items"], "size": bb.get("size", 46 if not landscape else 50), "at": ats}
+            out["bars"] = {"items": bb["items"], "size": max(bb.get("size", 46), 44 if not landscape else 44), "at": ats}
             if i > 0:
                 sfx_events += [(start_s + a_ / FPS, "pop") for a_ in ats]
         if i > 0:

@@ -31,7 +31,8 @@
      72,
      "muted"
     ]
-   ]
+   ],
+   "icon": "uang"
   },
   {
    "chip": "KELAS SAMA",
@@ -73,7 +74,8 @@
       "Rp3,32 jt"
      ]
     ]
-   }
+   },
+   "icon": "grafik"
   },
   {
    "chip": "KENAPA BEDA?",
@@ -138,7 +140,8 @@
      36,
      "muted"
     ]
-   ]
+   ],
+   "icon": "buku"
   },
   {
    "chip": "SUBSCRIBE",
@@ -173,7 +176,8 @@
      54,
      "muted"
     ]
-   ]
+   ],
+   "icon": "angkat_tangan"
   }
  ]
 }

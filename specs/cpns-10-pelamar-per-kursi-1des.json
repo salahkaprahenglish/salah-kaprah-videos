@@ -31,7 +31,8 @@
      58,
      "muted"
     ]
-   ]
+   ],
+   "icon": "orang_banyak"
   },
   {
    "chip": "PER KURSI",
@@ -68,7 +69,8 @@
       "±0,8"
      ]
     ]
-   }
+   },
+   "icon": "grafik"
   },
   {
    "chip": "ANGKANYA",
@@ -112,7 +114,8 @@
     "highlight": [
      1
     ]
-   }
+   },
+   "icon": "kalkulator"
   },
   {
    "chip": "TAPI INGAT",
@@ -153,7 +156,8 @@
      36,
      "muted"
     ]
-   ]
+   ],
+   "icon": "jam_pasir"
   },
   {
    "chip": "SUBSCRIBE",
@@ -188,7 +192,8 @@
      56,
      "muted"
     ]
-   ]
+   ],
+   "icon": "toa"
   }
  ]
 }

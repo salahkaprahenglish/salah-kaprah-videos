@@ -31,7 +31,8 @@
      58,
      "muted"
     ]
-   ]
+   ],
+   "icon": "naik"
   },
   {
    "chip": "KENAPA NAIK?",
@@ -72,7 +73,8 @@
      36,
      "muted"
     ]
-   ]
+   ],
+   "icon": "kalkulator"
   },
   {
    "chip": "HITUNGANNYA",
@@ -118,7 +120,8 @@
     "highlight": [
      3
     ]
-   }
+   },
+   "icon": "struk"
   },
   {
    "chip": "KUIS",
@@ -165,7 +168,8 @@
      50,
      "muted"
     ]
-   ]
+   ],
+   "icon": "mikir"
   }
  ]
 }

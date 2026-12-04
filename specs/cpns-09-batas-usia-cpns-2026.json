@@ -25,7 +25,8 @@
      150,
      "alert"
     ]
-   ]
+   ],
+   "icon": "kalender"
   },
   {
    "chip": "UMUMNYA",
@@ -54,7 +55,8 @@
      40,
      "muted"
     ]
-   ]
+   ],
+   "icon": "kartu_id"
   },
   {
    "chip": "PENGECUALIAN",
@@ -101,7 +103,8 @@
      72,
      "ink"
     ]
-   ]
+   ],
+   "icon": "dokter"
   },
   {
    "chip": "GURU?",
@@ -142,7 +145,8 @@
      36,
      "muted"
     ]
-   ]
+   ],
+   "icon": "buku"
   },
   {
    "chip": "KOMENTAR",
@@ -177,7 +181,8 @@
      54,
      "muted"
     ]
-   ]
+   ],
+   "icon": "angkat_tangan"
   }
  ]
 }

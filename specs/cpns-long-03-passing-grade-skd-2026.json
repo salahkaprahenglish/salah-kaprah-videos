@@ -26,7 +26,8 @@
      110,
      "alert"
     ]
-   ]
+   ],
+   "icon": "target"
   },
   {
    "chip": "ISI VIDEO",
@@ -79,7 +80,8 @@
      62,
      "ink"
     ]
-   ]
+   ],
+   "icon": "catatan"
   },
   {
    "chip": "DASAR ATURAN",
@@ -114,7 +116,8 @@
      56,
      "alert"
     ]
-   ]
+   ],
+   "icon": "timbangan"
   },
   {
    "chip": "1. FORMAT SKD",
@@ -137,7 +140,8 @@
      64,
      "muted"
     ]
-   ]
+   ],
+   "icon": "laptop"
   },
   {
    "chip": "110 SOAL",
@@ -177,7 +181,8 @@
     "highlight": [
      3
     ]
-   }
+   },
+   "icon": "dokumen"
   },
   {
    "chip": "100 MENIT",
@@ -212,7 +217,8 @@
      56,
      "muted"
     ]
-   ]
+   ],
+   "icon": "jam"
   },
   {
    "chip": "PER SOAL",
@@ -241,7 +247,8 @@
      52,
      "muted"
     ]
-   ]
+   ],
+   "icon": "stopwatch"
   },
   {
    "chip": "2. PENILAIAN",
@@ -264,7 +271,8 @@
      80,
      "alert"
     ]
-   ]
+   ],
+   "icon": "kalkulator"
   },
   {
    "chip": "TWK & TIU",
@@ -299,7 +307,8 @@
      60,
      "muted"
     ]
-   ]
+   ],
+   "icon": "centang"
   },
   {
    "chip": "TKP",
@@ -322,7 +331,8 @@
      80,
      "alert"
     ]
-   ]
+   ],
+   "icon": "otak"
   },
   {
    "chip": "NILAI MAKS",
@@ -366,7 +376,8 @@
     "highlight": [
      4
     ]
-   }
+   },
+   "icon": "piala"
   },
   {
    "chip": "3. PASSING GRADE",
@@ -389,7 +400,8 @@
      80,
      "alert"
     ]
-   ]
+   ],
+   "icon": "target"
   },
   {
    "chip": "FORMASI UMUM",
@@ -429,7 +441,8 @@
     "highlight": [
      3
     ]
-   }
+   },
+   "icon": "grafik"
   },
   {
    "chip": "SEMUA WAJIB",
@@ -458,7 +471,8 @@
      64,
      "muted"
     ]
-   ]
+   ],
+   "icon": "peringatan"
   },
   {
    "chip": "PALING BERAT",
@@ -495,7 +509,8 @@
       true
      ]
     ]
-   }
+   },
+   "icon": "api"
   },
   {
    "chip": "4. HITUNG SOAL",
@@ -518,7 +533,8 @@
      130,
      "alert"
     ]
-   ]
+   ],
+   "icon": "kalkulator"
   },
   {
    "chip": "TWK",
@@ -547,7 +563,8 @@
      64,
      "muted"
     ]
-   ]
+   ],
+   "icon": "bendera"
   },
   {
    "chip": "TIU",
@@ -576,7 +593,8 @@
      64,
      "muted"
     ]
-   ]
+   ],
+   "icon": "otak"
   },
   {
    "chip": "TKP",
@@ -605,7 +623,8 @@
      60,
      "muted"
     ]
-   ]
+   ],
+   "icon": "lampu"
   },
   {
    "chip": "INGAT",
@@ -634,7 +653,8 @@
      60,
      "muted"
     ]
-   ]
+   ],
+   "icon": "orang_banyak"
   },
   {
    "chip": "CONTOH LOLOS",
@@ -676,7 +696,8 @@
      ]
     ],
     "highlight": []
-   }
+   },
+   "icon": "medali"
   },
   {
    "chip": "CONTOH GUGUR",
@@ -720,7 +741,8 @@
     "highlight": [
      1
     ]
-   }
+   },
+   "icon": "sedih"
   },
   {
    "chip": "PELAJARANNYA",
@@ -743,7 +765,8 @@
      80,
      "alert"
     ]
-   ]
+   ],
+   "icon": "kunci"
   },
   {
    "chip": "5. FORMASI KHUSUS",
@@ -766,7 +789,8 @@
      80,
      "alert"
     ]
-   ]
+   ],
+   "icon": "bintang"
   },
   {
    "chip": "CUMLAUDE & DIASPORA",
@@ -805,7 +829,8 @@
     "highlight": [
      1
     ]
-   }
+   },
+   "icon": "toga"
   },
   {
    "chip": "OLAHRAGAWAN",
@@ -834,7 +859,8 @@
      60,
      "muted"
     ]
-   ]
+   ],
+   "icon": "medali"
   },
   {
    "chip": "6. LOLOS KE SKB",
@@ -863,7 +889,8 @@
      64,
      "muted"
     ]
-   ]
+   ],
+   "icon": "roket"
   },
   {
    "chip": "CONTOH",
@@ -895,7 +922,8 @@
       true
      ]
     ]
-   }
+   },
+   "icon": "orang_banyak"
   },
   {
    "chip": "NILAI 2024",
@@ -918,7 +946,8 @@
      110,
      "alert"
     ]
-   ]
+   ],
+   "icon": "kalender"
   },
   {
    "chip": "SYARATNYA",
@@ -965,7 +994,8 @@
      56,
      "muted"
     ]
-   ]
+   ],
+   "icon": "kartu_id"
   },
   {
    "chip": "TAPI",
@@ -994,7 +1024,8 @@
      48,
      "muted"
     ]
-   ]
+   ],
+   "icon": "peringatan"
   },
   {
    "chip": "7. JADWAL",
@@ -1017,7 +1048,8 @@
      80,
      "alert"
     ]
-   ]
+   ],
+   "icon": "kalender"
   },
   {
    "chip": "TIMELINE",
@@ -1061,7 +1093,8 @@
     "highlight": [
      3
     ]
-   }
+   },
+   "icon": "jam_pasir"
   },
   {
    "chip": "WAKTUMU",
@@ -1090,7 +1123,8 @@
      60,
      "muted"
     ]
-   ]
+   ],
+   "icon": "stopwatch"
   },
   {
    "chip": "TIPS 1",
@@ -1119,7 +1153,8 @@
      72,
      "alert"
     ]
-   ]
+   ],
+   "icon": "jam"
   },
   {
    "chip": "TIPS 2",
@@ -1148,7 +1183,8 @@
      72,
      "alert"
     ]
-   ]
+   ],
+   "icon": "pensil"
   },
   {
    "chip": "TIPS 3",
@@ -1177,7 +1213,8 @@
      64,
      "alert"
     ]
-   ]
+   ],
+   "icon": "centang"
   },
   {
    "chip": "RINGKASAN",
@@ -1218,7 +1255,8 @@
      64,
      "alert"
     ]
-   ]
+   ],
+   "icon": "catatan"
   },
   {
    "chip": "KOMENTAR",
@@ -1253,7 +1291,8 @@
      56,
      "muted"
     ]
-   ]
+   ],
+   "icon": "komentar"
   }
  ]
 }

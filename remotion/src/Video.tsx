@@ -135,6 +135,18 @@ const Line: React.FC<{b: Block; first: boolean; scale: number; mark?: 'x' | 'che
   );
 };
 
+// white infographic card; appears together with its first row/bar (never shown empty)
+const Card: React.FC<{width: number; at: number; first: boolean; children: React.ReactNode}> = ({width, at, first, children}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const s = first ? 1 : spring({frame: f - at + 2, fps, config: {damping: 15, stiffness: 140}});
+  return (
+    <div style={{width, marginTop: 22, padding: '30px 34px', background: 'rgba(255,255,255,0.88)', borderRadius: 38,
+      boxShadow: '0 18px 44px rgba(29,29,27,0.10), 0 2px 0 rgba(29,29,27,0.04)', boxSizing: 'border-box',
+      opacity: Math.min(1, s * 1.5), transform: `translateY(${(1 - s) * 40}px) scale(${0.94 + 0.06 * s})`}}>{children}</div>
+  );
+};
+
 const Table: React.FC<{t: NonNullable<Scene['table']>; first: boolean; width: number; scale: number}> = ({t, first, width, scale}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -142,7 +154,7 @@ const Table: React.FC<{t: NonNullable<Scene['table']>; first: boolean; width: nu
   const n = t.rows[0].length;
   const firstCol = n > 2 ? 0.46 : 0.56;
   return (
-    <div style={{width, marginTop: 18, fontFamily: FONT}}>
+    <Card width={width} at={t.at[0]} first={first}><div style={{width: '100%', fontFamily: FONT}}>
       {t.rows.map((r, i) => {
         const s = first ? 1 : spring({frame: f - t.at[i], fps, config: {damping: 14, stiffness: 150}});
         const hl = t.highlight.includes(i);
@@ -150,7 +162,7 @@ const Table: React.FC<{t: NonNullable<Scene['table']>; first: boolean; width: nu
         const head = i === 0;
         return (
           <div key={i} style={{position: 'relative', display: 'flex', alignItems: 'center', height: size * 1.9, marginBottom: 8, borderRadius: size * 0.42,
-            overflow: 'hidden', background: head ? INK : i % 2 ? WHITE : '#FAF8F3', boxShadow: head ? 'none' : '0 4px 14px rgba(0,0,0,0.06)',
+            overflow: 'hidden', background: head ? INK : i % 2 ? '#F7F4EE' : WHITE, boxShadow: 'none',
             opacity: Math.min(1, s * 1.3), transform: `translateX(${(1 - s) * 120}px)`}}>
             {hl && <div style={{position: 'absolute', inset: 0, background: YELLOW, transformOrigin: 'left', transform: `scaleX(${hp})`}} />}
             {r.map((c, j) => (
@@ -161,7 +173,7 @@ const Table: React.FC<{t: NonNullable<Scene['table']>; first: boolean; width: nu
           </div>
         );
       })}
-    </div>
+    </div></Card>
   );
 };
 
@@ -171,23 +183,22 @@ const Bars: React.FC<{b: NonNullable<Scene['bars']>; first: boolean; width: numb
   const size = b.size * scale;
   const vmax = Math.max(...b.items.map((it) => it[1])) || 1;
   return (
-    <div style={{width, marginTop: 18, fontFamily: FONT}}>
+    <Card width={width} at={b.at[0]} first={first}><div style={{width: '100%', fontFamily: FONT}}>
       {b.items.map((it, i) => {
         const g = first ? 1 : spring({frame: f - b.at[i], fps, config: {damping: 16, stiffness: 90}});
         const col = it[3] ? RED : INK;
         return (
-          <div key={i} style={{marginBottom: size * 0.5, opacity: Math.min(1, g * 2)}}>
-            <div style={{fontSize: size, fontWeight: 700, color: INK, marginBottom: 6}}>{it[0]}</div>
+          <div key={i} style={{marginBottom: i < b.items.length - 1 ? size * 0.45 : 0, opacity: Math.min(1, g * 2)}}>
+            <div style={{fontSize: size * 1.02, fontWeight: 700, color: INK, marginBottom: 8, whiteSpace: 'nowrap'}}>{it[0]}</div>
             <div style={{display: 'flex', alignItems: 'center'}}>
-              <div style={{height: size * 1.2, width: `${Math.max(3, (it[1] / vmax) * 74 * g)}%`, background: col, borderRadius: size * 0.6,
-                boxShadow: '0 6px 16px rgba(0,0,0,0.12)'}} />
-              <div style={{marginLeft: size * 0.4, fontSize: size * 1.1, fontWeight: 800, color: col, opacity: interpolate(g, [0.5, 1], [0, 1], clamp),
-                fontVariantNumeric: 'tabular-nums'}}>{it[2]}</div>
+              <div style={{height: size * 1.15, width: `${Math.max(3, (it[1] / vmax) * 62 * g)}%`, background: col, borderRadius: size * 0.6}} />
+              <div style={{marginLeft: size * 0.4, fontSize: size * 1.12, fontWeight: 800, color: col, opacity: interpolate(g, [0.5, 1], [0, 1], clamp),
+                fontVariantNumeric: 'tabular-nums', whiteSpace: 'nowrap'}}>{it[2]}</div>
             </div>
           </div>
         );
       })}
-    </div>
+    </div></Card>
   );
 };
 
@@ -234,8 +245,8 @@ const SceneView: React.FC<{sc: Scene; idx: number; portrait: boolean; captions: 
   const iconSize = sc.icon ? (sc.iconSize || (portrait ? 230 : 170)) : 0;
   let est = (iconSize ? iconSize + 20 : 0) + 90 + 30;
   sc.blocks.forEach((b) => (est += b.text ? b.size * 1.22 : b.size));
-  if (sc.table) est += 18 + sc.table.rows.length * (sc.table.size * 1.9 + 8);
-  if (sc.bars) est += 18 + sc.bars.items.length * (sc.bars.size * (1.25 + 1.3 + 0.5) + 14);
+  if (sc.table) est += 22 + 60 + sc.table.rows.length * (sc.table.size * 1.9 + 8);
+  if (sc.bars) est += 22 + 60 + sc.bars.items.length * (sc.bars.size * (1.3 + 1.2 + 0.45) + 14);
   const vscale = Math.min(1, regionH / est);
 
   // per-line width fit; lines with the same style shrink together

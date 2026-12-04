@@ -31,7 +31,8 @@
      64,
      "muted"
     ]
-   ]
+   ],
+   "icon": "mikir"
   },
   {
    "chip": "JAWABANNYA",
@@ -60,7 +61,8 @@
      64,
      "muted"
     ]
-   ]
+   ],
+   "icon": "pohon"
   },
   {
    "chip": "5 TERBESAR",
@@ -107,7 +109,8 @@
       "7.285"
      ]
     ]
-   }
+   },
+   "icon": "grafik"
   },
   {
    "chip": "CATAT",
@@ -148,7 +151,8 @@
      34,
      "muted"
     ]
-   ]
+   ],
+   "icon": "peringatan"
   },
   {
    "chip": "TIM MANA?",
@@ -195,7 +199,8 @@
      50,
      "muted"
     ]
-   ]
+   ],
+   "icon": "komentar"
   }
  ]
 }
