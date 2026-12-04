@@ -1,0 +1,183 @@
+{
+ "theme": "peach",
+ "series": "ROAD TO NIP #2",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "SYARAT USIA",
+   "voice": [
+    [
+     "id",
+     "Umur maksimal daftar CPNS dua ribu dua puluh enam berapa?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Umur maksimal CPNS 2026",
+     "ExtraBold",
+     104,
+     "ink"
+    ],
+    [
+     "berapa tahun?",
+     "ExtraBold",
+     150,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "UMUMNYA",
+   "voice": [
+    [
+     "id",
+     "Umumnya delapan belas sampai tiga puluh lima tahun."
+    ]
+   ],
+   "blocks": [
+    [
+     "Syarat umum",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "18-35 tahun",
+     "ExtraBold",
+     170,
+     "alert"
+    ],
+    [
+     "KepmenPANRB 674/2026 (detikSulsel)",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "PENGECUALIAN",
+   "voice": [
+    [
+     "id",
+     "Jabatan tertentu boleh sampai empat puluh, misalnya dokter spesialis dan dosen bergelar S tiga."
+    ]
+   ],
+   "blocks": [
+    [
+     "Sampai 40 tahun",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "untuk jabatan tertentu, misalnya:",
+     "Bold",
+     56,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "dokter spesialis",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "dokter pendidik klinis",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "dosen/peneliti bergelar S3",
+     "Bold",
+     72,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "GURU?",
+   "voice": [
+    [
+     "id",
+     "Guru? Nggak ada keringanan umur."
+    ]
+   ],
+   "blocks": [
+    [
+     "Formasi guru?",
+     "ExtraBold",
+     120,
+     "ink"
+    ],
+    [
+     "tanpa afirmasi usia",
+     "ExtraBold",
+     100,
+     "alert"
+    ],
+    [
+     "tetap ikut syarat umum",
+     "Bold",
+     60,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Dirjen GTK Kemendikdasmen, Antara 18 Nov 2026",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KOMENTAR",
+   "voice": [
+    [
+     "id",
+     "Umurmu aman? Tulis aman di komentar!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Umurmu masih aman?",
+     "ExtraBold",
+     110,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Tulis \"aman\" di komentar",
+     "Bold",
+     72,
+     "alert"
+    ],
+    [
+     "tag temanmu yang mau daftar",
+     "Bold",
+     54,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

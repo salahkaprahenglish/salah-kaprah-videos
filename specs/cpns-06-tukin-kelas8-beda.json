@@ -1,0 +1,179 @@
+{
+ "theme": "peach",
+ "series": "GAJI & TUKIN #1",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TUKIN KELAS 8",
+   "voice": [
+    [
+     "id",
+     "Sama-sama kelas delapan. BPK tujuh setengah juta, Kemenag tiga koma tiga juta!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Tukin kelas 8 BPK",
+     "Bold",
+     96,
+     "ink"
+    ],
+    [
+     "Rp7,5 juta",
+     "ExtraBold",
+     180,
+     "alert"
+    ],
+    [
+     "Kemenag: Rp3,3 juta",
+     "Bold",
+     72,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KELAS SAMA",
+   "voice": [
+    [
+     "id",
+     "BPK paling tinggi, lalu Kemenkum, Kemenkeu, Kemenag."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tukin kelas 8 per bulan",
+     "Bold",
+     72,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "BPK",
+      7523000,
+      "Rp7,52 jt",
+      true
+     ],
+     [
+      "Kemenkum",
+      4595150,
+      "Rp4,60 jt"
+     ],
+     [
+      "Kemenkeu",
+      3980000,
+      "Rp3,98 jt"
+     ],
+     [
+      "Kemenag",
+      3319000,
+      "Rp3,32 jt"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "KENAPA BEDA?",
+   "voice": [
+    [
+     "id",
+     "Tiap instansi punya Perpres tukin sendiri. Ini angka penuh, CPNS sering dapat delapan puluh persen."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tiap instansi punya",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "Perpres tukin sendiri",
+     "ExtraBold",
+     110,
+     "alert"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "angka penuh, CPNS sering 80%",
+     "Bold",
+     56,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "BPK: Perpres 188/2014",
+     "Bold",
+     36,
+     "muted"
+    ],
+    [
+     "Kemenkum: Permenkum 39/2025",
+     "Bold",
+     36,
+     "muted"
+    ],
+    [
+     "Kemenkeu (non-DJP): Perpres 156/2014",
+     "Bold",
+     36,
+     "muted"
+    ],
+    [
+     "Kemenag: Perpres 130/2018",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SUBSCRIBE",
+   "voice": [
+    [
+     "id",
+     "Subscribe, nanti sore kita hitung gaji setelah satu tahun!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Kamu incar yang mana?",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Subscribe!",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "nanti sore: gaji naik setelah 1 tahun",
+     "Bold",
+     54,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

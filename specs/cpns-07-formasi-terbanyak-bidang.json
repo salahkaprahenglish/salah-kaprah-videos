@@ -1,0 +1,201 @@
+{
+ "theme": "sky",
+ "series": "PILIH INSTANSI #5",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "CPNS 2026",
+   "voice": [
+    [
+     "id",
+     "Formasi CPNS dua ribu dua puluh enam, paling banyak di bidang apa?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Formasi CPNS 2026",
+     "ExtraBold",
+     116,
+     "ink"
+    ],
+    [
+     "terbanyak di bidang apa?",
+     "ExtraBold",
+     106,
+     "alert"
+    ],
+    [
+     "total 154.052 formasi",
+     "Bold",
+     64,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JAWABANNYA",
+   "voice": [
+    [
+     "id",
+     "Kehutanan! Tujuh puluh ribu, hampir separuhnya."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kehutanan",
+     "ExtraBold",
+     160,
+     "alert"
+    ],
+    [
+     "70.000 formasi",
+     "ExtraBold",
+     116,
+     "ink"
+    ],
+    [
+     "±45% dari total",
+     "Bold",
+     64,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "5 TERBESAR",
+   "voice": [
+    [
+     "id",
+     "Disusul dosen dan tenaga kampus, hukum dan HAM, nakes, lalu statistik."
+    ]
+   ],
+   "blocks": [
+    [
+     "Formasi per bidang",
+     "Bold",
+     72,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kehutanan",
+      70000,
+      "70.000",
+      true
+     ],
+     [
+      "Dosen & tendik PT",
+      26614,
+      "26.614"
+     ],
+     [
+      "Hukum, HAM, peradilan",
+      19016,
+      "19.016"
+     ],
+     [
+      "Tenaga kesehatan",
+      13362,
+      "13.362"
+     ],
+     [
+      "Statistik & data",
+      7285,
+      "7.285"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "CATAT",
+   "voice": [
+    [
+     "id",
+     "Dan tahun ini belum ada formasi pemda."
+    ]
+   ],
+   "blocks": [
+    [
+     "Formasi pemda 2026:",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "belum ada",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "semua formasi instansi pusat",
+     "Bold",
+     56,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Kontan 27 Nov; MenPANRB via CNBC Indonesia 25 Nov 2026",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TIM MANA?",
+   "voice": [
+    [
+     "id",
+     "Kamu tim mana? A atau B? Tulis di komentar!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Kamu tim mana?",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "A) Kehutanan",
+     "ExtraBold",
+     106,
+     "ink"
+    ],
+    [
+     "B) Bidang lain",
+     "ExtraBold",
+     106,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Tulis bidangmu di komentar",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

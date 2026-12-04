@@ -1,0 +1,194 @@
+{
+ "theme": "sky",
+ "series": "PILIH INSTANSI #6",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "DATA 1 DES",
+   "voice": [
+    [
+     "id",
+     "Satu kursi CPNS di BPK sudah diincar dua puluh tiga orang!"
+    ]
+   ],
+   "blocks": [
+    [
+     "BPK: 1 kursi diincar",
+     "Bold",
+     96,
+     "ink"
+    ],
+    [
+     "±23 orang",
+     "ExtraBold",
+     180,
+     "alert"
+    ],
+    [
+     "data pelamar 1 Des 2026",
+     "Bold",
+     58,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "PER KURSI",
+   "voice": [
+    [
+     "id",
+     "Kemenkeu sekitar dua per kursi. Kemenhut belum sampai satu."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar per kursi (1 Des)",
+     "Bold",
+     72,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "BPK",
+      22.75,
+      "±23",
+      true
+     ],
+     [
+      "Kemenkeu",
+      2.37,
+      "±2,4"
+     ],
+     [
+      "Kemenhut",
+      0.78,
+      "±0,8"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "ANGKANYA",
+   "voice": [
+    [
+     "id",
+     "Pelamar Kemenhut paling banyak, tapi kursinya tujuh puluh ribu."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar vs kursi",
+     "Bold",
+     72,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Instansi",
+      "Pelamar",
+      "Kursi"
+     ],
+     [
+      "BPK",
+      "21.658",
+      "952"
+     ],
+     [
+      "Kemenkeu",
+      "4.538",
+      "1.915"
+     ],
+     [
+      "Kemenhut",
+      "54.657",
+      "70.000"
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   }
+  },
+  {
+   "chip": "TAPI INGAT",
+   "voice": [
+    [
+     "id",
+     "Pendaftaran masih sampai dua puluh satu Desember, angkanya pasti naik."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pendaftaran masih buka",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "s.d. 21 Des",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "angka pelamar terus naik",
+     "Bold",
+     56,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "BKN via detikEdu (1 Des); formasi: Kontan",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SUBSCRIBE",
+   "voice": [
+    [
+     "id",
+     "Subscribe, minggu depan kita cek lagi!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Mau update angkanya?",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Subscribe!",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "minggu depan kita cek lagi",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

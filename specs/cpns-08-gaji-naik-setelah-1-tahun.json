@@ -1,0 +1,171 @@
+{
+ "theme": "mint",
+ "series": "GAJI & TUKIN #2",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "CPNS → PNS",
+   "voice": [
+    [
+     "id",
+     "Setelah satu tahun, gaji CPNS bisa naik satu setengah juta!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Setelah 1 tahun, naik",
+     "Bold",
+     96,
+     "ink"
+    ],
+    [
+     "±Rp1,5 juta",
+     "ExtraBold",
+     176,
+     "alert"
+    ],
+    [
+     "contoh: S1 Kemenkum kelas 8",
+     "Bold",
+     58,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KENAPA NAIK?",
+   "voice": [
+    [
+     "id",
+     "CPNS dapat delapan puluh persen. Lulus latsar dan diangkat PNS, jadi seratus persen."
+    ]
+   ],
+   "blocks": [
+    [
+     "CPNS: 80%",
+     "ExtraBold",
+     130,
+     "ink"
+    ],
+    [
+     "PNS: 100%",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "masa percobaan 1 tahun, lulus latsar",
+     "Bold",
+     54,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "PP 7/1977; Permenkum 39/2025; SE BKN 10/2022",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "HITUNGANNYA",
+   "voice": [
+    [
+     "id",
+     "Contoh S satu Kemenkum kelas delapan: lima koma sembilan juta, jadi tujuh koma empat juta."
+    ]
+   ],
+   "blocks": [
+    [
+     "S1 Kemenkum, kelas 8",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "gaji pokok + tukin, belum tunjangan lain & potongan",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Status",
+      "Per bulan"
+     ],
+     [
+      "CPNS (80%)",
+      "Rp5.904.680"
+     ],
+     [
+      "PNS (100%)",
+      "Rp7.380.850"
+     ],
+     [
+      "Naik",
+      "Rp1.476.170"
+     ]
+    ],
+    "highlight": [
+     3
+    ]
+   }
+  },
+  {
+   "chip": "KUIS",
+   "voice": [
+    [
+     "id",
+     "Kuis! Selama CPNS, gaji pokokmu A delapan puluh, atau B seratus persen?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Selama CPNS, gaji pokok...",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "A) 80%",
+     "ExtraBold",
+     130,
+     "ink"
+    ],
+    [
+     "B) 100%",
+     "ExtraBold",
+     130,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Jawab A atau B di komentar",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
