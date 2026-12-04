@@ -40,6 +40,11 @@ YPP tier pertama: 500 subscriber + 3 juta views Shorts publik dalam 90 hari ATAU
 
 ## Log evaluasi
 
+### 2026-12-04 09:45 (sumber: screenshot YouTube Studio dari Kev)
+- C01 "Gaji CPNS S1 sebulan berapa?" (umur ±21 jam): 1,8K views, watch time 8,0 jam (±16 detik per view, ±42% dari 38 dtk), stayed to watch 61,6% (naik dari 55,2%; masuk "bagus"), 9 likes, 0 subscriber. 60 menit terakhir tinggal 15 views (11 Shorts feed, 4 YouTube search): dorongan feed sudah melambat, pencarian mulai masuk.
+- Temuan: retensi dan hook bagus; masalah terbesar tetap konversi subscriber (0 dari 1,8K views). Kata kunci "gaji CPNS" mulai mendatangkan penonton dari pencarian, jadi judul berkata kunci layak dipertahankan.
+- Diterapkan: rekomendasi konversi diperkuat (lihat butir subscribe).
+
 ### 2026-12-04 07:54 (sumber: screenshot YouTube Studio Content > Shorts dari Kev; Metricool belum punya data YouTube)
 - YouTube Short CPNS: C01 gaji S1 1.688 views; C02 kenapa gaji beda 644; C05 top 5 pelamar 122; C04 pendaftaran tutup (23:30) 3; C03 rebutan kursi (20:00) 2. Komentar 1 per video = komentar pertama dari Metricool (kuis kita sendiri), belum ada komentar penonton. Short Inggris lama: I'm agree 1.061, I'm boring 689, have ever been 9.
 - Temuan: dua Short gaji (C01, C02) = 98% views YouTube CPNS. C03 dan C04 praktis tidak didistribusikan YouTube setelah 8-12 jam, padahal C03 dapat 367 views di IG. Beda platform: C02 terlemah di IG tapi kedua di YouTube. Kemungkinan YouTube menilai topik gaji paling relevan untuk penonton awal channel; data persaingan/jadwal kalah. Belum kesimpulan (< 3 video per kelompok).
