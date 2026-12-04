@@ -1294,5 +1294,10 @@
    ],
    "icon": "komentar"
   }
- ]
+ ],
+ "thumbnail": {
+  "top": "MINIMAL BENAR",
+  "big": "13 SOAL",
+  "icon": "target"
+ }
 }

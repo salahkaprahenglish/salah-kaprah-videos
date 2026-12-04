@@ -439,5 +439,10 @@
     ]
    ]
   }
- ]
+ ],
+ "thumbnail": {
+  "top": "DAFTAR TUTUP",
+  "big": "21 DES",
+  "icon": "jam_pasir"
+ }
 }

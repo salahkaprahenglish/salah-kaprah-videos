@@ -637,5 +637,10 @@
     ]
    ]
   }
- ]
+ ],
+ "thumbnail": {
+  "top": "CPNS S1",
+  "big": "Rp5,9 JT",
+  "icon": "uang"
+ }
 }
