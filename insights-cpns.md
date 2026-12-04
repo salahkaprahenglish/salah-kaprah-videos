@@ -51,6 +51,11 @@ YPP tier pertama: 500 subscriber + 3 juta views Shorts publik dalam 90 hari ATAU
 
 ## Log evaluasi
 
+### 2026-12-04 17:12 (sumber: screenshot YouTube Studio Content > Shorts dari Kev)
+- Short Remotion pertama (hari ini): C06 tukin kelas 8 BPK vs Kemenag (12:00, umur ±5 jam) 375 views; C07 formasi terbanyak per bidang (14:00, ±3 jam) 339 views + komentar penonton pertama (2 komentar, 1 dari kita); C08 gaji naik setelah 1 tahun (16:00, ±1 jam) 32 views.
+- Short versi lama (kemarin, umur ±20-28 jam): C01 gaji S1 1.829; C02 kenapa gaji beda 644; C05 top 5 pelamar 212; C04 pendaftaran tutup 4; C03 rebutan kursi 3.
+- Temuan awal (belum kesimpulan, umur belum setara): C06/C07 sudah didistribusikan feed dalam jam pertama, beda dengan C03/C04 yang mati. C07 (formasi per bidang, hook pertanyaan HOOK-1 varian) adalah topik non-gaji pertama yang tetap jalan. Bandingkan C06-C10 vs C01-C05 pada umur 24 jam di evaluasi 5 Des.
+
 ### 2026-12-04 09:45 (sumber: screenshot YouTube Studio dari Kev)
 - C01 "Gaji CPNS S1 sebulan berapa?" (umur ±21 jam): 1,8K views, watch time 8,0 jam (±16 detik per view, ±42% dari 38 dtk), stayed to watch 61,6% (naik dari 55,2%; masuk "bagus"), 9 likes, 0 subscriber. 60 menit terakhir tinggal 15 views (11 Shorts feed, 4 YouTube search): dorongan feed sudah melambat, pencarian mulai masuk.
 - Temuan: retensi dan hook bagus; masalah terbesar tetap konversi subscriber (0 dari 1,8K views). Kata kunci "gaji CPNS" mulai mendatangkan penonton dari pencarian, jadi judul berkata kunci layak dipertahankan.
