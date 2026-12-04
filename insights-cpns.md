@@ -20,7 +20,7 @@ YPP tier pertama: 500 subscriber + 3 juta views Shorts publik dalam 90 hari ATAU
 
 ## Rekomendasi aktif
 - Perbanyak seri GAJI & TUKIN per instansi (C01 "Gaji CPNS S1 sebulan berapa?" juara di YouTube dan IG: 1.637 views IG vs 164-467 Short lain). Tiap video satu instansi besar dengan hitungan gaji pokok 80% + tukin 80% kelas jabatan Ahli Pertama, sumber Perpres/Permen tukin instansi itu (cek dulu, tulis sumbernya di caption). Ini juga menjawab ajakan "tulis instansi incaranmu" di C01/L01.
-- Short yang menjelaskan konsep tanpa angka besar (C02 "kenapa gaji beda") paling lemah (164 views IG, rata-rata tonton 6,7 dtk, skip 66%). Konsep taruh di video panjang; Short harus punya satu angka/hasil konkret di scene 1.
+- Short yang menjelaskan konsep tanpa angka besar (C02 "kenapa gaji beda") lemah di IG (164 views, skip 66%) TAPI nomor 2 di YouTube (644 views). Topik gaji (angka maupun konsep) menang di YouTube; Short data persaingan/jadwal (C03, C04) hampir tidak didistribusikan YouTube (2-3 views). Utamakan topik gaji/tukin; tetap taruh satu angka konkret di scene 1.
 - Mulai sisipkan pemanasan SKD sebelum 22 Des: passing grade 2026 (TWK 65, TIU 80, TKP 166) dan "minimal berapa soal benar" (lihat Fakta terverifikasi). Paling lambat 1 Short/hari soal SKD mulai 8 Des.
 - Hook scene 1 maksimal ±8 kata, angka/kata kunci paling besar, terlihat dari frame 0 (sudah default tool). Skip rate IG 3 detik pertama ±60%: kurangi teks kecil di scene 1, pakai maksimal 3 blok.
 - Konversi subscriber masih masalah utama (YouTube 4 subscriber). Scene terakhir Short: ajakan subscribe dengan janji lanjutan konkret ("Subscribe, besok gaji Kemenkeu") bergantian dengan kuis A/B; komentar pertama arahkan ke video panjang terkait. Short maks ±28 detik.
@@ -36,6 +36,11 @@ YPP tier pertama: 500 subscriber + 3 juta views Shorts publik dalam 90 hari ATAU
 - tes_aktif: HOOK-1 (mulai 4 Des). Variabel: bentuk teks hook scene 1. Kontrol = pernyataan angka/klaim ("5 instansi paling diserbu pelamar", "1 kursi direbut 54 orang"). Varian = pertanyaan yang jawabannya angka ("Gaji CPNS Kemenkeu sebulan berapa?", "TIU minimal berapa soal benar?"). Semua lain sama (durasi ±25-28 dtk, tema, musik, CTA). Selang-seling kontrol/varian, 3 Short masing-masing pada 4-5 Des; tandai di topics-cpns.md kolom topik dengan [HOOK-1 kontrol] / [HOOK-1 varian]. Evaluasi 7 Des pada umur ±24 jam: skip rate & rata-rata tonton IG (Metricool) dan stayed-to-watch YouTube (screenshot). Menang kalau skip rate lebih rendah ≥5 poin atau rata-rata tonton ≥15% lebih lama.
 
 ## Log evaluasi
+
+### 2026-12-04 07:54 (sumber: screenshot YouTube Studio Content > Shorts dari Kev; Metricool belum punya data YouTube)
+- YouTube Short CPNS: C01 gaji S1 1.688 views; C02 kenapa gaji beda 644; C05 top 5 pelamar 122; C04 pendaftaran tutup (23:30) 3; C03 rebutan kursi (20:00) 2. Komentar 1 per video = komentar pertama dari Metricool (kuis kita sendiri), belum ada komentar penonton. Short Inggris lama: I'm agree 1.061, I'm boring 689, have ever been 9.
+- Temuan: dua Short gaji (C01, C02) = 98% views YouTube CPNS. C03 dan C04 praktis tidak didistribusikan YouTube setelah 8-12 jam, padahal C03 dapat 367 views di IG. Beda platform: C02 terlemah di IG tapi kedua di YouTube. Kemungkinan YouTube menilai topik gaji paling relevan untuk penonton awal channel; data persaingan/jadwal kalah. Belum kesimpulan (< 3 video per kelompok).
+- Diterapkan: rekomendasi Short konsep diperhalus (gaji menang di YouTube, angka/konsep sama-sama jalan). Konfigurasi dari evaluasi 06:45 tetap.
 
 ### 2026-12-04 06:45 (evaluasi harian otomatis; sumber Metricool)
 - Data: YouTube per-video dan trafik KOSONG di Metricool (belum sinkron); subscriber YouTube 2 (2 Des) → 4 (3 Des). TikTok: Metricool hanya menarik 1 post lama, Short CPNS tidak masuk (akun di Metricool masih @salah.kaprah.engl), follower 0. Instagram lengkap.
