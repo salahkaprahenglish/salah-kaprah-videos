@@ -14,7 +14,10 @@ blocks, table, bars], block option {"count": true}). Extra: "captions": false to
 "theme" can also be "lilac".
 Mascot (optional, per scene): "character": {"expr": "kaget|senang|sedih|kesal|mikir|semangat|panik|datar",
 "pose": "map|semangat|pusing|tunjuk"} draws Si Pejuang NIP (replaces the icon; mouth moves with the narration);
-"bubble": {"text": "Kapan jadi PNS?", "from": "Mertua"} adds a speech bubble from another person. The voice text should use words for numbers (screen keeps exact figures).
+"bubble": {"text": "Kapan jadi PNS?", "from": "Mertua"} adds a speech bubble from another person.
+"bg": "ruang_tamu" puts a clay scene behind (assets/bg: ruang_tamu, kamar_kos, teras, jalan_kampung, warkop,
+ruang_ujian, kantor, taman); text then sits on a white card. "with": {"who": "mertua", "expr": "tanya|skeptis"}
+adds a second character next to Si Pejuang. The voice text should use words for numbers (screen keeps exact figures).
 Needs: node + `npm install` in remotion/ (tools/setup.sh does it), edge-tts, network access to
 speech.platform.bing.com, Chromium (Playwright's is used if present).
 """
@@ -154,6 +157,9 @@ def main(spec_path, out_path):
                 out["iconSize"] = sc["icon_size"]
         if sc.get("character"):
             out["character"] = sc["character"]  # mascot "Si Pejuang NIP" (remotion/src/Pejuang.tsx)
+        for k in ("bg", "with"):
+            if sc.get(k):
+                out[k] = sc[k]  # bg: assets/bg/<name>.jpg; with: second clay character, e.g. {"who": "mertua", "expr": "tanya"}
         if sc.get("bubble"):
             bb = sc["bubble"] if isinstance(sc["bubble"], dict) else {"text": sc["bubble"]}
             out["bubble"] = {"text": bb["text"], "from": bb.get("from", ""), "at": 0 if i == 0 else 4}
@@ -207,11 +213,46 @@ def main(spec_path, out_path):
     if chrome:
         cmd.append(f"--browser-executable={chrome[-1]}")
     subprocess.run(cmd, cwd=os.path.join(ROOT, "remotion"), check=True)
+    fix_glitches(f"{tmp}/video.mp4", width, height)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{tmp}/video.mp4", "-i", f"{tmp}/audio.wav", "-map", "0:v", "-map", "1:a",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", "-movflags", "+faststart",
                     "-c:a", "aac", "-b:a", "192k", "-shortest", out_path + ".tmp.mp4"], check=True)  # re-encode: keeps long videos < 100 MB (GitHub limit)
     os.replace(out_path + ".tmp.mp4", out_path)
     print(out_path)
+
+
+def fix_glitches(path, width, height):
+    """Chromium sometimes hands Remotion a broken frame (tiled copies of the layout, or a half-drawn
+    frame), mostly under CPU load. Find single frames that differ strongly from both neighbours while
+    the neighbours match each other, and replace them with the previous frame (in place)."""
+    sw, sh = (48, 85) if height > width else (96, 54)
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vf", f"scale={sw}:{sh},format=gray", "-f", "rawvideo", "-"],
+                         capture_output=True, check=True).stdout
+    a = np.frombuffer(raw, np.uint8).reshape(-1, sh, sw).astype(np.float32)
+    bad = set()
+    for i in range(1, len(a) - 1):
+        p_, n_ = np.abs(a[i] - a[i - 1]).mean(), np.abs(a[i] - a[i + 1]).mean()
+        pn = np.abs(a[i - 1] - a[i + 1]).mean()
+        if min(p_, n_) > 6 and pn < min(p_, n_) / 3:
+            bad.add(i)
+    if not bad:
+        return
+    print(f"fixing {len(bad)} glitched frame(s): {sorted(bad)}")
+    sz = width * height * 3
+    dec = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", path, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+    out = path + ".fix.mp4"
+    enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{width}x{height}", "-r", str(FPS),
+                            "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+    prev, i = None, 0
+    while True:
+        fr_ = dec.stdout.read(sz)
+        if len(fr_) < sz:
+            break
+        if i in bad and prev is not None:
+            fr_ = prev
+        enc.stdin.write(fr_); prev = fr_; i += 1
+    enc.stdin.close(); enc.wait(); dec.wait()
+    os.replace(out, path)
 
 
 if __name__ == "__main__":

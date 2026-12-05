@@ -26,6 +26,11 @@
    "bubble": {
     "text": "Kapan jadi PNS?",
     "from": "Mertua"
+   },
+   "bg": "ruang_tamu",
+   "with": {
+    "who": "mertua",
+    "expr": "tanya"
    }
   },
   {
@@ -61,7 +66,8 @@
      40,
      "muted"
     ]
-   ]
+   ],
+   "bg": "teras"
   },
   {
    "chip": "TETAP DAFTAR",
@@ -87,7 +93,8 @@
      66,
      "muted"
     ]
-   ]
+   ],
+   "bg": "kamar_kos"
   },
   {
    "chip": "EH, TUNGGU!",
@@ -119,7 +126,8 @@
      40,
      "muted"
     ]
-   ]
+   ],
+   "bg": "kamar_kos"
   },
   {
    "chip": "SUBSCRIBE",
@@ -151,7 +159,8 @@
      50,
      "muted"
     ]
-   ]
+   ],
+   "bg": "kantor"
   }
  ]
 }

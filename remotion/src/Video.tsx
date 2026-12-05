@@ -12,7 +12,7 @@ export type Scene = {
   table?: {rows: string[][]; highlight: number[]; size: number; at: number[]};
   bars?: {items: [string, number, string, boolean?][]; size: number; at: number[]};
   words: Word[];
-  character?: Character; bubble?: Bubble;
+  character?: Character; bubble?: Bubble; bg?: string; with?: Character;
 };
 export type VideoProps = {scenes: Scene[]; total: number; width: number; height: number; fps: number; theme: string; series: string; captions?: boolean};
 
@@ -246,7 +246,7 @@ const SceneView: React.FC<{sc: Scene; idx: number; portrait: boolean; captions: 
   // estimate content height to scale it into the region
   const iconSize = sc.icon ? (sc.iconSize || (portrait ? 230 : 170)) : 0;
   const charSize = sc.character ? (sc.character.size || (portrait ? 520 : 340)) : 0;
-  let est = (iconSize ? iconSize + 20 : 0) + (charSize ? charSize * 1.3 + 10 : 0) + (sc.bubble ? 190 : 0) + 90 + 30;
+  let est = (iconSize ? iconSize + 20 : 0) + (charSize ? charSize * 1.3 + 10 : 0) + (sc.bubble ? 190 : 0) + 90 + 30 + (sc.bg ? 70 : 0);
   sc.blocks.forEach((b) => (est += b.text ? b.size * 1.22 : b.size));
   if (sc.table) est += 22 + 60 + sc.table.rows.length * (sc.table.size * 1.9 + 8);
   if (sc.bars) est += 22 + 60 + sc.bars.items.length * (sc.bars.size * (1.3 + 1.2 + 0.45) + 14);
@@ -270,26 +270,42 @@ const SceneView: React.FC<{sc: Scene; idx: number; portrait: boolean; captions: 
 
   return (
     <AbsoluteFill>
+      {sc.bg && (
+        <AbsoluteFill>
+          <Img src={staticFile(`bg/${sc.bg}.jpg`)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1.04 + 0.05 * (f / sc.dur)})`}} />
+          <AbsoluteFill style={{background: 'linear-gradient(to bottom, rgba(0,0,0,0.18) 0%, rgba(0,0,0,0) 25%, rgba(0,0,0,0) 70%, rgba(0,0,0,0.25) 100%)'}} />
+        </AbsoluteFill>
+      )}
       <div style={{position: 'absolute', left: 0, right: 0, top: regionTop, height: regionH, display: 'flex', flexDirection: 'column', alignItems: 'center',
         justifyContent: 'center', opacity: 1 - exit, transform: `translate(${shake}px, ${-exit * 40}px) scale(${zoom * vscale})`, transformOrigin: 'center center'}}>
         {sc.bubble && <SpeechBubble b={sc.bubble} width={maxW} still={first} />}
-        {sc.character && <Pejuang c={sc.character} words={sc.words} size={charSize} still={first} />}
+        {sc.character && (
+          <div style={{display: 'flex', alignItems: 'flex-end', justifyContent: 'center', gap: 10}}>
+            <Pejuang c={sc.character} words={sc.words} size={sc.with ? charSize * 0.88 : charSize} still={first} />
+            {sc.with && <Pejuang c={sc.with} words={[]} size={charSize * 0.88} still={first} enterAt={4} />}
+          </div>
+        )}
         {sc.icon && !sc.character && (
           <Img src={staticFile(`emoji/${sc.icon}.png`)} style={{width: iconSize, height: iconSize, marginBottom: 20,
             transform: `translateY(${Math.sin(f / 9) * 10}px) rotate(${Math.sin(f / 14) * 5 + (1 - iconS) * -30}deg) scale(${iconS})`,
             filter: 'drop-shadow(0 12px 18px rgba(0,0,0,0.15))'}} />
         )}
+        <div style={sc.bg ? {display: 'flex', flexDirection: 'column', alignItems: 'center', background: 'rgba(255,255,255,0.9)', borderRadius: 44,
+          padding: '28px 40px 34px', boxShadow: '0 14px 40px rgba(0,0,0,0.18)', maxWidth: maxW + 40, marginTop: -30, position: 'relative',
+          opacity: chipS, transform: `translateY(${(1 - chipS) * 40}px) scale(${0.92 + 0.08 * chipS})`} :
+          {display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
         <div style={{fontFamily: FONT, fontWeight: 800, fontSize: 46, color: INK, background: YELLOW, padding: '14px 34px', borderRadius: 45,
-          marginBottom: 30, transform: `translateY(${(1 - chipS) * -40}px)`, opacity: chipS, boxShadow: '0 6px 0 rgba(29,29,27,0.12)'}}>{sc.chip}</div>
-        {sc.blocks.map((b, i) => {
-          if (!b.text) return <div key={i} style={{height: b.size}} />;
-          let mark: 'x' | 'check' | undefined;
-          if (b.weight === 'ExtraBold' && b.color === 'red' && !used.x) { used.x = true; mark = 'x'; }
-          if (b.weight === 'ExtraBold' && b.color === 'green' && !used.check) { used.check = true; mark = 'check'; }
-          return <Line key={i} b={b} first={first} scale={groupFit[b.weight + b.size] ?? 1} mark={mark} hook={first} seed={idx * 10 + i} />;
-        })}
-        {sc.table && <Table t={sc.table} first={first} width={maxW} scale={1} />}
-        {sc.bars && <Bars b={sc.bars} first={first} width={maxW} scale={1} />}
+            marginBottom: 30, transform: `translateY(${(1 - chipS) * -40}px)`, opacity: chipS, boxShadow: '0 6px 0 rgba(29,29,27,0.12)'}}>{sc.chip}</div>
+          {sc.blocks.map((b, i) => {
+            if (!b.text) return <div key={i} style={{height: b.size}} />;
+            let mark: 'x' | 'check' | undefined;
+            if (b.weight === 'ExtraBold' && b.color === 'red' && !used.x) { used.x = true; mark = 'x'; }
+            if (b.weight === 'ExtraBold' && b.color === 'green' && !used.check) { used.check = true; mark = 'check'; }
+            return <Line key={i} b={b} first={first} scale={groupFit[b.weight + b.size] ?? 1} mark={mark} hook={first} seed={idx * 10 + i} />;
+          })}
+          {sc.table && <Table t={sc.table} first={first} width={maxW} scale={1} />}
+          {sc.bars && <Bars b={sc.bars} first={first} width={maxW} scale={1} />}
+        </div>
       </div>
       {flash > 0 && <AbsoluteFill style={{background: WHITE, opacity: flash}} />}
       {captions && <Captions words={sc.words} portrait={portrait} />}

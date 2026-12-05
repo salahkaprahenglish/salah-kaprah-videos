@@ -10,13 +10,15 @@ import type {Word} from './Video';
 // expr: senang | kaget | sedih | kesal | mikir | semangat | panik | datar
 // pose: map (holding the brown folder) | semangat (fist up) | pusing (hands on head) | tunjuk (pointing)
 
-export type Character = {expr?: string; pose?: string; size?: number; style?: string};
+export type Character = {expr?: string; pose?: string; size?: number; style?: string; who?: string};
+// other clay characters: assets/<who>/<expr>.png (same keying tool). aspect = width/height of their PNGs
+const AR: Record<string, number> = {pejuang: 828 / 1400, mertua: 528 / 1400};
 
 // 3D clay renders (Gemini, keyed by tools/key_pejuang.py) in assets/pejuang/<expr>.png. Default look;
 // "style": "svg" falls back to the flat vector mascot below.
 export const CLAY = ['datar', 'kaget', 'mikir', 'semangat', 'panik', 'senang', 'sedih', 'kesal', 'tunjuk'];
 
-const ClayPejuang: React.FC<{expr: string; words: Word[]; size: number; enterAt: number; still?: boolean}> = ({expr, words, size, enterAt, still}) => {
+const ClayPejuang: React.FC<{expr: string; words: Word[]; size: number; enterAt: number; still?: boolean; who?: string}> = ({expr, words, size, enterAt, still, who = 'pejuang'}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const s = still ? 1 : spring({frame: f - enterAt, fps, config: {damping: 10, stiffness: 140}});
@@ -26,11 +28,11 @@ const ClayPejuang: React.FC<{expr: string; words: Word[]; size: number; enterAt:
   const shakeX = expr === 'panik' || expr === 'kaget' ? Math.sin(f * 1.7) * (expr === 'panik' ? 6 : 2) : 0;
   const tilt = expr === 'mikir' ? Math.sin(f / 14) * 2 : Math.sin(f / 20) * 0.8;
   // framed from head to mid-thigh so the face reads on a phone; bottom fades out
-  const h = size * 1.3, ih = h / 0.64, w = ih * 828 / 1400;
+  const h = size * 1.3, ih = h / 0.64, w = ih * (AR[who] || AR.pejuang);
   return (
     <div style={{width: w, height: h, position: 'relative', overflow: 'hidden', transform: `translate(${shakeX}px, ${bob * 0.6 + jump}px) scale(${s})`, transformOrigin: '50% 100%',
       WebkitMaskImage: 'linear-gradient(to bottom, black 82%, transparent 100%)', maskImage: 'linear-gradient(to bottom, black 82%, transparent 100%)'}}>
-      <Img src={staticFile(`pejuang/${expr}.png`)} style={{position: 'absolute', left: 0, top: 0, width: w, height: ih,
+      <Img src={staticFile(`${who}/${expr}.png`)} style={{position: 'absolute', left: 0, top: 0, width: w, height: ih,
         transform: `rotate(${tilt}deg) scale(${1 - 0.006 * open}, ${1 + 0.012 * open})`, transformOrigin: '50% 60%'}} />
     </div>
   );
@@ -65,6 +67,7 @@ const Hand: React.FC<{x: number; y: number}> = ({x, y}) => <circle cx={x} cy={y}
 
 export const Pejuang: React.FC<{c: Character; words: Word[]; size: number; enterAt?: number; still?: boolean}> = (props) => {
   const e = props.c.expr || 'datar';
+  if (props.c.who && props.c.who !== 'pejuang') return <ClayPejuang who={props.c.who} expr={e} words={[]} size={props.size} enterAt={props.enterAt || 0} still={props.still} />;
   if (props.c.style !== 'svg' && CLAY.includes(e)) return <ClayPejuang expr={e} words={props.words} size={props.size} enterAt={props.enterAt || 0} still={props.still} />;
   return <SvgPejuang {...props} />;
 };
