@@ -48,9 +48,9 @@ YPP tier pertama: 500 subscriber + 3 juta views Shorts publik dalam 90 hari ATAU
 
 ## Log evaluasi
 
-### 2026-12-05 10:25 (sumber: screenshot tab Shorts YouTube dari Kev; baris teratas terpotong, judulnya tak terbaca)
-- Terbaca: C01 gaji S1 2,2K (1.829 pada 4 Des 17:12); C02 kenapa gaji beda 635; C03 rebutan kursi 592 (cuma 3 views pada 4 Des 07:54 → hidup lagi setelah ±1,5 hari); C05 top 5 pelamar 346 (212). Inggris lama: #02 I'm agree 1,8K, boring 723, #03 have ever been 10. Baris atas terpotong: 1,1K / 963 / 583 (kemungkinan C06-C10, belum pasti).
-- Temuan: YouTube bisa menguji ulang Short yang awalnya mati (C03), jadi jangan menilai Short pada umur < 24 jam; topik persaingan tetap layak di YouTube (mendukung rekomendasi 3).
+### 2026-12-05 10:28 (sumber: 2 screenshot tab Shorts YouTube dari Kev, 10:25 & 10:28)
+- YouTube per video: C01 gaji S1 2,2K; C07 formasi per bidang 1,1K; C08 gaji naik 990; C06 tukin kelas 8 963; C09 batas usia 916; C02 kenapa gaji beda 635; C03 rebutan kursi 592; C04 jadwal 583; C10 pelamar per kursi 481 (umur ±13 jam); C05 top 5 pelamar 346. Total 10 Short CPNS ±8,8K. Inggris lama: I'm agree 1,8K, boring 723, have ever been 10.
+- Temuan: (1) C03 (3 views 4 Des 07:54) dan C04 (4 views) hidup lagi jadi ±590: YouTube menguji ulang, jangan menilai Short umur < 24-36 jam. (2) Semua Short Remotion (C06-C10) dapat 480-1.100 views dalam ≤1,5 hari, tidak ada yang mati: lantai views naik. (3) C08 dan C09 lemah di IG (150/115) tapi kuat di YouTube (990/916): selera platform beda, nilai per platform. (4) HOOK-1 di YouTube sementara seri: kontrol C06/C08/C10 963/990/481, varian C07/C09 1.100/916 (C10 masih muda).
 
 ### 2026-12-05 06:45 (evaluasi harian otomatis; sumber Metricool. YouTube per-video & trafik masih KOSONG di Metricool, YT_API_KEY kosong → angka YouTube per video hanya dari screenshot 4 Des)
 - Akun: YouTube subscriber 4 (3 Des) → 14 (4 Des), +10. IG followers 15 (3 Des; 4 Des belum sinkron), reels views IG 3.371 (3 Des) & 830 (4 Des, parsial). TikTok followers 5 (3 Des).
