@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
 import {COLORS, FONT, GREEN, INK, RED, THEMES, WHITE, YELLOW} from './theme';
+import {Pejuang, SpeechBubble, type Character, type Bubble} from './Pejuang';
 
 // ---------- props (written by tools/render_video.py; all times in frames) ----------
 export type Word = {s: number; e: number; w: string};
@@ -11,6 +12,7 @@ export type Scene = {
   table?: {rows: string[][]; highlight: number[]; size: number; at: number[]};
   bars?: {items: [string, number, string, boolean?][]; size: number; at: number[]};
   words: Word[];
+  character?: Character; bubble?: Bubble;
 };
 export type VideoProps = {scenes: Scene[]; total: number; width: number; height: number; fps: number; theme: string; series: string; captions?: boolean};
 
@@ -243,7 +245,8 @@ const SceneView: React.FC<{sc: Scene; idx: number; portrait: boolean; captions: 
 
   // estimate content height to scale it into the region
   const iconSize = sc.icon ? (sc.iconSize || (portrait ? 230 : 170)) : 0;
-  let est = (iconSize ? iconSize + 20 : 0) + 90 + 30;
+  const charSize = sc.character ? (sc.character.size || (portrait ? 460 : 300)) : 0;
+  let est = (iconSize ? iconSize + 20 : 0) + (charSize ? charSize * 1.3 + 10 : 0) + (sc.bubble ? 190 : 0) + 90 + 30;
   sc.blocks.forEach((b) => (est += b.text ? b.size * 1.22 : b.size));
   if (sc.table) est += 22 + 60 + sc.table.rows.length * (sc.table.size * 1.9 + 8);
   if (sc.bars) est += 22 + 60 + sc.bars.items.length * (sc.bars.size * (1.3 + 1.2 + 0.45) + 14);
@@ -269,7 +272,9 @@ const SceneView: React.FC<{sc: Scene; idx: number; portrait: boolean; captions: 
     <AbsoluteFill>
       <div style={{position: 'absolute', left: 0, right: 0, top: regionTop, height: regionH, display: 'flex', flexDirection: 'column', alignItems: 'center',
         justifyContent: 'center', opacity: 1 - exit, transform: `translate(${shake}px, ${-exit * 40}px) scale(${zoom * vscale})`, transformOrigin: 'center center'}}>
-        {sc.icon && (
+        {sc.bubble && <SpeechBubble b={sc.bubble} width={maxW} still={first} />}
+        {sc.character && <Pejuang c={sc.character} words={sc.words} size={charSize} still={first} />}
+        {sc.icon && !sc.character && (
           <Img src={staticFile(`emoji/${sc.icon}.png`)} style={{width: iconSize, height: iconSize, marginBottom: 20,
             transform: `translateY(${Math.sin(f / 9) * 10}px) rotate(${Math.sin(f / 14) * 5 + (1 - iconS) * -30}deg) scale(${iconS})`,
             filter: 'drop-shadow(0 12px 18px rgba(0,0,0,0.15))'}} />

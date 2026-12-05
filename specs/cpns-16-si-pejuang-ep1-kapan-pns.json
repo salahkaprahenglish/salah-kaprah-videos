@@ -1,0 +1,162 @@
+{
+ "theme": "sky",
+ "series": "SI PEJUANG NIP #1",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "SI PEJUANG",
+   "character": {
+    "expr": "kaget",
+    "pose": "map"
+   },
+   "voice": [
+    [
+     "id",
+     "Baru duduk, mertua nanya: kapan jadi PNS?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Ditanya lagi...",
+     "Bold",
+     80,
+     "ink"
+    ]
+   ],
+   "bubble": {
+    "text": "Kapan jadi PNS?",
+    "from": "Mertua"
+   }
+  },
+  {
+   "chip": "EMANG GAMPANG?",
+   "character": {
+    "expr": "mikir",
+    "pose": "map"
+   },
+   "voice": [
+    [
+     "id",
+     "Si Pejuang mikir. Di Kemenkum, satu kursi direbut lima puluh dua orang."
+    ]
+   ],
+   "blocks": [
+    [
+     "1 kursi Kemenkum",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "±52 pelamar",
+     "ExtraBold",
+     140,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "BKN via CNBC Indonesia, 4 Des 2026",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TETAP DAFTAR",
+   "character": {
+    "expr": "semangat",
+    "pose": "semangat"
+   },
+   "voice": [
+    [
+     "id",
+     "Tapi dia nggak nyerah. Akun beres, dokumen beres."
+    ]
+   ],
+   "blocks": [
+    [
+     "Akun ✓  Dokumen ✓",
+     "ExtraBold",
+     90,
+     "ink"
+    ],
+    [
+     "tinggal 1 langkah",
+     "Bold",
+     66,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "EH, TUNGGU!",
+   "character": {
+    "expr": "panik",
+    "pose": "pusing"
+   },
+   "voice": [
+    [
+     "id",
+     "Eh, belum klik submit! Tiga ratus tujuh puluh sembilan ribu pelamar juga belum."
+    ]
+   ],
+   "blocks": [
+    [
+     "Belum klik submit!",
+     "ExtraBold",
+     96,
+     "red"
+    ],
+    [
+     "379.120 pelamar juga belum",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "BKN via CNBC, 4 Des · tutup 21 Des",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SUBSCRIBE",
+   "character": {
+    "expr": "senang",
+    "pose": "tunjuk"
+   },
+   "voice": [
+    [
+     "id",
+     "Ikuti Si Pejuang sampai dapat NIP. Subscribe!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Ikuti sampai dapat NIP!",
+     "ExtraBold",
+     76,
+     "ink"
+    ],
+    [
+     "Subscribe!",
+     "ExtraBold",
+     140,
+     "alert"
+    ],
+    [
+     "ep. 2: belajar SKD pertama kali",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

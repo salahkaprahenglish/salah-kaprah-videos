@@ -11,7 +11,10 @@ What it does:
 
 Spec: same fields as make_short.py (theme, series, format "landscape", scenes[chip, icon, voice,
 blocks, table, bars], block option {"count": true}). Extra: "captions": false to hide karaoke captions,
-"theme" can also be "lilac". The voice text should use words for numbers (screen keeps exact figures).
+"theme" can also be "lilac".
+Mascot (optional, per scene): "character": {"expr": "kaget|senang|sedih|kesal|mikir|semangat|panik|datar",
+"pose": "map|semangat|pusing|tunjuk"} draws Si Pejuang NIP (replaces the icon; mouth moves with the narration);
+"bubble": {"text": "Kapan jadi PNS?", "from": "Mertua"} adds a speech bubble from another person. The voice text should use words for numbers (screen keeps exact figures).
 Needs: node + `npm install` in remotion/ (tools/setup.sh does it), edge-tts, network access to
 speech.platform.bing.com, Chromium (Playwright's is used if present).
 """
@@ -149,6 +152,11 @@ def main(spec_path, out_path):
             out["icon"] = sc["icon"]
             if sc.get("icon_size"):
                 out["iconSize"] = sc["icon_size"]
+        if sc.get("character"):
+            out["character"] = sc["character"]  # mascot "Si Pejuang NIP" (remotion/src/Pejuang.tsx)
+        if sc.get("bubble"):
+            bb = sc["bubble"] if isinstance(sc["bubble"], dict) else {"text": sc["bubble"]}
+            out["bubble"] = {"text": bb["text"], "from": bb.get("from", ""), "at": 0 if i == 0 else 4}
         if sc.get("table"):
             nb = sum(1 for b in sc["blocks"] if b[0])
             tb = sc["table"]; t0 = 0.0 if i == 0 else 0.3 + 0.3 * nb
