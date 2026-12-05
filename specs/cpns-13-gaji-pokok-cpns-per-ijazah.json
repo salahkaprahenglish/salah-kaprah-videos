@@ -1,0 +1,193 @@
+{
+ "theme": "sky",
+ "series": "GAJI & TUKIN #3",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "GAJI POKOK",
+   "icon": "struk",
+   "voice": [
+    [
+     "id",
+     "Gaji pokok CPNS lulusan SMA, satu koma tujuh juta!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Gaji pokok CPNS SMA",
+     "Bold",
+     88,
+     "ink"
+    ],
+    [
+     "Rp1,7 juta",
+     "ExtraBold",
+     170,
+     "alert"
+    ],
+    [
+     "vs D3, S1, S2",
+     "Bold",
+     64,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "GOLONGAN",
+   "icon": "toga",
+   "voice": [
+    [
+     "id",
+     "SMA dua A, D3 dua C, S1 tiga A, S2 tiga B."
+    ]
+   ],
+   "blocks": [
+    [
+     "Golongan awal (PP 98/2000)",
+     "Bold",
+     60,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Ijazah",
+      "Golongan"
+     ],
+     [
+      "SMA",
+      "II/a"
+     ],
+     [
+      "D3",
+      "II/c"
+     ],
+     [
+      "S1/D4",
+      "III/a"
+     ],
+     [
+      "S2",
+      "III/b"
+     ]
+    ],
+    "highlight": []
+   }
+  },
+  {
+   "chip": "80 PERSEN",
+   "icon": "grafik",
+   "voice": [
+    [
+     "id",
+     "Dibayar delapan puluh persen. S1 dua koma dua juta, S2 dua koma tiga."
+    ]
+   ],
+   "blocks": [
+    [
+     "Gaji pokok terendah x 80%",
+     "Bold",
+     60,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "SMA",
+      1747200,
+      "Rp1,75 jt"
+     ],
+     [
+      "D3",
+      1988720,
+      "Rp1,99 jt"
+     ],
+     [
+      "S1/D4",
+      2228560,
+      "Rp2,23 jt",
+      true
+     ],
+     [
+      "S2",
+      2322880,
+      "Rp2,32 jt"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "TAPI",
+   "icon": "uang",
+   "voice": [
+    [
+     "id",
+     "Tapi tambah tukin, SMA di Kemenkum jadi empat koma dua lima juta."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tambah tukin, contoh SMA Kemenkum",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "Rp4.254.600",
+     "ExtraBold",
+     140,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "PP 5/2024 · PP 7/1977 · Permenkum 39/2025",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TIM MANA?",
+   "icon": "komentar",
+   "voice": [
+    [
+     "id",
+     "Kamu tim mana? Tulis di komentar!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Kamu tim mana?",
+     "ExtraBold",
+     120,
+     "ink"
+    ],
+    [
+     "SMA · D3 · S1 · S2",
+     "Bold",
+     84,
+     "alert"
+    ],
+    [
+     "tulis di komentar",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

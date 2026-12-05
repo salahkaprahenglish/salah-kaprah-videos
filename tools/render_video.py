@@ -201,7 +201,7 @@ def main(spec_path, out_path):
     subprocess.run(cmd, cwd=os.path.join(ROOT, "remotion"), check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{tmp}/video.mp4", "-i", f"{tmp}/audio.wav", "-map", "0:v", "-map", "1:a",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", "-movflags", "+faststart",
-                    "-c:a", "aac", "-b:a", "192k", "-shortest", out_path + ".tmp.mp4"]  # re-encode: keeps long videos < 100 MB (GitHub limit), check=True)
+                    "-c:a", "aac", "-b:a", "192k", "-shortest", out_path + ".tmp.mp4"], check=True)  # re-encode: keeps long videos < 100 MB (GitHub limit)
     os.replace(out_path + ".tmp.mp4", out_path)
     print(out_path)
 

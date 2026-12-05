@@ -1,0 +1,190 @@
+{
+ "theme": "mint",
+ "series": "CEK GAJI #1",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "LULUSAN SMA",
+   "icon": "dompet",
+   "voice": [
+    [
+     "id",
+     "Lulusan SMA di Kemenkum, gajinya berapa?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Lulusan SMA di Kemenkum",
+     "Bold",
+     86,
+     "ink"
+    ],
+    [
+     "gajinya berapa?",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "CPNS 2026",
+     "Bold",
+     60,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JABATANNYA",
+   "icon": "gedung",
+   "voice": [
+    [
+     "id",
+     "Pengadministrasi Perkantoran, seratus delapan puluh kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pengadministrasi Perkantoran",
+     "ExtraBold",
+     80,
+     "ink"
+    ],
+    [
+     "180 kursi",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "ijazah SMA/sederajat, usia maks 28",
+     "Bold",
+     52,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "RINCIAN",
+   "icon": "kalkulator",
+   "voice": [
+    [
+     "id",
+     "Golongan dua A, kelas lima, dibayar delapan puluh persen."
+    ]
+   ],
+   "blocks": [
+    [
+     "Rincian per bulan (CPNS 80%)",
+     "Bold",
+     58,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Komponen",
+      "Rp"
+     ],
+     [
+      "Gaji pokok II/a",
+      "1.747.200"
+     ],
+     [
+      "Tukin kelas 5",
+      "2.507.400"
+     ],
+     [
+      "Total",
+      "4.254.600"
+     ]
+    ],
+    "highlight": [
+     3
+    ]
+   }
+  },
+  {
+   "chip": "TOTALNYA",
+   "icon": "senyum_uang",
+   "voice": [
+    [
+     "id",
+     "Total sekitar empat koma dua lima juta sebulan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Total sebulan",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "Rp4.254.600",
+     "ExtraBold",
+     140,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "gapok + tukin, belum tunj. keluarga & potongan",
+     "Bold",
+     46,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Permenkum 38 & 39/2025 · PP 5/2024 · PP 7/1977",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SUBSCRIBE",
+   "icon": "angkat_tangan",
+   "voice": [
+    [
+     "id",
+     "Subscribe, nanti malam gaji Analis Kekayaan Intelektual!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Cukup buat kamu?",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Subscribe!",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "nanti malam: gaji Analis Kekayaan Intelektual",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

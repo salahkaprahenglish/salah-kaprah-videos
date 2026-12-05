@@ -1,0 +1,190 @@
+{
+ "theme": "lilac",
+ "series": "CEK GAJI #2",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "CEK GAJI",
+   "icon": "lampu",
+   "voice": [
+    [
+     "id",
+     "Gaji Analis Kekayaan Intelektual, berapa sih?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Analis Kekayaan Intelektual",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "gajinya berapa?",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "Kemenkum, CPNS 2026",
+     "Bold",
+     60,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JABATANNYA",
+   "icon": "toga",
+   "voice": [
+    [
+     "id",
+     "Seratus tiga puluh empat kursi, buat banyak jurusan S1."
+    ]
+   ],
+   "blocks": [
+    [
+     "134 kursi",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "Ahli Pertama, ijazah S1",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "hukum, teknik, ekonomi, desain, statistika...",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "RINCIAN",
+   "icon": "kalkulator",
+   "voice": [
+    [
+     "id",
+     "Golongan tiga A, kelas delapan, dibayar delapan puluh persen."
+    ]
+   ],
+   "blocks": [
+    [
+     "Rincian per bulan (CPNS 80%)",
+     "Bold",
+     58,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Komponen",
+      "Rp"
+     ],
+     [
+      "Gaji pokok III/a",
+      "2.228.560"
+     ],
+     [
+      "Tukin kelas 8",
+      "3.676.120"
+     ],
+     [
+      "Total",
+      "5.904.680"
+     ]
+    ],
+    "highlight": [
+     3
+    ]
+   }
+  },
+  {
+   "chip": "TOTALNYA",
+   "icon": "naik",
+   "voice": [
+    [
+     "id",
+     "Total lima koma sembilan juta. Setelah PNS, tujuh koma empat juta."
+    ]
+   ],
+   "blocks": [
+    [
+     "Total sebulan (CPNS)",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "Rp5.904.680",
+     "ExtraBold",
+     140,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "setelah PNS: Rp7.380.850",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Permenkum 38 & 39/2025 · PP 5/2024",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KUIS",
+   "icon": "mikir",
+   "voice": [
+    [
+     "id",
+     "Kuis! Kelasnya berapa? A, tujuh, atau B, delapan?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Kuis!",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "Kelas jabatannya?",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "A) kelas 7   B) kelas 8",
+     "ExtraBold",
+     84,
+     "ink"
+    ],
+    [
+     "jawab di komentar",
+     "Bold",
+     52,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

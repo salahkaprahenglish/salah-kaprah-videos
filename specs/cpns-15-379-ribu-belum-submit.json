@@ -1,0 +1,182 @@
+{
+ "theme": "cream",
+ "series": "ROAD TO NIP #3",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "BELUM SUBMIT",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Tiga ratus tujuh puluh sembilan ribu pelamar belum submit!"
+    ]
+   ],
+   "blocks": [
+    [
+     "379.120 pelamar",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "belum submit!",
+     "ExtraBold",
+     130,
+     "ink"
+    ],
+    [
+     "data BKN per 4 Des 2026",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "DATANYA",
+   "icon": "grafik",
+   "voice": [
+    [
+     "id",
+     "Dari lima ratus tujuh puluh ribu pendaftar, baru satu dari tiga yang submit."
+    ]
+   ],
+   "blocks": [
+    [
+     "Daftar vs submit",
+     "Bold",
+     66,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Daftar",
+      570546,
+      "570.546"
+     ],
+     [
+      "Submit",
+      191426,
+      "191.426",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "ARTINYA",
+   "icon": "silang",
+   "voice": [
+    [
+     "id",
+     "Daftar akun belum berarti melamar. Klik submit!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Daftar akun ≠ melamar",
+     "ExtraBold",
+     96,
+     "red"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "lamaran terkirim",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "setelah klik submit",
+     "ExtraBold",
+     96,
+     "green"
+    ]
+   ]
+  },
+  {
+   "chip": "DEADLINE",
+   "icon": "jam_pasir",
+   "voice": [
+    [
+     "id",
+     "Tutup dua puluh satu Desember, tinggal enam belas hari."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tutup 21 Desember",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "16 hari lagi",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "BKN via CNBC Indonesia, 4 Des 2026",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SUBSCRIBE",
+   "icon": "jempol",
+   "voice": [
+    [
+     "id",
+     "Subscribe, tiap hari kita cek gaji satu jabatan CPNS!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Sudah submit?",
+     "Bold",
+     90,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Subscribe!",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "tiap hari: cek gaji 1 jabatan CPNS",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

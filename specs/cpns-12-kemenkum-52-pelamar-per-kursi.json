@@ -1,0 +1,192 @@
+{
+ "theme": "peach",
+ "series": "PILIH INSTANSI #7",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "PERSAINGAN",
+   "icon": "api",
+   "voice": [
+    [
+     "id",
+     "Kemenkum, lima puluh dua pelamar rebutan satu kursi!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Kemenkum",
+     "Bold",
+     100,
+     "ink"
+    ],
+    [
+     "52 pelamar",
+     "ExtraBold",
+     170,
+     "alert"
+    ],
+    [
+     "rebutan 1 kursi",
+     "Bold",
+     80,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "DATANYA",
+   "icon": "orang_banyak",
+   "voice": [
+    [
+     "id",
+     "Enam puluh tujuh ribu pelamar, untuk seribu dua ratus sembilan puluh tujuh kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar Kemenkum",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "67.288",
+     "ExtraBold",
+     160,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "untuk 1.297 kursi",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "BKN via CNBC Indonesia, 4 Des 11.00",
+     "Bold",
+     42,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "BANDINGKAN",
+   "icon": "grafik",
+   "voice": [
+    [
+     "id",
+     "BPK dua puluh tujuh, Kemenkeu enam, Kemenhut cuma satu koma empat."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar per kursi",
+     "Bold",
+     66,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kemenkum",
+      52,
+      "±52",
+      true
+     ],
+     [
+      "BPK",
+      27,
+      "±27"
+     ],
+     [
+      "Kemenkeu",
+      6,
+      "±6"
+     ],
+     [
+      "Kemenhut",
+      1.4,
+      "±1,4"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "CATATAN",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Ini rata-rata, dan masih naik."
+    ]
+   ],
+   "blocks": [
+    [
+     "rata-rata semua jabatan",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "masih naik s.d. 21 Des",
+     "ExtraBold",
+     96,
+     "alert"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "formasi: Metro TV 29 Nov; Kontan 29-30 Nov",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KUIS",
+   "icon": "mikir",
+   "voice": [
+    [
+     "id",
+     "Pilih A, Kemenkum yang ramai, atau B, Kemenhut yang sepi?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Kamu pilih mana?",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "A) Kemenkum, ramai",
+     "ExtraBold",
+     90,
+     "alert"
+    ],
+    [
+     "B) Kemenhut, sepi",
+     "ExtraBold",
+     90,
+     "ink"
+    ],
+    [
+     "jawab A atau B di komentar",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
