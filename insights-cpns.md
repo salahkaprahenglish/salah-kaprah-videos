@@ -48,6 +48,10 @@ YPP tier pertama: 500 subscriber + 3 juta views Shorts publik dalam 90 hari ATAU
 
 ## Log evaluasi
 
+### 2026-12-05 10:25 (sumber: screenshot tab Shorts YouTube dari Kev; baris teratas terpotong, judulnya tak terbaca)
+- Terbaca: C01 gaji S1 2,2K (1.829 pada 4 Des 17:12); C02 kenapa gaji beda 635; C03 rebutan kursi 592 (cuma 3 views pada 4 Des 07:54 → hidup lagi setelah ±1,5 hari); C05 top 5 pelamar 346 (212). Inggris lama: #02 I'm agree 1,8K, boring 723, #03 have ever been 10. Baris atas terpotong: 1,1K / 963 / 583 (kemungkinan C06-C10, belum pasti).
+- Temuan: YouTube bisa menguji ulang Short yang awalnya mati (C03), jadi jangan menilai Short pada umur < 24 jam; topik persaingan tetap layak di YouTube (mendukung rekomendasi 3).
+
 ### 2026-12-05 06:45 (evaluasi harian otomatis; sumber Metricool. YouTube per-video & trafik masih KOSONG di Metricool, YT_API_KEY kosong → angka YouTube per video hanya dari screenshot 4 Des)
 - Akun: YouTube subscriber 4 (3 Des) → 14 (4 Des), +10. IG followers 15 (3 Des; 4 Des belum sinkron), reels views IG 3.371 (3 Des) & 830 (4 Des, parsial). TikTok followers 5 (3 Des).
 - Instagram (umur C01-C05 ±31-42 jam, C06-C10 ±9-19 jam): terbaik C01 gaji S1 1.671 views, tonton 13,4 dtk (36%), skip 59,5%; C03 rebutan kursi 759 (33%, skip 58,8%); C05 top 5 pelamar 711 (38%). Terlemah: C04 jadwal 52 (tonton 11%, skip 85,7%); C09 batas usia 115 (20%, skip 73,6%); C08 gaji naik 150 (24%, skip 68,2%). Share/100 views: C07 12,3 dan C06 9,9 (Remotion, tabel/daftar) vs C01-C05 ≤0,6.
