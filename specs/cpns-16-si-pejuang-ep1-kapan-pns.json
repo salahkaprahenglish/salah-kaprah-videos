@@ -7,8 +7,7 @@
   {
    "chip": "SI PEJUANG",
    "character": {
-    "expr": "kaget",
-    "pose": "map"
+    "expr": "kaget"
    },
    "voice": [
     [
@@ -32,8 +31,7 @@
   {
    "chip": "EMANG GAMPANG?",
    "character": {
-    "expr": "mikir",
-    "pose": "map"
+    "expr": "mikir"
    },
    "voice": [
     [
@@ -68,8 +66,7 @@
   {
    "chip": "TETAP DAFTAR",
    "character": {
-    "expr": "semangat",
-    "pose": "semangat"
+    "expr": "semangat"
    },
    "voice": [
     [
@@ -95,8 +92,7 @@
   {
    "chip": "EH, TUNGGU!",
    "character": {
-    "expr": "panik",
-    "pose": "pusing"
+    "expr": "panik"
    },
    "voice": [
     [
@@ -128,8 +124,7 @@
   {
    "chip": "SUBSCRIBE",
    "character": {
-    "expr": "senang",
-    "pose": "tunjuk"
+    "expr": "tunjuk"
    },
    "voice": [
     [

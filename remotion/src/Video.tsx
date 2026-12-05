@@ -245,7 +245,7 @@ const SceneView: React.FC<{sc: Scene; idx: number; portrait: boolean; captions: 
 
   // estimate content height to scale it into the region
   const iconSize = sc.icon ? (sc.iconSize || (portrait ? 230 : 170)) : 0;
-  const charSize = sc.character ? (sc.character.size || (portrait ? 460 : 300)) : 0;
+  const charSize = sc.character ? (sc.character.size || (portrait ? 520 : 340)) : 0;
   let est = (iconSize ? iconSize + 20 : 0) + (charSize ? charSize * 1.3 + 10 : 0) + (sc.bubble ? 190 : 0) + 90 + 30;
   sc.blocks.forEach((b) => (est += b.text ? b.size * 1.22 : b.size));
   if (sc.table) est += 22 + 60 + sc.table.rows.length * (sc.table.size * 1.9 + 8);
