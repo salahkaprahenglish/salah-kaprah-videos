@@ -48,6 +48,10 @@ YPP tier pertama: 500 subscriber + 3 juta views Shorts publik dalam 90 hari ATAU
 
 ## Log evaluasi
 
+### 2026-12-05 16:44 (sumber: screenshot YouTube Studio > Earn dari Kev)
+- Subscriber 16 (14 pada 4 Des; laju melambat ke ±2/hari). Halaman Eligibility: 3/3 upload 90 hari terpenuhi; jam tonton & views Shorts "qualified" masih 0 karena datanya per 30 Nov (sebelum konten CPNS), akan menyusul. Kev perlu aktifkan 2-Step Verification untuk bisa mendaftar YPP nanti.
+- Implikasi: konversi subscriber jadi masalah utama (±16 dari ±9K views Short CPNS). Perkiraan 500 subscriber: laju 2-5/hari = Mar-Mei 2027; perlu ±15/hari untuk akhir Jan.
+
 ### 2026-12-05 10:28 (sumber: 2 screenshot tab Shorts YouTube dari Kev, 10:25 & 10:28)
 - YouTube per video: C01 gaji S1 2,2K; C07 formasi per bidang 1,1K; C08 gaji naik 990; C06 tukin kelas 8 963; C09 batas usia 916; C02 kenapa gaji beda 635; C03 rebutan kursi 592; C04 jadwal 583; C10 pelamar per kursi 481 (umur ±13 jam); C05 top 5 pelamar 346. Total 10 Short CPNS ±8,8K. Inggris lama: I'm agree 1,8K, boring 723, have ever been 10.
 - Temuan: (1) C03 (3 views 4 Des 07:54) dan C04 (4 views) hidup lagi jadi ±590: YouTube menguji ulang, jangan menilai Short umur < 24-36 jam. (2) Semua Short Remotion (C06-C10) dapat 480-1.100 views dalam ≤1,5 hari, tidak ada yang mati: lantai views naik. (3) C08 dan C09 lemah di IG (150/115) tapi kuat di YouTube (990/916): selera platform beda, nilai per platform. (4) HOOK-1 di YouTube sementara seri: kontrol C06/C08/C10 963/990/481, varian C07/C09 1.100/916 (C10 masih muda).
