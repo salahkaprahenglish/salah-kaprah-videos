@@ -49,6 +49,11 @@ YPP tier pertama: 500 subscriber + 3 juta views Shorts publik dalam 90 hari ATAU
 
 ## Log evaluasi
 
+### 2026-12-05 17:28 (sumber: screenshot halaman channel tab Videos dari Kev)
+- Video panjang hampir tidak ditonton: L03 passing grade 11 views (23 jam), L01 gaji S1 13 views (±1 hari), L02 jadwal 1 view. 16 subscriber, 19 video.
+- Thumbnail custom TIDAK tampil (L03 memakai frame otomatis dengan bar subtitle) → kemungkinan channel belum terverifikasi nomor HP; minta Kev verifikasi (Studio > Settings > Channel > Feature eligibility).
+- Implikasi: video panjang 1/hari (render ±45 menit) belum menghasilkan jam tonton; sumber penonton satu-satunya saat ini Shorts → related video ke video panjang + thumbnail custom + judul pencarian.
+
 ### 2026-12-05 16:44 (sumber: screenshot YouTube Studio > Earn dari Kev)
 - Subscriber 16 (14 pada 4 Des; laju melambat ke ±2/hari). Halaman Eligibility: 3/3 upload 90 hari terpenuhi; jam tonton & views Shorts "qualified" masih 0 karena datanya per 30 Nov (sebelum konten CPNS), akan menyusul. Kev perlu aktifkan 2-Step Verification untuk bisa mendaftar YPP nanti.
 - Implikasi: konversi subscriber jadi masalah utama (±16 dari ±9K views Short CPNS). Perkiraan 500 subscriber: laju 2-5/hari = Mar-Mei 2027; perlu ±15/hari untuk akhir Jan.
