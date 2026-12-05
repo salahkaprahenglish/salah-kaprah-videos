@@ -1,0 +1,1318 @@
+{
+ "format": "landscape",
+ "theme": "cream",
+ "series": "CPNS KEMENKUM 2026",
+ "music": true,
+ "voice_mode": "id_edge",
+ "thumbnail": {
+  "top": "GAJI KEMENKUM",
+  "big": "Rp5,9JT",
+  "icon": "timbangan",
+  "tag": "CPNS 2026"
+ },
+ "scenes": [
+  {
+   "chip": "CPNS 2026",
+   "icon": "timbangan",
+   "voice": [
+    [
+     "id",
+     "Kamu incar CPNS Kementerian Hukum tahun ini? Ada seribu dua ratus sembilan puluh tujuh kursi, dari lulusan SMA sampai S2. Di video ini kita bongkar semuanya: jabatan apa saja, syaratnya, gajinya per jabatan, dan seberapa ketat persaingannya."
+    ]
+   ],
+   "blocks": [
+    [
+     "CPNS Kemenkum 2026",
+     "ExtraBold",
+     120,
+     "ink"
+    ],
+    [
+     "1.297 kursi: syarat, gaji, saingan",
+     "ExtraBold",
+     84,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "ISI VIDEO",
+   "icon": "catatan",
+   "voice": [
+    [
+     "id",
+     "Ada lima bagian. Daftar formasi, syarat pendidikan dan usia, gaji per jabatan, persaingan terbaru, dan hal yang wajib kamu cek sebelum dua puluh satu Desember."
+    ]
+   ],
+   "blocks": [
+    [
+     "1. 15 jabatan, 1.297 kursi",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "2. Syarat pendidikan & usia",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "3. Gaji per jabatan",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "4. Persaingan per 4 Des",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "5. Cek sebelum 21 Des",
+     "Bold",
+     62,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "DASAR ATURAN",
+   "icon": "dokumen",
+   "voice": [
+    [
+     "id",
+     "Sumbernya pengumuman Kemenkum tanggal dua puluh tujuh November, berita Metro TV dan Katadata, plus Peraturan Menteri Hukum nomor tiga puluh delapan dan tiga puluh sembilan tahun dua ribu dua puluh lima. Akun ini bukan akun resmi, jadi tetap cek SSCASN, ya."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pengumuman SEK.2-KP.02.01-326",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "27 November 2026",
+     "Bold",
+     56,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "Permenkum 38 & 39/2025",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "info resmi: sscasn.bkn.go.id",
+     "Bold",
+     56,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "1. FORMASI",
+   "icon": "gedung",
+   "voice": [
+    [
+     "id",
+     "Bagian pertama. Kemenkum membuka seribu dua ratus sembilan puluh tujuh formasi, tersebar di lima belas jabatan."
+    ]
+   ],
+   "blocks": [
+    [
+     "1.297",
+     "ExtraBold",
+     200,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "formasi CPNS Kemenkum 2026",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "15 jabatan",
+     "Bold",
+     60,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "PALING BANYAK",
+   "icon": "grafik",
+   "voice": [
+    [
+     "id",
+     "Yang paling banyak: Pranata Komputer dan Pengolah Data dan Informasi, masing-masing dua ratus. Lalu Pengadministrasi Perkantoran seratus delapan puluh."
+    ]
+   ],
+   "blocks": [
+    [
+     "Formasi terbanyak",
+     "Bold",
+     64,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Pranata Komputer",
+      200,
+      "200",
+      true
+     ],
+     [
+      "Pengolah Data & Info",
+      200,
+      "200"
+     ],
+     [
+      "Pengadm. Perkantoran",
+      180,
+      "180"
+     ],
+     [
+      "Analis KI",
+      134,
+      "134"
+     ],
+     [
+      "Perancang PUU",
+      131,
+      "131"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "JABATAN HUKUM",
+   "icon": "hakim",
+   "voice": [
+    [
+     "id",
+     "Untuk anak hukum, ada Perancang Peraturan seratus tiga puluh satu, Analis Hukum seratus empat, Penyuluh Hukum delapan puluh satu, dan Pemeriksa Merek dua puluh."
+    ]
+   ],
+   "blocks": [
+    [
+     "Formasi S1 Hukum",
+     "Bold",
+     64,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Jabatan (Ahli Pertama)",
+      "Kursi"
+     ],
+     [
+      "Perancang Peraturan",
+      "131"
+     ],
+     [
+      "Analis Hukum",
+      "104"
+     ],
+     [
+      "Penyuluh Hukum",
+      "81"
+     ],
+     [
+      "Pemeriksa Merek",
+      "20"
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   }
+  },
+  {
+   "chip": "BUKAN ANAK HUKUM",
+   "icon": "lampu",
+   "voice": [
+    [
+     "id",
+     "Bukan anak hukum? Tenang. Analis Kekayaan Intelektual menerima banyak jurusan, dari teknik, ekonomi, desain, sampai statistika. Pemeriksa Paten untuk teknik dan sains, Pemeriksa Desain Industri untuk anak desain."
+    ]
+   ],
+   "blocks": [
+    [
+     "Analis Kekayaan Intelektual",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "134 kursi",
+     "ExtraBold",
+     110,
+     "alert"
+    ],
+    [
+     "hukum, teknik, ekonomi, desain, statistika...",
+     "Bold",
+     50,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "Pemeriksa Paten: 40 · Desain Industri: 10",
+     "Bold",
+     54,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "BUTUH S2",
+   "icon": "buku",
+   "voice": [
+    [
+     "id",
+     "Khusus Dosen Asisten Ahli dan Widyaiswara Ahli Pertama, syaratnya S2. Dosen untuk magister ilmu hukum, Widyaiswara bisa dari hukum, kebijakan publik, psikologi, sampai informatika."
+    ]
+   ],
+   "blocks": [
+    [
+     "Butuh ijazah S2",
+     "ExtraBold",
+     110,
+     "alert"
+    ],
+    [
+     "Dosen Asisten Ahli: S2 Ilmu Hukum",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "Widyaiswara: hukum, kebijakan publik, psikologi, informatika...",
+     "Bold",
+     48,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "LAINNYA",
+   "icon": "laptop",
+   "voice": [
+    [
+     "id",
+     "Lainnya: Penelaah Teknis Kebijakan delapan puluh tiga, Penata Kelola Informatika tujuh puluh enam, Widyaiswara tiga puluh dua, plus Dosen dan Penerjemah masing-masing tiga kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jabatan lainnya",
+     "Bold",
+     64,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Jabatan",
+      "Kursi"
+     ],
+     [
+      "Penelaah Teknis Kebijakan",
+      "83"
+     ],
+     [
+      "Penata Kelola Informatika SPBE",
+      "76"
+     ],
+     [
+      "Widyaiswara Ahli Pertama",
+      "32"
+     ],
+     [
+      "Dosen Asisten Ahli",
+      "3"
+     ],
+     [
+      "Penerjemah Ahli Pertama",
+      "3"
+     ]
+    ],
+    "highlight": []
+   }
+  },
+  {
+   "chip": "2. SYARAT",
+   "icon": "toga",
+   "voice": [
+    [
+     "id",
+     "Bagian kedua, syarat. Formasi dibuka untuk lulusan SMA sederajat, D3, D4, S1, sampai S2. Yang kuliah wajib dari kampus atau prodi terakreditasi, dengan IPK minimal dua koma tujuh lima."
+    ]
+   ],
+   "blocks": [
+    [
+     "SMA · D3 · D4 · S1 · S2",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "IPK minimal",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "2,75",
+     "ExtraBold",
+     160,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "kampus/prodi terakreditasi",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "BATAS USIA",
+   "icon": "kartu_id",
+   "voice": [
+    [
+     "id",
+     "Perhatikan batas usianya. Di Kemenkum, lulusan SMA maksimal dua puluh delapan tahun, D3 tiga puluh tahun, dan D4, S1, S2 tiga puluh lima tahun."
+    ]
+   ],
+   "blocks": [
+    [
+     "Batas usia maksimal",
+     "Bold",
+     64,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Pendidikan",
+      "Usia maks"
+     ],
+     [
+      "SMA/sederajat",
+      "28 tahun"
+     ],
+     [
+      "D3",
+      "30 tahun"
+     ],
+     [
+      "D4 / S1 / S2",
+      "35 tahun"
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   }
+  },
+  {
+   "chip": "SMA BISA?",
+   "icon": "angkat_tangan",
+   "voice": [
+    [
+     "id",
+     "Jadi lulusan SMA bisa daftar? Bisa. Ada seratus delapan puluh kursi Pengadministrasi Perkantoran, asal usiamu belum lewat dua puluh delapan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Lulusan SMA bisa?",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "Bisa, 180 kursi",
+     "ExtraBold",
+     120,
+     "green"
+    ],
+    [
+     "Pengadministrasi Perkantoran",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "usia maks 28 tahun",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "CEK PRODI",
+   "icon": "mata",
+   "voice": [
+    [
+     "id",
+     "Satu lagi. Tiap jabatan punya daftar prodi sendiri. Jadi buka lampiran PDF pengumuman, dan pastikan nama prodi di ijazahmu ada di sana."
+    ]
+   ],
+   "blocks": [
+    [
+     "Cek nama prodi",
+     "ExtraBold",
+     110,
+     "alert"
+    ],
+    [
+     "di lampiran pengumuman Kemenkum",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "casn.kemenkum.go.id",
+     "Bold",
+     54,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "3. GAJI",
+   "icon": "uang",
+   "voice": [
+    [
+     "id",
+     "Bagian ketiga, gaji. Rumusnya: gaji pokok sesuai golongan, plus tunjangan kinerja sesuai kelas jabatan. Selama CPNS, dua-duanya dibayar delapan puluh persen."
+    ]
+   ],
+   "blocks": [
+    [
+     "Gaji pokok + tukin",
+     "ExtraBold",
+     110,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "CPNS: dua-duanya 80%",
+     "Bold",
+     80,
+     "alert"
+    ],
+    [
+     "PP 7/1977 · Permenkum 39/2025 Pasal 6",
+     "Bold",
+     48,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "GOLONGAN",
+   "icon": "kartu_id",
+   "voice": [
+    [
+     "id",
+     "Golongan awal ditentukan ijazah. SMA masuk dua A, D3 dua C, S1 atau D4 tiga A. Gaji pokok terendah tiga A dua juta tujuh ratus delapan puluh lima ribu, jadi CPNS dapat dua juta dua ratus dua puluh delapan ribu."
+    ]
+   ],
+   "blocks": [
+    [
+     "Golongan awal (PP 98/2000)",
+     "Bold",
+     60,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Ijazah",
+      "Golongan",
+      "Gapok 80%"
+     ],
+     [
+      "SMA",
+      "II/a",
+      "Rp1.747.200"
+     ],
+     [
+      "D3",
+      "II/c",
+      "Rp1.988.720"
+     ],
+     [
+      "S1/D4",
+      "III/a",
+      "Rp2.228.560"
+     ]
+    ],
+    "highlight": [
+     3
+    ]
+   }
+  },
+  {
+   "chip": "KELAS JABATAN",
+   "icon": "struk",
+   "voice": [
+    [
+     "id",
+     "Tukinnya ikut kelas jabatan. Menurut Permenkum tiga puluh delapan, jabatan ahli pertama seperti Analis Hukum, Penyuluh Hukum, Perancang, Analis Kekayaan Intelektual, dan Pranata Komputer ada di kelas delapan. Penelaah Teknis Kebijakan kelas tujuh, Pengolah Data kelas enam, Pengadministrasi Perkantoran kelas lima."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kelas jabatan (Permenkum 38/2025)",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "*mis. Analis Hukum, Penyuluh Hukum, Analis KI",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Jabatan",
+      "Kelas",
+      "Tukin 80%"
+     ],
+     [
+      "Ahli Pertama*",
+      "8",
+      "Rp3.676.120"
+     ],
+     [
+      "Penelaah Tek. Kebijakan",
+      "7",
+      "Rp3.132.760"
+     ],
+     [
+      "Pengolah Data & Info",
+      "6",
+      "Rp2.808.320"
+     ],
+     [
+      "Pengadm. Perkantoran",
+      "5",
+      "Rp2.507.400"
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   }
+  },
+  {
+   "chip": "TOTAL S1",
+   "icon": "senyum_uang",
+   "voice": [
+    [
+     "id",
+     "Hasilnya. Lulusan S1 di jabatan ahli pertama, misalnya Analis Hukum atau Pranata Komputer, dapat sekitar lima koma sembilan juta sebulan selama CPNS."
+    ]
+   ],
+   "blocks": [
+    [
+     "S1, jabatan Ahli Pertama",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "Rp5.904.680",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "per bulan selama CPNS",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TOTAL LAIN",
+   "icon": "kalkulator",
+   "voice": [
+    [
+     "id",
+     "Penelaah Teknis Kebijakan sekitar lima koma tiga enam juta. Dan lulusan SMA di Pengadministrasi Perkantoran sekitar empat koma dua lima juta."
+    ]
+   ],
+   "blocks": [
+    [
+     "Total per bulan (CPNS)",
+     "Bold",
+     64,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "S1 Ahli Pertama (8)",
+      5904680,
+      "Rp5,90 jt",
+      true
+     ],
+     [
+      "S1 Penelaah (7)",
+      5361320,
+      "Rp5,36 jt"
+     ],
+     [
+      "SMA Pengadm. (5)",
+      4254600,
+      "Rp4,25 jt"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "CATATAN",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Catatan penting. Ini gaji pokok plus tukin saja, belum termasuk tunjangan keluarga, tunjangan beras, dan potongan. Angka asli bisa sedikit beda."
+    ]
+   ],
+   "blocks": [
+    [
+     "Belum termasuk",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "tunjangan keluarga, beras",
+     "Bold",
+     64,
+     "muted"
+    ],
+    [
+     "& potongan",
+     "Bold",
+     64,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "angka asli bisa beda sedikit",
+     "Bold",
+     56,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "SETELAH PNS",
+   "icon": "naik",
+   "voice": [
+    [
+     "id",
+     "Setelah lulus masa percobaan dan diangkat jadi PNS, gaji pokok dan tukin dibayar penuh. Untuk S1 ahli pertama, totalnya jadi sekitar tujuh koma tiga delapan juta."
+    ]
+   ],
+   "blocks": [
+    [
+     "Setelah jadi PNS (100%)",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "Rp7.380.850",
+     "ExtraBold",
+     150,
+     "green",
+     {
+      "count": true
+     }
+    ],
+    [
+     "S1 kelas 8 (gapok III/a + tukin)",
+     "Bold",
+     54,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "4. PERSAINGAN",
+   "icon": "orang_banyak",
+   "voice": [
+    [
+     "id",
+     "Bagian keempat, persaingan. Data BKN per empat Desember jam sebelas siang, yang diberitakan CNBC Indonesia: Kemenkum sudah dilamar enam puluh tujuh ribu dua ratus delapan puluh delapan orang."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar Kemenkum",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "67.288",
+     "ExtraBold",
+     180,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "data BKN per 4 Des 2026, 11.00 WIB",
+     "Bold",
+     52,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "PER KURSI",
+   "icon": "api",
+   "voice": [
+    [
+     "id",
+     "Dibagi seribu dua ratus sembilan puluh tujuh kursi, rata-rata sekitar lima puluh dua pelamar per kursi. Yang sudah submit lengkap dua puluh delapan ribu delapan ratus tujuh belas, atau sekitar dua puluh dua per kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar per kursi",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "±52",
+     "ExtraBold",
+     180,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "yang sudah submit: ±22 per kursi",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "rata-rata semua jabatan, masih bertambah",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TAHUN LALU",
+   "icon": "kaget",
+   "voice": [
+    [
+     "id",
+     "Kenapa seramai ini? Di CPNS dua ribu dua puluh empat, Kemenkumham jadi instansi paling diserbu: empat ratus sembilan puluh ribu pelamar untuk sembilan ribu tujuh puluh kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "CPNS 2024: Kemenkumham",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "490.442",
+     "ExtraBold",
+     170,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "pelamar untuk 9.070 kursi",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "detikFinance, 6 Sep 2024",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SEKARANG PECAH",
+   "icon": "bendera",
+   "voice": [
+    [
+     "id",
+     "Sekarang Kemenkumham sudah pecah jadi tiga. Selain Kemenkum, ada Kementerian HAM dengan lima puluh satu ribu pelamar, dan Kementerian Imigrasi dan Pemasyarakatan dengan enam puluh dua ribu pelamar."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar per 4 Des 2026",
+     "Bold",
+     62,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kemenkum",
+      67288,
+      "67.288",
+      true
+     ],
+     [
+      "Imigrasi & Pemasyarakatan",
+      62059,
+      "62.059"
+     ],
+     [
+      "Kementerian HAM",
+      51403,
+      "51.403"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "BANDINGKAN",
+   "icon": "timbangan",
+   "voice": [
+    [
+     "id",
+     "Bandingkan dengan instansi lain, dengan data yang sama. BPK sekitar dua puluh tujuh pelamar per kursi, Kemenkeu sekitar enam, dan Kemenhut cuma sekitar satu koma empat."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar per kursi (4 Des)",
+     "Bold",
+     60,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kemenkum",
+      52,
+      "±52",
+      true
+     ],
+     [
+      "BPK",
+      27,
+      "±27"
+     ],
+     [
+      "Kemenkeu",
+      6,
+      "±6"
+     ],
+     [
+      "Kemenhut",
+      1.4,
+      "±1,4"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "NASIONAL",
+   "icon": "grafik",
+   "voice": [
+    [
+     "id",
+     "Secara nasional ada lima ratus tujuh puluh ribu lima ratus empat puluh enam pelamar, dan Kemenkum di urutan kedua setelah Kemenhut."
+    ]
+   ],
+   "blocks": [
+    [
+     "Total pelamar nasional",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "570.546",
+     "ExtraBold",
+     170,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "Kemenkum peringkat 2 (setelah Kemenhut)",
+     "Bold",
+     54,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "CATATAN DATA",
+   "icon": "catatan",
+   "voice": [
+    [
+     "id",
+     "Ingat, ini rata-rata. Tiap jabatan punya saingan sendiri, dan pendaftaran masih buka sampai dua puluh satu Desember, jadi angkanya pasti naik."
+    ]
+   ],
+   "blocks": [
+    [
+     "Ini rata-rata semua jabatan",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "tiap jabatan beda saingan",
+     "Bold",
+     60,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "angka naik sampai 21 Des",
+     "ExtraBold",
+     90,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "5. CEK",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "Bagian terakhir. Lima hal yang wajib kamu cek sebelum dua puluh satu Desember."
+    ]
+   ],
+   "blocks": [
+    [
+     "5 hal wajib dicek",
+     "ExtraBold",
+     120,
+     "ink"
+    ],
+    [
+     "sebelum 21 Desember",
+     "Bold",
+     70,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "CHECKLIST",
+   "icon": "pensil",
+   "voice": [
+    [
+     "id",
+     "Satu, prodi di ijazah ada di lampiran. Dua, usia belum lewat batas. Tiga, IPK minimal dua koma tujuh lima. Empat, dokumen sesuai format. Lima, klik submit sampai selesai, bukan cuma daftar akun."
+    ]
+   ],
+   "blocks": [
+    [
+     "1. Prodi ada di lampiran",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "2. Usia belum lewat batas",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "3. IPK ≥ 2,75",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "4. Dokumen sesuai format",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "5. Submit sampai selesai",
+     "ExtraBold",
+     70,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "BELUM SUBMIT",
+   "icon": "jam_pasir",
+   "voice": [
+    [
+     "id",
+     "Kenapa poin lima penting? Dari lima ratus tujuh puluh ribu pelamar nasional, baru seratus sembilan puluh satu ribu yang submit. Sisanya belum dihitung."
+    ]
+   ],
+   "blocks": [
+    [
+     "Baru submit (nasional)",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "191.426",
+     "ExtraBold",
+     170,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "dari 570.546 pelamar, per 4 Des",
+     "Bold",
+     54,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JANGAN MEPET",
+   "icon": "jam",
+   "voice": [
+    [
+     "id",
+     "Saran kami, jangan nunggu hari terakhir. Unggah dokumen dari sekarang, supaya kalau ada yang salah format, masih sempat dibetulkan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jangan tunggu hari terakhir",
+     "ExtraBold",
+     96,
+     "alert"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "unggah dokumen dari sekarang",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "biar sempat perbaiki kalau salah",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JADWAL",
+   "icon": "catatan",
+   "voice": [
+    [
+     "id",
+     "Setelah pendaftaran, rencananya pengumuman administrasi lima sampai delapan Januari, dan SKD dua sampai dua puluh satu Februari dua ribu dua puluh tujuh. Jadwal ini bisa berubah."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jadwal berikutnya",
+     "Bold",
+     64,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Tahap",
+      "Rencana"
+     ],
+     [
+      "Tutup daftar",
+      "21 Des 2026"
+     ],
+     [
+      "Hasil administrasi",
+      "5-8 Jan 2027"
+     ],
+     [
+      "SKD",
+      "2-21 Feb 2027"
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   }
+  },
+  {
+   "chip": "RINGKASAN",
+   "icon": "bintang",
+   "voice": [
+    [
+     "id",
+     "Ringkasnya. Seribu dua ratus sembilan puluh tujuh kursi, lulusan SMA sampai S2. Gaji CPNS sekitar empat koma dua lima sampai lima koma sembilan juta. Dan saingan rata-rata lima puluh dua orang per kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "1.297 kursi, SMA s.d. S2",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "Gaji CPNS ±Rp4,25-5,9 jt",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "±52 pelamar per kursi",
+     "ExtraBold",
+     80,
+     "alert"
+    ],
+    [
+     "info resmi: sscasn.bkn.go.id",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KOMENTAR",
+   "icon": "komentar",
+   "voice": [
+    [
+     "id",
+     "Kamu incar jabatan apa di Kemenkum? Tulis di komentar. Subscribe juga, karena tiap hari kita cek gaji satu jabatan CPNS dua ribu dua puluh enam."
+    ]
+   ],
+   "blocks": [
+    [
+     "Incar jabatan apa?",
+     "ExtraBold",
+     110,
+     "ink"
+    ],
+    [
+     "tulis di komentar",
+     "Bold",
+     70,
+     "alert"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "Subscribe: cek gaji 1 jabatan tiap hari",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
