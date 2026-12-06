@@ -1,0 +1,1309 @@
+{
+ "format": "landscape",
+ "theme": "mint",
+ "series": "CPNS KEMENHUT 2026",
+ "music": true,
+ "voice_mode": "id_edge",
+ "thumbnail": {
+  "top": "GAJI POLHUT",
+  "big": "Rp4,25JT",
+  "icon": "pohon",
+  "tag": "CPNS 2026"
+ },
+ "scenes": [
+  {
+   "chip": "CPNS 2026",
+   "icon": "pohon",
+   "voice": [
+    [
+     "id",
+     "Tujuh puluh ribu kursi CPNS ada di satu kementerian: Kementerian Kehutanan. Itu hampir separuh formasi CPNS tahun ini. Di video ini kita bongkar jabatannya, syaratnya, gajinya per ijazah, dan seberapa ketat saingannya."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kemenhut: 70.000 kursi",
+     "ExtraBold",
+     120,
+     "ink"
+    ],
+    [
+     "jabatan, syarat, gaji, saingan",
+     "ExtraBold",
+     80,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "ISI VIDEO",
+   "icon": "catatan",
+   "voice": [
+    [
+     "id",
+     "Ada lima bagian. Daftar formasi, syarat pendidikan dan usia, gaji per ijazah, persaingan terbaru, dan yang wajib kamu cek sebelum dua puluh satu Desember."
+    ]
+   ],
+   "blocks": [
+    [
+     "1. 70.000 kursi, jabatan apa?",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "2. Syarat pendidikan & usia",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "3. Gaji per ijazah",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "4. Persaingan per 4 Des",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "5. Cek sebelum 21 Des",
+     "Bold",
+     62,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "SUMBER",
+   "icon": "dokumen",
+   "voice": [
+    [
+     "id",
+     "Sumbernya siaran pers Kemenhut lewat IDX Channel dan Bloomberg Technoz, data pelamar BKN lewat CNBC Indonesia, plus Perpres dan Permenhut soal tunjangan kinerja. Akun ini bukan akun resmi BKN atau KemenPANRB, jadi tetap cek SSCASN, ya."
+    ]
+   ],
+   "blocks": [
+    [
+     "Formasi: IDX Channel 26 Nov, Bloomberg Technoz 30 Nov",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "Pelamar: BKN via CNBC Indonesia, 4 Des",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "Gaji: PP 5/2024, PP 7/1977, Perpres 34/2025",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "bukan akun resmi BKN/KemenPANRB",
+     "Bold",
+     54,
+     "muted"
+    ],
+    [
+     "info resmi: sscasn.bkn.go.id",
+     "Bold",
+     58,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "1. FORMASI",
+   "icon": "pohon",
+   "voice": [
+    [
+     "id",
+     "Bagian pertama. Kementerian Kehutanan membuka tujuh puluh ribu formasi CPNS tahun ini."
+    ]
+   ],
+   "blocks": [
+    [
+     "70.000",
+     "ExtraBold",
+     200,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "formasi CPNS Kemenhut 2026",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "IDX Channel, 26 Nov 2026",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "PERBANDINGAN",
+   "icon": "orang_banyak",
+   "voice": [
+    [
+     "id",
+     "Bandingkan dengan Kemenkum, yang paling ramai pelamar. Kemenkum cuma seribu dua ratus sembilan puluh tujuh kursi. Kursi Kemenhut lebih dari lima puluh kali lipatnya."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jumlah kursi CPNS 2026",
+     "Bold",
+     62,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kemenhut",
+      70000,
+      "70.000",
+      true
+     ],
+     [
+      "BPS",
+      7285,
+      "7.285"
+     ],
+     [
+      "Kemenkeu",
+      1915,
+      "1.915"
+     ],
+     [
+      "Kemenkum",
+      1297,
+      "1.297"
+     ],
+     [
+      "BPK",
+      952,
+      "952"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "SUMBER KURSI",
+   "icon": "dokumen",
+   "voice": [
+    [
+     "id",
+     "Angka kursi instansi lain ini dari berita sebelumnya: Okezone untuk BPS, Kontan untuk Kemenkeu dan BPK, Metro TV untuk Kemenkum."
+    ]
+   ],
+   "blocks": [
+    [
+     "BPS 7.285: Okezone 1 Des",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "Kemenkeu 1.915 & BPK 952: Kontan 29-30 Nov",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "Kemenkum 1.297: Metro TV 29 Nov",
+     "Bold",
+     56,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "RINCIANNYA",
+   "icon": "catatan",
+   "voice": [
+    [
+     "id",
+     "Lalu jabatannya apa saja? Paling banyak polisi kehutanan, enam puluh ribu kursi. Lalu Manggala Agni, pemadam kebakaran hutan, lima ribu empat ratus enam puluh lima. Sisanya penyuluh, pengendali ekosistem hutan, pelatih dan perawat satwa liar, dan jabatan umum."
+    ]
+   ],
+   "blocks": [
+    [
+     "Formasi per jabatan",
+     "Bold",
+     60,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Jabatan",
+      "Kursi"
+     ],
+     [
+      "Polisi Kehutanan",
+      "60.000"
+     ],
+     [
+      "Manggala Agni",
+      "5.465"
+     ],
+     [
+      "Jabatan nonbinaan",
+      "1.252"
+     ],
+     [
+      "Penyuluh Kehutanan",
+      "1.147"
+     ],
+     [
+      "Pengendali Ekosistem Hutan",
+      "1.136"
+     ],
+     [
+      "Pelatih & perawat satwa liar",
+      "1.000"
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   }
+  },
+  {
+   "chip": "POLHUT",
+   "icon": "polisi",
+   "voice": [
+    [
+     "id",
+     "Jadi enam dari tujuh kursi Kemenhut adalah polisi kehutanan. Tugasnya menjaga kawasan hutan, patroli, dan penegakan hukum kehutanan."
+    ]
+   ],
+   "blocks": [
+    [
+     "60.000 dari 70.000",
+     "ExtraBold",
+     130,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "adalah Polisi Kehutanan",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "±86% formasi Kemenhut",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KENAPA BANYAK?",
+   "icon": "mikir",
+   "voice": [
+    [
+     "id",
+     "Kenapa sebanyak itu? Pemerintah mau menambah polisi hutan secara besar-besaran. Bisnis com melaporkan, jumlahnya sekitar empat ribu lima ratus orang, dan targetnya tujuh puluh ribu."
+    ]
+   ],
+   "blocks": [
+    [
+     "Polhut sekarang",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "±4.500 orang",
+     "ExtraBold",
+     130,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "target: 70.000",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "Bisnis.com, 6 Okt 2026",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JABATAN LAIN",
+   "icon": "api",
+   "voice": [
+    [
+     "id",
+     "Manggala Agni itu brigade pengendali kebakaran hutan dan lahan. Ada juga jabatan nonbinaan seribu dua ratus lima puluh dua, isinya misalnya medik veteriner, tenaga kesehatan, dan administrasi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Manggala Agni: 5.465",
+     "ExtraBold",
+     70,
+     "ink"
+    ],
+    [
+     "pengendali kebakaran hutan & lahan",
+     "Bold",
+     56,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "Nonbinaan: 1.252",
+     "ExtraBold",
+     70,
+     "ink"
+    ],
+    [
+     "medik veteriner, nakes, administrasi",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "2. SYARAT",
+   "icon": "toga",
+   "voice": [
+    [
+     "id",
+     "Bagian kedua, syarat. Formasi Kemenhut terbuka untuk lulusan SMA atau SMK sederajat, D tiga, sampai S satu, tergantung jabatannya."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pendidikan",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "SMA/SMK, D3, S1",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "tergantung jabatan",
+     "Bold",
+     60,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "USIA",
+   "icon": "kalender",
+   "voice": [
+    [
+     "id",
+     "Batas usianya delapan belas sampai tiga puluh lima tahun. Dan kamu cuma boleh pilih satu formasi di satu instansi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Usia 18-35 tahun",
+     "ExtraBold",
+     120,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "cuma boleh 1 formasi",
+     "Bold",
+     70,
+     "alert"
+    ],
+    [
+     "di 1 instansi",
+     "Bold",
+     60,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JENJANG",
+   "icon": "naik",
+   "voice": [
+    [
+     "id",
+     "Ijazah menentukan jenjang dan golongan awal. Lulusan SMA masuk jenjang Pemula, golongan dua a. D tiga jenjang Terampil, dua c. S satu jenjang Ahli Pertama, tiga a."
+    ]
+   ],
+   "blocks": [
+    [
+     "Ijazah menentukan golongan",
+     "Bold",
+     62,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Ijazah",
+      "Jenjang",
+      "Golongan"
+     ],
+     [
+      "SMA/SMK",
+      "Pemula",
+      "II/a"
+     ],
+     [
+      "D3",
+      "Terampil",
+      "II/c"
+     ],
+     [
+      "S1/D4",
+      "Ahli Pertama",
+      "III/a"
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   }
+  },
+  {
+   "chip": "CEK JURUSAN",
+   "icon": "mata",
+   "voice": [
+    [
+     "id",
+     "Tiap formasi punya daftar jurusan sendiri. Contohnya polisi kehutanan pemula menerima SMA sederajat atau SMK kehutanan. Jadi buka rincian formasinya di SSCASN sebelum memilih."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tiap formasi punya",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "daftar jurusan sendiri",
+     "ExtraBold",
+     100,
+     "alert"
+    ],
+    [
+     "cek rincian di sscasn.bkn.go.id",
+     "Bold",
+     58,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "3. GAJI",
+   "icon": "uang",
+   "voice": [
+    [
+     "id",
+     "Bagian ketiga, gaji. Rumusnya: delapan puluh persen gaji pokok, ditambah delapan puluh persen tunjangan kinerja, selama masih CPNS."
+    ]
+   ],
+   "blocks": [
+    [
+     "Gaji CPNS =",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "80% gaji pokok",
+     "ExtraBold",
+     100,
+     "ink"
+    ],
+    [
+     "+ 80% tukin",
+     "ExtraBold",
+     100,
+     "alert"
+    ],
+    [
+     "PP 7/1977; Permenhut 5/2026",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TUKIN KEMENHUT",
+   "icon": "dokumen",
+   "voice": [
+    [
+     "id",
+     "Tunjangan kinerja Kemenhut diatur Perpres tiga puluh empat tahun dua ribu dua puluh lima. Kelas lima tiga koma satu juta, kelas enam tiga koma lima juta, kelas delapan empat koma enam juta. Itu angka penuh."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tukin Kemenhut (penuh)",
+     "Bold",
+     60,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Kelas jabatan",
+      "Tukin/bulan"
+     ],
+     [
+      "Kelas 5",
+      "Rp3.134.250"
+     ],
+     [
+      "Kelas 6",
+      "Rp3.510.400"
+     ],
+     [
+      "Kelas 8",
+      "Rp4.595.150"
+     ]
+    ],
+    "highlight": [
+     3
+    ]
+   }
+  },
+  {
+   "chip": "KELAS JABATAN",
+   "icon": "timbangan",
+   "voice": [
+    [
+     "id",
+     "Kelas jabatannya: Pemula kelas lima, Terampil kelas enam, Ahli Pertama kelas delapan. Ini berlaku untuk polisi kehutanan, dan juga Manggala Agni di jenjang yang sama."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pemula: kelas 5",
+     "ExtraBold",
+     80,
+     "ink"
+    ],
+    [
+     "Terampil: kelas 6",
+     "ExtraBold",
+     80,
+     "ink"
+    ],
+    [
+     "Ahli Pertama: kelas 8",
+     "ExtraBold",
+     80,
+     "alert"
+    ],
+    [
+     "Permen LHK 8/2024 (kelas jabatan sebelum Kemenhut dipisah)",
+     "Bold",
+     42,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SMA",
+   "icon": "uang",
+   "voice": [
+    [
+     "id",
+     "Hitung untuk lulusan SMA, polisi kehutanan pemula. Gaji pokok dua a dikali delapan puluh persen, satu koma tujuh empat juta. Tukin kelas lima, delapan puluh persen, dua koma lima juta. Totalnya empat juta dua ratus lima puluh empat ribu enam ratus rupiah."
+    ]
+   ],
+   "blocks": [
+    [
+     "Polhut Pemula (SMA)",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "Rp4.254.600",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "gapok 1.747.200 + tukin 2.507.400",
+     "Bold",
+     54,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "D3",
+   "icon": "dompet",
+   "voice": [
+    [
+     "id",
+     "Lulusan D tiga, polisi kehutanan terampil. Gaji pokok dua c delapan puluh persen, satu koma sembilan sembilan juta. Tukin kelas enam, dua koma delapan juta. Totalnya empat juta tujuh ratus sembilan puluh tujuh ribu."
+    ]
+   ],
+   "blocks": [
+    [
+     "Polhut Terampil (D3)",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "Rp4.797.040",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "gapok 1.988.720 + tukin 2.808.320",
+     "Bold",
+     54,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "S1",
+   "icon": "toga",
+   "voice": [
+    [
+     "id",
+     "Lulusan S satu, polisi kehutanan ahli pertama. Gaji pokok tiga a delapan puluh persen, dua koma dua juta. Tukin kelas delapan, tiga koma tujuh juta. Totalnya lima juta sembilan ratus empat ribu enam ratus delapan puluh rupiah."
+    ]
+   ],
+   "blocks": [
+    [
+     "Polhut Ahli Pertama (S1)",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "Rp5.904.680",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "gapok 2.228.560 + tukin 3.676.120",
+     "Bold",
+     54,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "PERBANDINGAN",
+   "icon": "grafik",
+   "voice": [
+    [
+     "id",
+     "Kalau dijejerkan, beda SMA dan S satu sekitar satu koma enam juta per bulan, waktu masih CPNS."
+    ]
+   ],
+   "blocks": [
+    [
+     "Gaji CPNS Polhut per ijazah",
+     "Bold",
+     60,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "S1",
+      5904680,
+      "Rp5,90 jt",
+      true
+     ],
+     [
+      "D3",
+      4797040,
+      "Rp4,80 jt"
+     ],
+     [
+      "SMA",
+      4254600,
+      "Rp4,25 jt"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "SETELAH PNS",
+   "icon": "naik",
+   "voice": [
+    [
+     "id",
+     "Setelah jadi PNS, gaji pokok dan tukin dibayar penuh. Lulusan SMA jadi lima koma tiga juta, D tiga enam juta, S satu tujuh koma empat juta. Belum termasuk tunjangan lain, misalnya tunjangan keluarga."
+    ]
+   ],
+   "blocks": [
+    [
+     "Setelah PNS (100%)",
+     "Bold",
+     60,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Ijazah",
+      "CPNS",
+      "PNS"
+     ],
+     [
+      "SMA",
+      "Rp4,25 jt",
+      "Rp5,32 jt"
+     ],
+     [
+      "D3",
+      "Rp4,80 jt",
+      "Rp6,00 jt"
+     ],
+     [
+      "S1",
+      "Rp5,90 jt",
+      "Rp7,38 jt"
+     ]
+    ],
+    "highlight": [
+     3
+    ]
+   }
+  },
+  {
+   "chip": "CATATAN",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Catatan penting. Ini hitungan masa kerja nol tahun, dan tukin bisa dipotong kalau kinerja atau kehadiran kurang. Angka resmi tetap dari instansi."
+    ]
+   ],
+   "blocks": [
+    [
+     "masa kerja 0 tahun",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "tukin bisa dipotong",
+     "ExtraBold",
+     96,
+     "alert"
+    ],
+    [
+     "kinerja & disiplin kehadiran (Permenhut 5/2026)",
+     "Bold",
+     48,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "4. PERSAINGAN",
+   "icon": "orang_banyak",
+   "voice": [
+    [
+     "id",
+     "Bagian keempat, persaingan. Per empat Desember jam sebelas, Kemenhut jadi instansi dengan pelamar terbanyak: sembilan puluh tujuh ribu tujuh ratus delapan puluh delapan orang."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar Kemenhut",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "97.788",
+     "ExtraBold",
+     170,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "terbanyak dari semua instansi",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "BKN via CNBC Indonesia, 4 Des 11.00",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "PER KURSI",
+   "icon": "kalkulator",
+   "voice": [
+    [
+     "id",
+     "Tapi kursinya tujuh puluh ribu. Jadi rata-ratanya cuma satu koma empat pelamar per kursi. Bandingkan Kemenkum, lima puluh dua per kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar per kursi",
+     "Bold",
+     62,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kemenkum",
+      51.9,
+      "±52",
+      true
+     ],
+     [
+      "BPK",
+      27.2,
+      "±27"
+     ],
+     [
+      "Kemenkeu",
+      6.0,
+      "±6"
+     ],
+     [
+      "BPS",
+      3.9,
+      "±3,9"
+     ],
+     [
+      "Kemenhut",
+      1.4,
+      "±1,4"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "YANG SUBMIT",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "Yang sudah submit di Kemenhut baru tiga puluh enam ribu dua ratus enam puluh dua. Artinya baru sekitar nol koma lima orang per kursi. Kursinya masih lebih banyak dari pelamar yang sudah submit."
+    ]
+   ],
+   "blocks": [
+    [
+     "Sudah submit",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "36.262",
+     "ExtraBold",
+     160,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "untuk 70.000 kursi (±0,5 per kursi)",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "BKN via CNBC Indonesia, 4 Des 11.00",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JANGAN SALAH",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Tapi jangan langsung merasa aman. Ini rata-rata semua jabatan dan lokasi, pendaftaran masih buka sampai dua puluh satu Desember, dan semua tetap harus lolos passing grade SKD."
+    ]
+   ],
+   "blocks": [
+    [
+     "Belum tentu aman",
+     "ExtraBold",
+     110,
+     "alert"
+    ],
+    [
+     "rata-rata semua jabatan & lokasi",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "pelamar masih naik s.d. 21 Des",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "tetap wajib lolos passing grade SKD",
+     "Bold",
+     58,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "PASSING GRADE",
+   "icon": "target",
+   "voice": [
+    [
+     "id",
+     "Passing grade SKD formasi umum tahun ini: TWK enam puluh lima, TIU delapan puluh, TKP seratus enam puluh enam. Satu saja di bawah ambang, kamu gugur, berapa pun pelamarnya."
+    ]
+   ],
+   "blocks": [
+    [
+     "Passing grade SKD 2026",
+     "Bold",
+     62,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Tes",
+      "Ambang"
+     ],
+     [
+      "TWK",
+      "65"
+     ],
+     [
+      "TIU",
+      "80"
+     ],
+     [
+      "TKP",
+      "166"
+     ]
+    ],
+    "highlight": [
+     2
+    ]
+   }
+  },
+  {
+   "chip": "SAINGAN ASLI",
+   "icon": "otak",
+   "voice": [
+    [
+     "id",
+     "Jadi saingan sebenarnya bukan cuma jumlah orang, tapi siapa yang lolos SKD. Kalau kursinya banyak dan pelamarnya sedikit, persiapan SKD yang menentukan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Saingan sebenarnya:",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "lolos passing grade",
+     "ExtraBold",
+     110,
+     "alert"
+    ],
+    [
+     "lihat video passing grade SKD 2026",
+     "Bold",
+     54,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "5. CEK",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "Bagian kelima. Sebelum dua puluh satu Desember, cek empat hal ini."
+    ]
+   ],
+   "blocks": [
+    [
+     "Sebelum 21 Des:",
+     "ExtraBold",
+     110,
+     "ink"
+    ],
+    [
+     "4 hal yang wajib dicek",
+     "Bold",
+     72,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "CHECKLIST",
+   "icon": "catatan",
+   "voice": [
+    [
+     "id",
+     "Satu, jurusan di ijazahmu ada di daftar formasi. Dua, usiamu masih masuk. Tiga, dokumen sesuai syarat, karena BKN bilang pendaftaran tidak bisa diulang. Empat, klik submit sampai dapat kartu pendaftaran."
+    ]
+   ],
+   "blocks": [
+    [
+     "1. Jurusan ada di daftar formasi",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "2. Usia 18-35 tahun",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "3. Dokumen sesuai, tak bisa diulang",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "4. Submit sampai dapat kartu",
+     "ExtraBold",
+     62,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "WASPADA",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Dan ingat, seleksi CPNS gratis. Kalau ada yang menjanjikan pasti lulus dengan bayaran, itu penipuan. Daftar hanya di SSCASN."
+    ]
+   ],
+   "blocks": [
+    [
+     "Seleksi CPNS gratis",
+     "ExtraBold",
+     110,
+     "ink"
+    ],
+    [
+     "janji pasti lulus = penipuan",
+     "ExtraBold",
+     80,
+     "alert"
+    ],
+    [
+     "daftar hanya di sscasn.bkn.go.id",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JADWAL",
+   "icon": "kalender",
+   "voice": [
+    [
+     "id",
+     "Setelah pendaftaran, rencananya hasil administrasi lima sampai delapan Januari, dan SKD dua sampai dua puluh satu Februari dua ribu dua puluh tujuh. Jadwal ini bisa berubah."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jadwal berikutnya (bisa berubah)",
+     "Bold",
+     60,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Tahap",
+      "Rencana"
+     ],
+     [
+      "Tutup daftar",
+      "21 Des 2026"
+     ],
+     [
+      "Hasil administrasi",
+      "5-8 Jan 2027"
+     ],
+     [
+      "SKD",
+      "2-21 Feb 2027"
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   }
+  },
+  {
+   "chip": "RINGKASAN",
+   "icon": "bintang",
+   "voice": [
+    [
+     "id",
+     "Ringkasnya. Tujuh puluh ribu kursi, enam puluh ribu di antaranya polisi kehutanan. Gaji CPNS sekitar empat koma dua lima sampai lima koma sembilan juta, tergantung ijazah. Dan pelamar yang sudah submit masih lebih sedikit dari kursinya."
+    ]
+   ],
+   "blocks": [
+    [
+     "70.000 kursi, 60.000 Polhut",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "Gaji CPNS ±Rp4,25-5,9 jt",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "submit < jumlah kursi (4 Des)",
+     "ExtraBold",
+     76,
+     "alert"
+    ],
+    [
+     "info resmi: sscasn.bkn.go.id",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KOMENTAR",
+   "icon": "komentar",
+   "voice": [
+    [
+     "id",
+     "Kamu incar formasi apa di Kemenhut? Tulis di komentar. Subscribe juga, karena tiap hari kita cek gaji satu jabatan CPNS dua ribu dua puluh enam, lengkap dengan sumbernya."
+    ]
+   ],
+   "blocks": [
+    [
+     "Incar formasi apa?",
+     "ExtraBold",
+     110,
+     "ink"
+    ],
+    [
+     "tulis di komentar",
+     "Bold",
+     70,
+     "alert"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "Subscribe: cek gaji 1 jabatan tiap hari",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
