@@ -1,0 +1,204 @@
+{
+ "theme": "cream",
+ "series": "GAJI & TUKIN #4",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TUKIN KELAS 8",
+   "icon": "uang",
+   "voice": [
+    [
+     "id",
+     "Tukin kelas delapan di Kemenhut, Kemenkum, dan BPS sama persis."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tukin kelas 8: sama persis",
+     "ExtraBold",
+     84,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Instansi",
+      "Tukin kelas 8"
+     ],
+     [
+      "Kemenhut",
+      "Rp4.595.150"
+     ],
+     [
+      "Kemenkum",
+      "Rp4.595.150"
+     ],
+     [
+      "BPS",
+      "Rp4.595.150"
+     ],
+     [
+      "BPK",
+      "Rp7.523.000"
+     ]
+    ],
+    "highlight": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "chip": "ATURANNYA",
+   "icon": "dokumen",
+   "voice": [
+    [
+     "id",
+     "Aturannya beda, angkanya sama. BPK beda sendiri, tujuh setengah juta."
+    ]
+   ],
+   "blocks": [
+    [
+     "Aturan beda, angka sama",
+     "ExtraBold",
+     70,
+     "ink"
+    ],
+    [
+     "Kemenhut: Perpres 34/2025",
+     "Bold",
+     48,
+     "muted"
+    ],
+    [
+     "Kemenkum: Permenkum 39/2025",
+     "Bold",
+     48,
+     "muted"
+    ],
+    [
+     "BPS: Perpres 99/2018",
+     "Bold",
+     48,
+     "muted"
+    ],
+    [
+     "BPK: Perpres 188/2014 (Kontan)",
+     "Bold",
+     48,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "GAJI S1",
+   "icon": "dompet",
+   "voice": [
+    [
+     "id",
+     "Jadi gaji CPNS S satu kelas delapan di tiga instansi ini sama."
+    ]
+   ],
+   "blocks": [
+    [
+     "Gaji CPNS S1, kelas 8",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "Rp5.904.680",
+     "ExtraBold",
+     140,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "di Kemenhut, Kemenkum, BPS",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "80% gapok III/a + 80% tukin",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "YANG BEDA",
+   "icon": "orang_banyak",
+   "voice": [
+    [
+     "id",
+     "Yang beda saingannya. Kemenkum lima puluh dua per kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar per kursi (4 Des)",
+     "Bold",
+     62,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kemenkum",
+      51.9,
+      "±52",
+      true
+     ],
+     [
+      "BPS",
+      3.9,
+      "±3,9"
+     ],
+     [
+      "Kemenhut",
+      1.4,
+      "±1,4"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "SUBSCRIBE",
+   "icon": "angkat_tangan",
+   "voice": [
+    [
+     "id",
+     "Subscribe, tiap hari kita cek gaji satu jabatan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Gaji sama, saingan beda",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "Subscribe!",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "tiap hari: cek gaji 1 jabatan + sumber",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

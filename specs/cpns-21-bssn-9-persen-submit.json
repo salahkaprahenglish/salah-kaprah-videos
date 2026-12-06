@@ -1,0 +1,191 @@
+{
+ "theme": "mint",
+ "series": "PILIH INSTANSI #9",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "BELUM SUBMIT",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "BSSN: cuma sembilan persen pelamar yang sudah submit."
+    ]
+   ],
+   "blocks": [
+    [
+     "BSSN: sudah submit",
+     "Bold",
+     90,
+     "ink"
+    ],
+    [
+     "cuma 9%",
+     "ExtraBold",
+     180,
+     "alert"
+    ],
+    [
+     "dari 16.337 pelamar",
+     "Bold",
+     66,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "DATANYA",
+   "icon": "dokumen",
+   "voice": [
+    [
+     "id",
+     "Dari enam belas ribu pelamar, baru seribu empat ratusan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Submit BSSN",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "1.426",
+     "ExtraBold",
+     170,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "dari 16.337 pelamar",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "BKN via CNBC Indonesia, 4 Des 11.00",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "BANDINGKAN",
+   "icon": "grafik",
+   "voice": [
+    [
+     "id",
+     "Mahkamah Agung tiga belas persen, rata-rata nasional tiga puluh empat."
+    ]
+   ],
+   "blocks": [
+    [
+     "Persen pelamar yang submit",
+     "Bold",
+     62,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kemenkum",
+      42.8,
+      "43%"
+     ],
+     [
+      "Kemenhut",
+      37.1,
+      "37%"
+     ],
+     [
+      "Nasional",
+      33.6,
+      "34%"
+     ],
+     [
+      "MA",
+      13.4,
+      "13%"
+     ],
+     [
+      "BSSN",
+      8.7,
+      "9%",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "ARTINYA",
+   "icon": "jam_pasir",
+   "voice": [
+    [
+     "id",
+     "Pendaftaran tutup dua puluh satu Desember, lima belas hari lagi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Belum submit = belum ikut",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "tutup 21 Des",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "15 hari lagi",
+     "Bold",
+     70,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "KUIS",
+   "icon": "mikir",
+   "voice": [
+    [
+     "id",
+     "Kamu sudah submit? Jawab A atau B."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kamu sudah submit?",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "A) Sudah",
+     "ExtraBold",
+     100,
+     "alert"
+    ],
+    [
+     "B) Belum",
+     "ExtraBold",
+     100,
+     "ink"
+    ],
+    [
+     "jawab A atau B di komentar",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
