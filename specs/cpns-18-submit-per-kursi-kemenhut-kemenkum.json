@@ -1,0 +1,195 @@
+{
+ "theme": "peach",
+ "series": "PILIH INSTANSI #8",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "PERSAINGAN",
+   "icon": "api",
+   "voice": [
+    [
+     "id",
+     "Yang sudah submit per kursi: Kemenkum dua puluh dua orang, Kemenhut cuma setengah."
+    ]
+   ],
+   "blocks": [
+    [
+     "Sudah submit, per kursi",
+     "ExtraBold",
+     88,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kemenkum",
+      22.2,
+      "±22",
+      true
+     ],
+     [
+      "BPK",
+      8.2,
+      "±8"
+     ],
+     [
+      "Kemenkeu",
+      2.1,
+      "±2,1"
+     ],
+     [
+      "Kemenhut",
+      0.52,
+      "±0,5"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "KEMENHUT",
+   "icon": "pohon",
+   "voice": [
+    [
+     "id",
+     "Kemenhut: tiga puluh enam ribu submit, kursinya tujuh puluh ribu."
+    ]
+   ],
+   "blocks": [
+    [
+     "Submit Kemenhut",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "36.262",
+     "ExtraBold",
+     160,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "untuk 70.000 kursi",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "BKN via CNBC Indonesia, 4 Des 11.00",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KEMENKUM",
+   "icon": "timbangan",
+   "voice": [
+    [
+     "id",
+     "Kemenkum: dua puluh delapan ribu submit, untuk seribu dua ratusan kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Submit Kemenkum",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "28.817",
+     "ExtraBold",
+     160,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "untuk 1.297 kursi",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "kursi: Metro TV 29 Nov; Kontan 29-30 Nov",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "CATATAN",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Tapi pendaftaran masih buka, dan semua wajib lolos passing grade."
+    ]
+   ],
+   "blocks": [
+    [
+     "rata-rata semua jabatan",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "masih buka s.d. 21 Des",
+     "ExtraBold",
+     90,
+     "alert"
+    ],
+    [
+     "tetap wajib lolos passing grade",
+     "Bold",
+     58,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "KUIS",
+   "icon": "mikir",
+   "voice": [
+    [
+     "id",
+     "Pilih A, Kemenkum, atau B, Kemenhut?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Kamu pilih mana?",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "A) Kemenkum, ±22/kursi",
+     "ExtraBold",
+     80,
+     "alert"
+    ],
+    [
+     "B) Kemenhut, ±0,5/kursi",
+     "ExtraBold",
+     80,
+     "ink"
+    ],
+    [
+     "jawab A atau B di komentar",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

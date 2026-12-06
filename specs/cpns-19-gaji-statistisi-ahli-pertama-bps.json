@@ -1,0 +1,197 @@
+{
+ "theme": "lilac",
+ "series": "CEK GAJI #4",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "CEK GAJI",
+   "icon": "grafik",
+   "voice": [
+    [
+     "id",
+     "Statistisi BPS lulusan S satu: gaji CPNS lima koma sembilan juta."
+    ]
+   ],
+   "blocks": [
+    [
+     "Statistisi BPS (S1)",
+     "Bold",
+     90,
+     "ink"
+    ],
+    [
+     "Rp5,9 juta",
+     "ExtraBold",
+     170,
+     "alert"
+    ],
+    [
+     "gaji CPNS 2026 per bulan",
+     "Bold",
+     66,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "FORMASI",
+   "icon": "orang_banyak",
+   "voice": [
+    [
+     "id",
+     "Ada tujuh ribu dua kursi, sembilan puluh enam persen formasi BPS."
+    ]
+   ],
+   "blocks": [
+    [
+     "Statistisi Ahli Pertama",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "7.002 kursi",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "±96% dari 7.285 formasi BPS",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "Okezone, 1 Des 2026",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "HITUNGAN",
+   "icon": "kalkulator",
+   "voice": [
+    [
+     "id",
+     "Delapan puluh persen gaji pokok tiga a, plus delapan puluh persen tukin kelas delapan."
+    ]
+   ],
+   "blocks": [
+    [
+     "80% gapok III/a: Rp2.228.560",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "80% tukin kelas 8: Rp3.676.120",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "Rp5.904.680",
+     "ExtraBold",
+     140,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "PP 5/2024, PP 7/1977, Perpres 99/2018",
+     "Bold",
+     38,
+     "muted"
+    ],
+    [
+     "Peraturan BPS 1/2026 & 3/2024",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SAINGAN",
+   "icon": "api",
+   "voice": [
+    [
+     "id",
+     "Saingannya sekitar empat pelamar per kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar BPS",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "28.378",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "±3,9 per kursi (semua jabatan)",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "BKN via CNBC Indonesia, 4 Des 11.00",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TIM MANA?",
+   "icon": "tunjuk",
+   "voice": [
+    [
+     "id",
+     "Tim BPS atau tim polisi hutan? Tulis di komentar."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tim mana?",
+     "ExtraBold",
+     130,
+     "ink"
+    ],
+    [
+     "Statistisi BPS",
+     "ExtraBold",
+     84,
+     "alert"
+    ],
+    [
+     "atau Polisi Kehutanan?",
+     "ExtraBold",
+     84,
+     "ink"
+    ],
+    [
+     "tulis di komentar",
+     "Bold",
+     52,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
