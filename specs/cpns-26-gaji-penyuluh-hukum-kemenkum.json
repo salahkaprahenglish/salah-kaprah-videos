@@ -1,0 +1,194 @@
+{
+ "theme": "sky",
+ "series": "CEK GAJI #6",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "CEK GAJI",
+   "icon": "buku",
+   "voice": [
+    [
+     "id",
+     "Penyuluh hukum lulusan S satu, gaji CPNS-nya lima koma sembilan juta sebulan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Penyuluh Hukum (S1)",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "Rp5,9 juta",
+     "ExtraBold",
+     160,
+     "alert"
+    ],
+    [
+     "gaji CPNS Kemenkum 2026",
+     "Bold",
+     56,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "FORMASI",
+   "icon": "toa",
+   "voice": [
+    [
+     "id",
+     "Kemenkum buka delapan puluh satu kursi, untuk lulusan S satu hukum."
+    ]
+   ],
+   "blocks": [
+    [
+     "Penyuluh Hukum Ahli Pertama",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "81 kursi",
+     "ExtraBold",
+     140,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "S1 Hukum · usia maks 35 · IPK ≥ 2,75",
+     "Bold",
+     52,
+     "ink"
+    ],
+    [
+     "Pengumuman Kemenkum 27 Nov 2026",
+     "Bold",
+     42,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "HITUNGAN",
+   "icon": "kalkulator",
+   "voice": [
+    [
+     "id",
+     "Delapan puluh persen gaji pokok tiga a, plus delapan puluh persen tukin kelas delapan."
+    ]
+   ],
+   "blocks": [
+    [
+     "80% gapok III/a: Rp2.228.560",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "80% tukin kelas 8: Rp3.676.120",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "Rp5.904.680",
+     "ExtraBold",
+     130,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "PP 5/2024, PP 7/1977",
+     "Bold",
+     40,
+     "muted"
+    ],
+    [
+     "Permenkum 38 & 39/2025",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SAINGAN",
+   "icon": "orang_banyak",
+   "voice": [
+    [
+     "id",
+     "Saingannya ketat: lima puluh dua pelamar per kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar Kemenkum",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "±52 per kursi",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "67.288 pelamar / 1.297 kursi",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "BKN via CNBC Indonesia, 4 Des 2026",
+     "Bold",
+     42,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KUIS",
+   "icon": "mikir",
+   "voice": [
+    [
+     "id",
+     "Kuis. Setelah jadi PNS, gajinya A atau B?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Kuis: gaji setelah PNS (100%)?",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "A. Rp6,5 juta",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "B. Rp7,38 juta",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "jawab di komentar",
+     "Bold",
+     52,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

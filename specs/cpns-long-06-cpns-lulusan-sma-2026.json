@@ -1,0 +1,1254 @@
+{
+ "format": "landscape",
+ "theme": "sky",
+ "series": "CPNS LULUSAN SMA 2026",
+ "music": true,
+ "voice_mode": "id_edge",
+ "thumbnail": {
+  "top": "LULUSAN SMA",
+  "big": "28.224",
+  "icon": "toga",
+  "tag": "CPNS 2026"
+ },
+ "scenes": [
+  {
+   "chip": "CPNS 2026",
+   "icon": "toga",
+   "voice": [
+    [
+     "id",
+     "Lulusan SMA bisa jadi CPNS tahun ini. Di lima instansi saja, ada dua puluh delapan ribu dua ratus dua puluh empat kursi untuk ijazah SMA. Di video ini kita bahas instansinya, batas usianya, gajinya, dan saingannya."
+    ]
+   ],
+   "blocks": [
+    [
+     "Lulusan SMA: 28.224 kursi",
+     "ExtraBold",
+     112,
+     "ink"
+    ],
+    [
+     "instansi, usia, gaji, saingan",
+     "ExtraBold",
+     76,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "ISI VIDEO",
+   "icon": "catatan",
+   "voice": [
+    [
+     "id",
+     "Ada lima bagian. Instansi yang buka formasi SMA, batas usia, gaji per bulan, persaingan, dan yang wajib kamu cek sebelum dua puluh satu Desember."
+    ]
+   ],
+   "blocks": [
+    [
+     "1. Instansi yang buka formasi SMA",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "2. Batas usia (ada yang 25!)",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "3. Gaji lulusan SMA",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "4. Persaingan per 4 Des",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "5. Cek sebelum 21 Des",
+     "Bold",
+     58,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "SUMBER",
+   "icon": "dokumen",
+   "voice": [
+    [
+     "id",
+     "Sumbernya: data formasi SSCASN yang diberitakan Okezone, pengumuman instansi lewat Metro TV dan Katadata, data pelamar BKN lewat CNBC Indonesia, plus peraturan gaji dan tunjangan kinerja. Akun ini bukan akun resmi BKN atau KemenPANRB, jadi tetap cek SSCASN, ya."
+    ]
+   ],
+   "blocks": [
+    [
+     "Formasi SMA: Okezone, data SSCASN 28 Nov",
+     "Bold",
+     52,
+     "ink"
+    ],
+    [
+     "Pelamar: BKN via CNBC Indonesia, 4 Des",
+     "Bold",
+     52,
+     "ink"
+    ],
+    [
+     "Gaji: PP 5/2024, PP 7/1977, Perpres tukin",
+     "Bold",
+     52,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "bukan akun resmi BKN/KemenPANRB",
+     "Bold",
+     52,
+     "muted"
+    ],
+    [
+     "info resmi: sscasn.bkn.go.id",
+     "Bold",
+     58,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "1. INSTANSI",
+   "icon": "gedung",
+   "voice": [
+    [
+     "id",
+     "Bagian pertama. Menurut data SSCASN per dua puluh delapan November yang dihimpun Okezone, ada lima instansi pusat yang membuka formasi untuk lulusan SMA."
+    ]
+   ],
+   "blocks": [
+    [
+     "Formasi lulusan SMA",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "5 instansi pusat",
+     "ExtraBold",
+     110,
+     "alert"
+    ],
+    [
+     "Okezone, data SSCASN 28 Nov 2026",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "DAFTARNYA",
+   "icon": "tunjuk",
+   "voice": [
+    [
+     "id",
+     "Paling banyak Kementerian Kehutanan, dua puluh enam ribu enam ratus tujuh puluh satu kursi. Lalu Mahkamah Agung sembilan ratus enam, Kementerian HAM dua ratus enam puluh tujuh, BSSN dua ratus, dan Kementerian Hukum seratus delapan puluh."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kursi untuk ijazah SMA",
+     "Bold",
+     62,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kemenhut",
+      26671,
+      "26.671",
+      true
+     ],
+     [
+      "Mahkamah Agung",
+      906,
+      "906"
+     ],
+     [
+      "Kementerian HAM",
+      267,
+      "267"
+     ],
+     [
+      "BSSN",
+      200,
+      "200"
+     ],
+     [
+      "Kemenkum",
+      180,
+      "180"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "KEMENHUT",
+   "icon": "pohon",
+   "voice": [
+    [
+     "id",
+     "Kenapa Kemenhut sebanyak itu? Karena tahun ini Kemenhut membuka tujuh puluh ribu formasi, enam puluh ribu di antaranya polisi kehutanan. Lulusan SMA masuk jenjang pemula."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kemenhut: 70.000 formasi",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "60.000 Polisi Kehutanan",
+     "ExtraBold",
+     96,
+     "alert"
+    ],
+    [
+     "SMA/SMK masuk jenjang Pemula",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "IDX Channel & Bloomberg Technoz, Nov 2026",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JABATAN SMA",
+   "icon": "polisi",
+   "voice": [
+    [
+     "id",
+     "Di Kemenhut, jabatan jenjang pemula ada polisi kehutanan dan Manggala Agni, brigade pengendali kebakaran hutan. Dua-duanya punya jenjang pemula di aturan kelas jabatan Kementerian LHK."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jenjang Pemula di Kemenhut",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "Polisi Kehutanan Pemula",
+     "ExtraBold",
+     72,
+     "ink"
+    ],
+    [
+     "Manggala Agni Pemula",
+     "ExtraBold",
+     72,
+     "ink"
+    ],
+    [
+     "kelas jabatan: Permen LHK 8/2024",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "MAHKAMAH AGUNG",
+   "icon": "timbangan",
+   "voice": [
+    [
+     "id",
+     "Mahkamah Agung membuka sembilan ratus enam kursi untuk SMA. Menurut Katadata, jabatannya pengadministrasi perkantoran dan petugas pengamanan persidangan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Mahkamah Agung",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "906 kursi SMA",
+     "ExtraBold",
+     110,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "Pengadministrasi Perkantoran /",
+     "Bold",
+     52,
+     "ink"
+    ],
+    [
+     "Petugas Pengamanan Persidangan",
+     "Bold",
+     52,
+     "ink"
+    ],
+    [
+     "Katadata, 2 Des 2026",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KEMENKUM",
+   "icon": "hakim",
+   "voice": [
+    [
+     "id",
+     "Di Kementerian Hukum, formasi SMA cuma satu jabatan: pengadministrasi perkantoran, seratus delapan puluh kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kemenkum",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "180 kursi",
+     "ExtraBold",
+     120,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "Pengadministrasi Perkantoran",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "Metro TV & Okezone, 29 Nov 2026",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "BELUM LENGKAP?",
+   "icon": "mata",
+   "voice": [
+    [
+     "id",
+     "Catatan. Daftar ini yang tercatat Okezone, bukan daftar resmi lengkap. Bisa saja ada instansi lain yang membuka formasi SMA. Cara pastinya, di SSCASN filter pendidikan sesuai ijazahmu."
+    ]
+   ],
+   "blocks": [
+    [
+     "Ini bukan daftar resmi lengkap",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "cek sendiri di SSCASN:",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "filter pendidikan = SMA",
+     "ExtraBold",
+     76,
+     "alert"
+    ],
+    [
+     "sscasn.bkn.go.id",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "2. USIA",
+   "icon": "kalender",
+   "voice": [
+    [
+     "id",
+     "Bagian kedua, batas usia. Ini yang sering bikin gugur. Untuk lulusan SMA, batasnya beda tiap instansi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Batas usia lulusan SMA",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "beda tiap instansi",
+     "ExtraBold",
+     96,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "TABEL USIA",
+   "icon": "jam_pasir",
+   "voice": [
+    [
+     "id",
+     "Mahkamah Agung paling ketat: maksimal dua puluh lima tahun. Kementerian Hukum dua puluh delapan tahun. Kemenhut, Kementerian HAM, dan BSSN tiga puluh lima tahun."
+    ]
+   ],
+   "blocks": [
+    [
+     "Usia maksimal (SMA)",
+     "Bold",
+     62,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Instansi",
+      "Usia maks"
+     ],
+     [
+      "Mahkamah Agung",
+      "25 tahun"
+     ],
+     [
+      "Kemenkum",
+      "28 tahun"
+     ],
+     [
+      "Kemenhut",
+      "35 tahun"
+     ],
+     [
+      "Kementerian HAM",
+      "35 tahun"
+     ],
+     [
+      "BSSN",
+      "35 tahun"
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   }
+  },
+  {
+   "chip": "ARTINYA",
+   "icon": "mikir",
+   "voice": [
+    [
+     "id",
+     "Jadi kalau umurmu dua puluh enam, Mahkamah Agung sudah tertutup, tapi Kemenhut masih terbuka. Cek batas usianya di pengumuman tiap instansi, karena hitungannya pada tanggal tertentu."
+    ]
+   ],
+   "blocks": [
+    [
+     "Umur 26?",
+     "ExtraBold",
+     110,
+     "alert"
+    ],
+    [
+     "MA: lewat",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "Kemenhut: masih bisa",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "cek tanggal patokan usia di pengumuman",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SATU FORMASI",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Ingat juga, kamu cuma boleh memilih satu formasi di satu instansi. Jadi pilih yang usianya masuk dan jurusannya cocok."
+    ]
+   ],
+   "blocks": [
+    [
+     "Cuma boleh pilih",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "1 formasi, 1 instansi",
+     "ExtraBold",
+     96,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "3. GAJI",
+   "icon": "uang",
+   "voice": [
+    [
+     "id",
+     "Bagian ketiga, gaji. Lulusan SMA masuk golongan dua a. Selama masih CPNS, gaji pokok dan tunjangan kinerja dibayar delapan puluh persen."
+    ]
+   ],
+   "blocks": [
+    [
+     "Lulusan SMA = golongan II/a",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "CPNS: 80% gapok + 80% tukin",
+     "ExtraBold",
+     72,
+     "alert"
+    ],
+    [
+     "PP 98/2000 · PP 7/1977",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "GAJI POKOK",
+   "icon": "dompet",
+   "voice": [
+    [
+     "id",
+     "Gaji pokok dua a terendah dua juta seratus delapan puluh empat ribu rupiah. Delapan puluh persennya satu juta tujuh ratus empat puluh tujuh ribu dua ratus."
+    ]
+   ],
+   "blocks": [
+    [
+     "Gapok II/a (masa kerja 0)",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "Rp2.184.000",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "80% = Rp1.747.200",
+     "ExtraBold",
+     100,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "PP 5/2024",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TUKIN KELAS 5",
+   "icon": "kalkulator",
+   "voice": [
+    [
+     "id",
+     "Tukinnya ikut kelas jabatan. Polisi kehutanan pemula, Manggala Agni pemula, dan pengadministrasi perkantoran Kemenkum sama-sama kelas lima. Tukin penuhnya tiga juta seratus tiga puluh empat ribu, delapan puluhnya dua juta lima ratus tujuh ribu empat ratus."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tukin kelas 5",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "Rp3.134.250",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "80% = Rp2.507.400",
+     "ExtraBold",
+     100,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "Perpres 34/2025 (Kemenhut), Permenkum 39/2025",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TOTAL",
+   "icon": "senyum_uang",
+   "voice": [
+    [
+     "id",
+     "Totalnya empat juta dua ratus lima puluh empat ribu enam ratus rupiah per bulan selama CPNS. Ini sama di Kemenhut dan Kemenkum untuk jabatan kelas lima."
+    ]
+   ],
+   "blocks": [
+    [
+     "Gaji CPNS lulusan SMA",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "Rp4.254.600",
+     "ExtraBold",
+     130,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "Kemenhut & Kemenkum, kelas 5",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "per bulan, gapok + tukin",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SETELAH PNS",
+   "icon": "naik",
+   "voice": [
+    [
+     "id",
+     "Setelah lulus masa percobaan dan jadi PNS, dua-duanya dibayar penuh. Totalnya lima juta tiga ratus delapan belas ribu dua ratus lima puluh."
+    ]
+   ],
+   "blocks": [
+    [
+     "Gaji CPNS vs PNS (SMA, kelas 5)",
+     "Bold",
+     58,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Status",
+      "Gapok",
+      "Tukin",
+      "Total"
+     ],
+     [
+      "CPNS (80%)",
+      "1,75 jt",
+      "2,51 jt",
+      "Rp4,25 jt"
+     ],
+     [
+      "PNS (100%)",
+      "2,18 jt",
+      "3,13 jt",
+      "Rp5,32 jt"
+     ]
+    ],
+    "highlight": [
+     2
+    ]
+   }
+  },
+  {
+   "chip": "INSTANSI LAIN",
+   "icon": "mata",
+   "voice": [
+    [
+     "id",
+     "Untuk Mahkamah Agung, BSSN, dan Kementerian HAM, aturan kelas jabatannya beda, jadi kami belum menghitungnya. Cek rentang gaji di rincian formasi SSCASN kalau instansinya mengisi."
+    ]
+   ],
+   "blocks": [
+    [
+     "MA, BSSN, Kementerian HAM:",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "kelas jabatan & tukin beda",
+     "ExtraBold",
+     72,
+     "alert"
+    ],
+    [
+     "cek rentang gaji di rincian formasi SSCASN",
+     "Bold",
+     48,
+     "ink"
+    ],
+    [
+     "(kalau instansi mengisinya)",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "CATATAN GAJI",
+   "icon": "struk",
+   "voice": [
+    [
+     "id",
+     "Catatan. Ini gaji pokok plus tukin saja, masa kerja nol tahun. Belum termasuk tunjangan keluarga dan potongan, dan tukin bisa dipotong kalau kinerja atau kehadiran kurang."
+    ]
+   ],
+   "blocks": [
+    [
+     "Belum termasuk:",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "tunjangan keluarga, potongan",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "tukin bisa dipotong",
+     "ExtraBold",
+     76,
+     "alert"
+    ],
+    [
+     "kinerja & kehadiran",
+     "Bold",
+     48,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "4. SAINGAN",
+   "icon": "orang_banyak",
+   "voice": [
+    [
+     "id",
+     "Bagian keempat, persaingan. Data BKN per empat Desember jam sebelas, lewat CNBC Indonesia. Ini jumlah pelamar semua jenjang, bukan cuma SMA."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar per 4 Des 2026",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "semua jenjang, bukan cuma SMA",
+     "ExtraBold",
+     70,
+     "alert"
+    ],
+    [
+     "BKN via CNBC Indonesia, 11.00 WIB",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "PELAMAR",
+   "icon": "grafik",
+   "voice": [
+    [
+     "id",
+     "Kemenhut sembilan puluh tujuh ribu pelamar. Kemenkum enam puluh tujuh ribu. Kementerian HAM lima puluh satu ribu. Mahkamah Agung hampir tiga puluh ribu. BSSN enam belas ribu."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jumlah pelamar (semua jenjang)",
+     "Bold",
+     58,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kemenhut",
+      97788,
+      "97.788",
+      true
+     ],
+     [
+      "Kemenkum",
+      67288,
+      "67.288"
+     ],
+     [
+      "Kementerian HAM",
+      51403,
+      "51.403"
+     ],
+     [
+      "Mahkamah Agung",
+      29982,
+      "29.982"
+     ],
+     [
+      "BSSN",
+      16337,
+      "16.337"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "PER KURSI",
+   "icon": "target",
+   "voice": [
+    [
+     "id",
+     "Kalau dibagi total kursinya, Kemenkum sekitar lima puluh dua pelamar per kursi. Kemenhut cuma sekitar satu koma empat. Bedanya jauh sekali."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar per kursi (semua jabatan)",
+     "Bold",
+     56,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kemenkum",
+      52,
+      "±52",
+      true
+     ],
+     [
+      "Kemenhut",
+      1.4,
+      "±1,4"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "HATI-HATI",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Tapi hati-hati membaca angka ini. Ini rata-rata semua jabatan dan lokasi, dan pendaftaran masih buka sampai dua puluh satu Desember. Angkanya pasti naik."
+    ]
+   ],
+   "blocks": [
+    [
+     "Ini rata-rata",
+     "ExtraBold",
+     100,
+     "alert"
+    ],
+    [
+     "semua jabatan & lokasi",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "pelamar masih naik s.d. 21 Des",
+     "Bold",
+     58,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "SAINGAN ASLI",
+   "icon": "otak",
+   "voice": [
+    [
+     "id",
+     "Dan saingan sebenarnya adalah passing grade SKD. Tahun ini formasi umum: TWK enam puluh lima, TIU delapan puluh, TKP seratus enam puluh enam. Satu di bawah ambang, kamu gugur."
+    ]
+   ],
+   "blocks": [
+    [
+     "Passing grade SKD 2026",
+     "Bold",
+     62,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Tes",
+      "Ambang"
+     ],
+     [
+      "TWK",
+      "65"
+     ],
+     [
+      "TIU",
+      "80"
+     ],
+     [
+      "TKP",
+      "166"
+     ]
+    ],
+    "highlight": [
+     2
+    ]
+   }
+  },
+  {
+   "chip": "MINIMAL BENAR",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "Kalau semua poin dari soal benar, artinya kamu butuh minimal sekitar tiga belas soal TWK dan enam belas soal TIU yang benar. Pembahasan lengkapnya ada di video passing grade di channel ini."
+    ]
+   ],
+   "blocks": [
+    [
+     "Minimal benar (kira-kira)",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "TWK ±13 · TIU ±16",
+     "ExtraBold",
+     100,
+     "alert"
+    ],
+    [
+     "5 poin per soal benar; KepmenPANRB 674/2026",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "5. CEK",
+   "icon": "kunci",
+   "voice": [
+    [
+     "id",
+     "Bagian terakhir. Sebelum dua puluh satu Desember, cek lima hal ini."
+    ]
+   ],
+   "blocks": [
+    [
+     "Sebelum 21 Desember:",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "5 hal wajib dicek",
+     "ExtraBold",
+     100,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "CHECKLIST",
+   "icon": "catatan",
+   "voice": [
+    [
+     "id",
+     "Satu, ijazahmu masuk kualifikasi formasi. Dua, usiamu belum lewat batas instansi. Tiga, syarat khusus seperti tinggi badan atau kesehatan, kalau ada. Empat, dokumen sesuai format. Lima, klik submit sampai dapat kartu pendaftaran."
+    ]
+   ],
+   "blocks": [
+    [
+     "1. Ijazah masuk kualifikasi",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "2. Usia belum lewat batas",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "3. Syarat khusus (jika ada)",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "4. Dokumen sesuai format",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "5. Submit sampai dapat kartu",
+     "Bold",
+     58,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "BELUM SUBMIT",
+   "icon": "jam",
+   "voice": [
+    [
+     "id",
+     "Poin lima sering dilupakan. Per empat Desember, dari lima ratus tujuh puluh ribu pelamar, baru seratus sembilan puluh satu ribu yang submit."
+    ]
+   ],
+   "blocks": [
+    [
+     "Baru submit (nasional)",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "191.426",
+     "ExtraBold",
+     130,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "dari 570.546 pelamar, per 4 Des",
+     "Bold",
+     52,
+     "ink"
+    ],
+    [
+     "BKN via CNBC Indonesia",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "WASPADA",
+   "icon": "silang",
+   "voice": [
+    [
+     "id",
+     "Dan ingat, seleksi CPNS gratis. Kalau ada yang menjanjikan pasti lulus dengan bayaran, itu penipuan. Daftar hanya di SSCASN."
+    ]
+   ],
+   "blocks": [
+    [
+     "Seleksi CPNS gratis",
+     "ExtraBold",
+     90,
+     "alert"
+    ],
+    [
+     "janji pasti lulus = penipuan",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "daftar hanya di sscasn.bkn.go.id",
+     "Bold",
+     54,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "JADWAL",
+   "icon": "kalender",
+   "voice": [
+    [
+     "id",
+     "Setelah pendaftaran, rencananya hasil administrasi lima sampai delapan Januari, dan SKD dua sampai dua puluh satu Februari dua ribu dua puluh tujuh. Jadwal ini bisa berubah."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jadwal berikutnya (bisa berubah)",
+     "Bold",
+     58,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Tahap",
+      "Rencana"
+     ],
+     [
+      "Tutup daftar",
+      "21 Des 2026"
+     ],
+     [
+      "Hasil administrasi",
+      "5-8 Jan 2027"
+     ],
+     [
+      "SKD",
+      "2-21 Feb 2027"
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   }
+  },
+  {
+   "chip": "RINGKASAN",
+   "icon": "bintang",
+   "voice": [
+    [
+     "id",
+     "Ringkasnya. Lulusan SMA punya peluang di Kemenhut, Mahkamah Agung, Kementerian HAM, BSSN, dan Kemenkum. Gaji CPNS kelas lima sekitar empat koma dua lima juta. Dan cek batas usia sebelum memilih."
+    ]
+   ],
+   "blocks": [
+    [
+     "SMA: Kemenhut, MA, KemenHAM, BSSN, Kemenkum",
+     "Bold",
+     50,
+     "ink"
+    ],
+    [
+     "Gaji CPNS kelas 5: ±Rp4,25 jt",
+     "ExtraBold",
+     70,
+     "alert"
+    ],
+    [
+     "cek batas usia: MA 25, Kemenkum 28",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "info resmi: sscasn.bkn.go.id",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KOMENTAR",
+   "icon": "komentar",
+   "voice": [
+    [
+     "id",
+     "Kamu lulusan SMA dan incar instansi mana? Tulis di komentar. Subscribe juga, karena tiap hari kita cek gaji satu jabatan CPNS dua ribu dua puluh enam, lengkap dengan sumbernya."
+    ]
+   ],
+   "blocks": [
+    [
+     "Incar instansi mana?",
+     "ExtraBold",
+     90,
+     "ink"
+    ],
+    [
+     "tulis di komentar",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     24,
+     "ink"
+    ],
+    [
+     "Subscribe: cek gaji 1 jabatan tiap hari",
+     "Bold",
+     54,
+     "alert"
+    ]
+   ]
+  }
+ ]
+}

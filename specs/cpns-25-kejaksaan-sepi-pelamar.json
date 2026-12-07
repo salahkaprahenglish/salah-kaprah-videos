@@ -1,0 +1,192 @@
+{
+ "theme": "cream",
+ "series": "PILIH INSTANSI #11",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "KEJAKSAAN",
+   "icon": "hakim",
+   "voice": [
+    [
+     "id",
+     "Kejaksaan tahun ini baru dilamar dua ribu delapan ratus sebelas orang."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar Kejaksaan 2026",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "2.811",
+     "ExtraBold",
+     190,
+     "alert"
+    ],
+    [
+     "BKN via CNBC Indonesia, 4 Des 2026",
+     "Bold",
+     42,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "2024",
+   "icon": "kalender",
+   "voice": [
+    [
+     "id",
+     "Padahal di CPNS dua ribu dua puluh empat, pelamarnya tujuh puluh enam ribu."
+    ]
+   ],
+   "blocks": [
+    [
+     "CPNS 2024: Kejaksaan",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "76.204",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "pelamar untuk 9.694 kursi",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "detikFinance, 6 Sep 2024",
+     "Bold",
+     42,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KURSINYA",
+   "icon": "target",
+   "voice": [
+    [
+     "id",
+     "Tahun ini kursinya seribu enam ratus enam puluh. Jadi baru sekitar satu koma tujuh orang per kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "2026: 1.660 kursi",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "±1,7 per kursi",
+     "ExtraBold",
+     120,
+     "alert"
+    ],
+    [
+     "baru 345 yang submit",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "Katadata 2 Des; masih naik s.d. 21 Des",
+     "Bold",
+     42,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "BANDINGKAN",
+   "icon": "orang_banyak",
+   "voice": [
+    [
+     "id",
+     "Bandingkan: Kemenkum lima puluh dua per kursi, BPK dua puluh tujuh."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar per kursi (4 Des)",
+     "Bold",
+     62,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kemenkum",
+      52,
+      "±52"
+     ],
+     [
+      "BPK",
+      27,
+      "±27"
+     ],
+     [
+      "Kemenlu",
+      5.7,
+      "±5,7"
+     ],
+     [
+      "Kejaksaan",
+      1.7,
+      "±1,7",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "TIM MANA?",
+   "icon": "komentar",
+   "voice": [
+    [
+     "id",
+     "Tim Kejaksaan atau tim Kemenkum? Tulis di komentar."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tim mana?",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "Kejaksaan (±1,7/kursi)",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "atau Kemenkum (±52/kursi)?",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "tulis di komentar",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

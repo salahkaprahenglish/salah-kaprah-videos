@@ -1,0 +1,198 @@
+{
+ "theme": "peach",
+ "series": "CEK GAJI #5",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "CEK GAJI",
+   "icon": "api",
+   "voice": [
+    [
+     "id",
+     "Pemadam kebakaran hutan lulusan SMA, gaji CPNS-nya empat koma dua lima juta."
+    ]
+   ],
+   "blocks": [
+    [
+     "Manggala Agni (SMA)",
+     "Bold",
+     74,
+     "ink"
+    ],
+    [
+     "Rp4,25 juta",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "gaji CPNS Kemenhut 2026",
+     "Bold",
+     56,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "FORMASI",
+   "icon": "pohon",
+   "voice": [
+    [
+     "id",
+     "Kemenhut buka lima ribu empat ratus enam puluh lima kursi Manggala Agni."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kursi Manggala Agni",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "5.465",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "pengendali kebakaran hutan & lahan",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "IDX Channel & Bloomberg Technoz, Nov 2026",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JENJANG",
+   "icon": "catatan",
+   "voice": [
+    [
+     "id",
+     "Jenjangnya: SMA kelas lima, D tiga kelas enam."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kelas jabatan Manggala Agni",
+     "Bold",
+     62,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Jenjang",
+      "Ijazah",
+      "Kelas"
+     ],
+     [
+      "Pemula",
+      "SMA",
+      "5"
+     ],
+     [
+      "Terampil",
+      "D3",
+      "6"
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   }
+  },
+  {
+   "chip": "HITUNGAN",
+   "icon": "kalkulator",
+   "voice": [
+    [
+     "id",
+     "Delapan puluh persen gaji pokok, plus delapan puluh persen tukin kelas lima."
+    ]
+   ],
+   "blocks": [
+    [
+     "80% gapok II/a: Rp1.747.200",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "80% tukin kelas 5: Rp2.507.400",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "Rp4.254.600",
+     "ExtraBold",
+     130,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "PP 5/2024, PP 7/1977, Perpres 34/2025",
+     "Bold",
+     38,
+     "muted"
+    ],
+    [
+     "Permenhut 5/2026; kelas: Permen LHK 8/2024",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KUIS",
+   "icon": "mikir",
+   "voice": [
+    [
+     "id",
+     "Kuis. Kalau lulusan D tiga, gajinya A atau B?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Kuis: D3 (Terampil, kelas 6)",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "A. Rp4,80 juta",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "B. Rp5,90 juta",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "jawab di komentar",
+     "Bold",
+     52,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

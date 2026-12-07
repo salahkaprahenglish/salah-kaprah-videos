@@ -1,0 +1,207 @@
+{
+ "theme": "lilac",
+ "series": "GAJI & TUKIN #5",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TUKIN",
+   "icon": "naik",
+   "voice": [
+    [
+     "id",
+     "Tukin di Kejaksaan: dua koma lima juta sampai tiga puluh tiga juta."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tukin Kejaksaan per bulan",
+     "ExtraBold",
+     80,
+     "ink"
+    ],
+    [
+     "Perpres 29/2020",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kelas 17",
+      33240000,
+      "Rp33,2 jt",
+      true
+     ],
+     [
+      "Kelas 13",
+      10936000,
+      "Rp10,9 jt"
+     ],
+     [
+      "Kelas 8",
+      4595150,
+      "Rp4,6 jt"
+     ],
+     [
+      "Kelas 1",
+      2531250,
+      "Rp2,5 jt"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "PER KELAS",
+   "icon": "grafik",
+   "voice": [
+    [
+     "id",
+     "Kelas delapan empat koma enam juta, kelas lima belas sembilan belas juta."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tukin penuh per kelas",
+     "Bold",
+     62,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Kelas",
+      "Tukin"
+     ],
+     [
+      "6",
+      "Rp3.510.400"
+     ],
+     [
+      "8",
+      "Rp4.595.150"
+     ],
+     [
+      "10",
+      "Rp5.979.200"
+     ],
+     [
+      "15",
+      "Rp19.280.000"
+     ]
+    ],
+    "highlight": [
+     2
+    ]
+   }
+  },
+  {
+   "chip": "SAMA PERSIS",
+   "icon": "timbangan",
+   "voice": [
+    [
+     "id",
+     "Menariknya, kelas lima, enam, dan delapan sama persis dengan tukin Kemenhut."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kelas 5, 6, 8:",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "sama persis",
+     "ExtraBold",
+     120,
+     "alert"
+    ],
+    [
+     "dengan Kemenhut (Perpres 34/2025)",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "kelas 8: Rp4.595.150",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "CPNS",
+   "icon": "kartu_id",
+   "voice": [
+    [
+     "id",
+     "Selama masih CPNS, tukinnya dibayar delapan puluh persen."
+    ]
+   ],
+   "blocks": [
+    [
+     "CPNS: tukin dibayar",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "80%",
+     "ExtraBold",
+     170,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "dari kelas jabatan pelaksana di unit kerja",
+     "Bold",
+     46,
+     "ink"
+    ],
+    [
+     "Peraturan Kejaksaan 4/2020 Pasal 11",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JAM 20.00",
+   "icon": "toa",
+   "voice": [
+    [
+     "id",
+     "Subscribe. Jam delapan malam: pelamar Kejaksaan ternyata sepi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jam 20.00 di channel ini:",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "Subscribe!",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "pelamar Kejaksaan 2026 ternyata sepi",
+     "Bold",
+     52,
+     "ink"
+    ]
+   ]
+  }
+ ]
+}

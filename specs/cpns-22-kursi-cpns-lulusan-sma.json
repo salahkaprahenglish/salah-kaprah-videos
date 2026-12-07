@@ -1,0 +1,212 @@
+{
+ "theme": "mint",
+ "series": "PILIH INSTANSI #10",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "LULUSAN SMA",
+   "icon": "toga",
+   "voice": [
+    [
+     "id",
+     "Lulusan SMA, ada dua puluh delapan ribu kursi CPNS di lima instansi ini."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kursi CPNS lulusan SMA",
+     "ExtraBold",
+     84,
+     "ink"
+    ],
+    [
+     "Okezone, data SSCASN 28 Nov 2026",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Instansi",
+      "Kursi SMA"
+     ],
+     [
+      "Kemenhut",
+      "26.671"
+     ],
+     [
+      "Mahkamah Agung",
+      "906"
+     ],
+     [
+      "Kementerian HAM",
+      "267"
+     ],
+     [
+      "BSSN",
+      "200"
+     ],
+     [
+      "Kemenkum",
+      "180"
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   }
+  },
+  {
+   "chip": "KEMENHUT",
+   "icon": "pohon",
+   "voice": [
+    [
+     "id",
+     "Paling banyak Kemenhut, untuk jenjang pemula."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kemenhut",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "26.671",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "±95% dari 28.224 kursi SMA",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "jenjang Pemula, mis. Polisi Kehutanan",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "CEK USIA",
+   "icon": "jam_pasir",
+   "voice": [
+    [
+     "id",
+     "Tapi cek usia. Mahkamah Agung maksimal dua puluh lima tahun."
+    ]
+   ],
+   "blocks": [
+    [
+     "Usia maksimal (SMA)",
+     "Bold",
+     66,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Instansi",
+      "Maks"
+     ],
+     [
+      "Mahkamah Agung",
+      "25 th"
+     ],
+     [
+      "Kemenkum",
+      "28 th"
+     ],
+     [
+      "3 instansi lainnya",
+      "35 th"
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   }
+  },
+  {
+   "chip": "GAJINYA",
+   "icon": "uang",
+   "voice": [
+    [
+     "id",
+     "Gaji CPNS kelas lima: empat koma dua lima juta."
+    ]
+   ],
+   "blocks": [
+    [
+     "Gaji CPNS SMA, kelas 5",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "Rp4.254.600",
+     "ExtraBold",
+     130,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "Kemenhut & Kemenkum",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "PP 5/2024, PP 7/1977, Perpres 34/2025, Permenkum 39/2025",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JAM 18.00",
+   "icon": "angkat_tangan",
+   "voice": [
+    [
+     "id",
+     "Subscribe. Jam enam sore, video lengkap CPNS lulusan SMA."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jam 18.00 di channel ini:",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "Subscribe!",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "video lengkap CPNS lulusan SMA",
+     "Bold",
+     54,
+     "ink"
+    ]
+   ]
+  }
+ ]
+}
