@@ -1,0 +1,215 @@
+{
+ "theme": "lilac",
+ "series": "LATIHAN SKD #1",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TIU",
+   "icon": "otak",
+   "voice": [
+    [
+     "id",
+     "Lolos TIU? Minimal enam belas soal benar."
+    ]
+   ],
+   "blocks": [
+    [
+     "Lolos TIU minimal",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "16 soal benar",
+     "ExtraBold",
+     160,
+     "alert"
+    ],
+    [
+     "dari 35 soal",
+     "Bold",
+     64,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "HITUNGAN",
+   "icon": "kalkulator",
+   "voice": [
+    [
+     "id",
+     "Tiap soal benar lima poin. Enam belas kali lima, pas delapan puluh."
+    ]
+   ],
+   "blocks": [
+    [
+     "Passing grade TIU: 80",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "16 × 5 poin = 80",
+     "ExtraBold",
+     110,
+     "alert"
+    ],
+    [
+     "minimal, kalau semua poin dari soal benar",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Tes",
+      "Ambang",
+      "Benar"
+     ],
+     [
+      "TWK",
+      "65",
+      "13/30"
+     ],
+     [
+      "TIU",
+      "80",
+      "16/35"
+     ],
+     [
+      "TKP",
+      "166",
+      "skor 1-5"
+     ]
+    ],
+    "highlight": [
+     2
+    ]
+   }
+  },
+  {
+   "chip": "COBA 1 SOAL",
+   "icon": "stopwatch",
+   "voice": [
+    [
+     "id",
+     "Coba: tiga, tujuh, lima belas, tiga puluh satu, enam puluh tiga. Berikutnya?"
+    ]
+   ],
+   "blocks": [
+    [
+     "3, 7, 15, 31, 63, ...?",
+     "ExtraBold",
+     100,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "A. 125",
+     "ExtraBold",
+     84,
+     "ink"
+    ],
+    [
+     "B. 127",
+     "ExtraBold",
+     84,
+     "ink"
+    ],
+    [
+     "C. 126",
+     "ExtraBold",
+     84,
+     "ink"
+    ],
+    [
+     "soal buatan Pejuang NIP, bukan soal asli",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JAWABAN",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "B, seratus dua puluh tujuh. Kali dua, tambah satu."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jawaban:",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "B. 127",
+     "ExtraBold",
+     150,
+     "green"
+    ],
+    [
+     "pola: × 2 + 1",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "63 × 2 + 1 = 127",
+     "Bold",
+     60,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SUBSCRIBE",
+   "icon": "angkat_tangan",
+   "voice": [
+    [
+     "id",
+     "Subscribe, besok satu soal TWK plus pembahasan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kamu jawab benar?",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "Subscribe!",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "besok: 1 soal TWK + pembahasan",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "Passing grade: KepmenPANRB 674/2026 via CNBC Indonesia",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
