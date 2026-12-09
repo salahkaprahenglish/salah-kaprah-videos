@@ -1,0 +1,198 @@
+{
+ "theme": "mint",
+ "series": "LATIHAN SKD #2",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TWK",
+   "icon": "bendera",
+   "voice": [
+    [
+     "id",
+     "Soal TWK ini sering dijawab pakai hafalan lama."
+    ]
+   ],
+   "blocks": [
+    [
+     "1 soal TWK",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "Pasal 1 ayat (2)",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "hafalan lama = salah",
+     "Bold",
+     72,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "SOAL",
+   "icon": "stopwatch",
+   "voice": [
+    [
+     "id",
+     "Kedaulatan berada di tangan rakyat dan... A, B, atau C?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Kedaulatan berada di tangan rakyat dan ...",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     16,
+     "ink"
+    ],
+    [
+     "A. dilakukan sepenuhnya oleh MPR",
+     "ExtraBold",
+     54,
+     "ink"
+    ],
+    [
+     "B. dilaksanakan menurut UUD",
+     "ExtraBold",
+     54,
+     "ink"
+    ],
+    [
+     "C. dilaksanakan oleh Presiden",
+     "ExtraBold",
+     54,
+     "ink"
+    ],
+    [
+     "soal buatan Pejuang NIP, bukan soal asli",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JAWABAN",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "Jawabannya B. Dilaksanakan menurut Undang-Undang Dasar."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jawaban:",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "B",
+     "ExtraBold",
+     170,
+     "green"
+    ],
+    [
+     "dilaksanakan menurut Undang-Undang Dasar",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "UUD 1945 Pasal 1 ayat (2), Perubahan Ketiga",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JEBAKAN",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Pilihan A itu bunyi sebelum perubahan. Buku lama, cek lagi."
+    ]
+   ],
+   "blocks": [
+    [
+     "A = bunyi sebelum perubahan",
+     "Bold",
+     66,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Naskah",
+      "Kedaulatan ..."
+     ],
+     [
+      "Sebelum",
+      "oleh MPR"
+     ],
+     [
+      "Sekarang",
+      "menurut UUD"
+     ]
+    ],
+    "highlight": [
+     2
+    ]
+   }
+  },
+  {
+   "chip": "KOMENTAR",
+   "icon": "komentar",
+   "voice": [
+    [
+     "id",
+     "Lolos TWK minimal tiga belas soal benar. Tadi kamu pilih apa?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Lolos TWK minimal",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "13 soal benar",
+     "ExtraBold",
+     130,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "Tadi kamu pilih A, B, atau C?",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "Sumber: UUD 1945 (JDIH Kemenkeu), Jurnal Konstitusi MK, KepmenPANRB 674/2026",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
