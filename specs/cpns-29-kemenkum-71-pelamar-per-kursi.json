@@ -1,0 +1,216 @@
+{
+ "theme": "sky",
+ "series": "PILIH INSTANSI #12",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "DATA BKN 8 DES",
+   "icon": "orang_banyak",
+   "voice": [
+    [
+     "id",
+     "Kemenkum sekarang tujuh puluh satu pelamar per kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar per kursi",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "Kemenkum ±71",
+     "ExtraBold",
+     130,
+     "alert"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kemenkum",
+      71.5,
+      "±71",
+      true
+     ],
+     [
+      "BPK",
+      32.8,
+      "±33"
+     ],
+     [
+      "Kemlu",
+      10.6,
+      "±11"
+     ],
+     [
+      "Kemenhut",
+      2.1,
+      "±2"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "NAIK CEPAT",
+   "icon": "naik",
+   "voice": [
+    [
+     "id",
+     "Empat hari lalu masih lima puluh dua."
+    ]
+   ],
+   "blocks": [
+    [
+     "4 Des: ±52 per kursi",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "8 Des:",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "±71",
+     "ExtraBold",
+     170,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "92.694 pelamar / 1.297 kursi",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "Data BKN per 8 Des 2026 via CNN Indonesia",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SUDAH SUBMIT",
+   "icon": "dokumen",
+   "voice": [
+    [
+     "id",
+     "Yang sudah submit sekitar tiga puluh lima per kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Yang sudah submit",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "45.923",
+     "ExtraBold",
+     140,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "±35 per kursi",
+     "ExtraBold",
+     90,
+     "ink"
+    ],
+    [
+     "rata-rata semua jabatan & lokasi",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KEBALIKANNYA",
+   "icon": "pohon",
+   "voice": [
+    [
+     "id",
+     "Kemenhut pelamarnya terbanyak, tapi cuma sekitar dua per kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kemenhut: pelamar terbanyak",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "146.865",
+     "ExtraBold",
+     130,
+     "green",
+     {
+      "count": true
+     }
+    ],
+    [
+     "70.000 kursi → ±2 per kursi",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "kursi: IDX Channel 26 Nov 2026",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KUIS",
+   "icon": "mikir",
+   "voice": [
+    [
+     "id",
+     "Paling sedikit pelamar: A Kemlu, atau B BIN? Jawab di komentar."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar paling sedikit di data BKN?",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "A. Kemlu",
+     "ExtraBold",
+     100,
+     "ink"
+    ],
+    [
+     "B. BIN",
+     "ExtraBold",
+     100,
+     "ink"
+    ],
+    [
+     "Jawab di komentar!",
+     "Bold",
+     60,
+     "alert"
+    ]
+   ]
+  }
+ ]
+}

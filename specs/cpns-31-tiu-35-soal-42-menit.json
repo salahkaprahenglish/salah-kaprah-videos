@@ -1,0 +1,194 @@
+{
+ "theme": "lilac",
+ "series": "LATIHAN SKD #3",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TIU",
+   "icon": "stopwatch",
+   "voice": [
+    [
+     "id",
+     "Soal TIU ini bisa selesai dalam sepuluh detik."
+    ]
+   ],
+   "blocks": [
+    [
+     "1 soal TIU",
+     "Bold",
+     84,
+     "ink"
+    ],
+    [
+     "10 detik",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "bisa?",
+     "Bold",
+     80,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "SOAL",
+   "icon": "kalkulator",
+   "voice": [
+    [
+     "id",
+     "Tiga puluh lima soal, empat puluh dua menit. Lima puluh soal, berapa menit?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Kecepatan sama:",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "35 soal = 42 menit",
+     "ExtraBold",
+     84,
+     "ink"
+    ],
+    [
+     "50 soal = ... menit?",
+     "ExtraBold",
+     84,
+     "alert"
+    ],
+    [
+     "",
+     "Bold",
+     16,
+     "ink"
+    ],
+    [
+     "A. 55   B. 60   C. 65",
+     "ExtraBold",
+     72,
+     "ink"
+    ],
+    [
+     "soal buatan Pejuang NIP, bukan soal asli",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JAWABAN",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "Jawabannya B, enam puluh menit."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jawaban:",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "B",
+     "ExtraBold",
+     170,
+     "green"
+    ],
+    [
+     "60 menit",
+     "ExtraBold",
+     120,
+     "green",
+     {
+      "count": true
+     }
+    ]
+   ]
+  },
+  {
+   "chip": "CARA CEPAT",
+   "icon": "lampu",
+   "voice": [
+    [
+     "id",
+     "Empat puluh dua bagi tiga puluh lima, satu koma dua. Kali lima puluh, enam puluh."
+    ]
+   ],
+   "blocks": [
+    [
+     "42 ÷ 35 = 1,2 menit/soal",
+     "ExtraBold",
+     76,
+     "ink"
+    ],
+    [
+     "1,2 × 50 =",
+     "ExtraBold",
+     80,
+     "ink"
+    ],
+    [
+     "60",
+     "ExtraBold",
+     130,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "Lolos TIU: minimal 16 dari 35 benar",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "passing grade TIU 80: KepmenPANRB 674/2026 via CNBC Indonesia",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SUBSCRIBE",
+   "icon": "roket",
+   "voice": [
+    [
+     "id",
+     "Subscribe, besok soal TIU deret huruf."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tadi kamu jawab apa?",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "Subscribe",
+     "ExtraBold",
+     120,
+     "alert"
+    ],
+    [
+     "besok: soal TIU deret huruf",
+     "Bold",
+     62,
+     "ink"
+    ]
+   ]
+  }
+ ]
+}

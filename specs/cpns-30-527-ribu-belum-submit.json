@@ -1,0 +1,191 @@
+{
+ "theme": "peach",
+ "series": "ROAD TO NIP #4",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TUTUP 21 DES",
+   "icon": "jam_pasir",
+   "voice": [
+    [
+     "id",
+     "Lima ratus dua puluh tujuh ribu pelamar CPNS belum submit."
+    ]
+   ],
+   "blocks": [
+    [
+     "527.132 pelamar",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "belum submit",
+     "ExtraBold",
+     100,
+     "ink"
+    ],
+    [
+     "data BKN 8 Des 2026",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TOTAL",
+   "icon": "orang_banyak",
+   "voice": [
+    [
+     "id",
+     "Yang submit baru sekitar empat puluh persen."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pilih formasi: 886.583",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "Submit: 359.451",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "40,5%",
+     "ExtraBold",
+     160,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "Data BKN per 8 Des 2026 via CNN Indonesia",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "PALING RENDAH",
+   "icon": "grafik",
+   "voice": [
+    [
+     "id",
+     "Paling rendah: BIN sebelas persen, lalu Kemdiktisaintek dan BSSN."
+    ]
+   ],
+   "blocks": [
+    [
+     "Persen sudah submit",
+     "Bold",
+     72,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "BIN",
+      11.2,
+      "11%",
+      true
+     ],
+     [
+      "Kemdiktisaintek",
+      12.2,
+      "12%"
+     ],
+     [
+      "BSSN",
+      12.9,
+      "13%"
+     ],
+     [
+      "Kejaksaan",
+      17.5,
+      "17%"
+     ],
+     [
+      "MA",
+      18.7,
+      "19%"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "CEK AKUNMU",
+   "icon": "laptop",
+   "voice": [
+    [
+     "id",
+     "Cek akun SSCASN-mu, pastikan sudah submit sebelum dua puluh satu Desember."
+    ]
+   ],
+   "blocks": [
+    [
+     "Cek akun SSCASN",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "Sudah submit?",
+     "ExtraBold",
+     120,
+     "alert"
+    ],
+    [
+     "sebelum 21 Des 2026",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "link resmi: sscasn.bkn.go.id · seleksi gratis",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KOMENTAR",
+   "icon": "komentar",
+   "voice": [
+    [
+     "id",
+     "Kamu sudah submit? Tulis di komentar."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kamu sudah submit?",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "Atau masih ragu pilih instansi?",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "Tulis di komentar",
+     "Bold",
+     62,
+     "alert"
+    ]
+   ]
+  }
+ ]
+}
