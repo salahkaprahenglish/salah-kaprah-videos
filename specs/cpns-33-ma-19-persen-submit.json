@@ -1,0 +1,212 @@
+{
+ "theme": "peach",
+ "series": "PILIH INSTANSI #13",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "DATA BKN 8 DES",
+   "icon": "hakim",
+   "voice": [
+    [
+     "id",
+     "Mahkamah Agung, baru sembilan belas persen yang submit."
+    ]
+   ],
+   "blocks": [
+    [
+     "Mahkamah Agung",
+     "Bold",
+     80,
+     "ink"
+    ],
+    [
+     "baru 19% submit",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "dari 41.532 pelamar",
+     "Bold",
+     64,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "KURSI MA",
+   "icon": "gedung",
+   "voice": [
+    [
+     "id",
+     "Empat ribu empat ratus tiga puluh kursi. Sembilan ratus enam untuk lulusan SMA."
+    ]
+   ],
+   "blocks": [
+    [
+     "Formasi MA 2026",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "4.430 kursi",
+     "ExtraBold",
+     120,
+     "ink",
+     {
+      "count": true
+     }
+    ],
+    [
+     "Pengumuman MA 34/2026 via marinews MA & Katadata",
+     "Bold",
+     32,
+     "muted"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Jalur",
+      "Kursi"
+     ],
+     [
+      "Calon hakim",
+      "1.600"
+     ],
+     [
+      "Lulusan SMA",
+      "906"
+     ],
+     [
+      "Lainnya (D3/S1)",
+      "1.924"
+     ]
+    ],
+    "highlight": [
+     2
+    ]
+   }
+  },
+  {
+   "chip": "PER KURSI",
+   "icon": "timbangan",
+   "voice": [
+    [
+     "id",
+     "Sembilan pelamar per kursi. Yang submit, belum dua."
+    ]
+   ],
+   "blocks": [
+    [
+     "Rata-rata per kursi",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "rata-rata semua jabatan & lokasi; BKN 8 Des",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Pelamar",
+      9.4,
+      "±9,4"
+     ],
+     [
+      "Sudah submit",
+      1.8,
+      "±1,8",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "TUTUP 21 DES",
+   "icon": "jam_pasir",
+   "voice": [
+    [
+     "id",
+     "Nasional empat puluh persen. Tutup dua puluh satu Desember."
+    ]
+   ],
+   "blocks": [
+    [
+     "Persen yang sudah submit",
+     "Bold",
+     64,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kemenkum",
+      49.5,
+      "50%"
+     ],
+     [
+      "Nasional",
+      40.5,
+      "40,5%"
+     ],
+     [
+      "MA",
+      18.7,
+      "19%",
+      true
+     ],
+     [
+      "BIN",
+      11.2,
+      "11%"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "TIM MANA?",
+   "icon": "komentar",
+   "voice": [
+    [
+     "id",
+     "Kamu tim mana? Tulis di komentar."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kamu tim mana?",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "A. Calon hakim",
+     "ExtraBold",
+     80,
+     "alert"
+    ],
+    [
+     "B. Jalur SMA",
+     "ExtraBold",
+     80,
+     "alert"
+    ],
+    [
+     "data BKN 8 Des via CNN Indonesia; formasi: Pengumuman MA 34/SEK/PENG.KP1.1.2/XI/2026",
+     "Bold",
+     32,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

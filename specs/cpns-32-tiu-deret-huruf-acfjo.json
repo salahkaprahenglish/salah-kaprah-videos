@@ -1,0 +1,210 @@
+{
+ "theme": "mint",
+ "series": "LATIHAN SKD #4",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TIU",
+   "icon": "otak",
+   "voice": [
+    [
+     "id",
+     "Lanjutkan deret huruf ini."
+    ]
+   ],
+   "blocks": [
+    [
+     "Lanjutkan deret ini",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "A C F J O ?",
+     "ExtraBold",
+     140,
+     "alert"
+    ],
+    [
+     "soal TIU deret huruf",
+     "Bold",
+     60,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "SOAL",
+   "icon": "pensil",
+   "voice": [
+    [
+     "id",
+     "Huruf berikutnya apa? T, U, atau V?"
+    ]
+   ],
+   "blocks": [
+    [
+     "A  C  F  J  O  ...",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     16,
+     "ink"
+    ],
+    [
+     "A. T    B. U    C. V",
+     "ExtraBold",
+     80,
+     "alert"
+    ],
+    [
+     "",
+     "Bold",
+     16,
+     "ink"
+    ],
+    [
+     "soal buatan Pejuang NIP, bukan soal asli",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "CARA CEPAT",
+   "icon": "lampu",
+   "voice": [
+    [
+     "id",
+     "Ubah jadi nomor urut. Lompatannya dua, tiga, empat, lima."
+    ]
+   ],
+   "blocks": [
+    [
+     "Ubah jadi nomor urut",
+     "Bold",
+     66,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Huruf",
+      "Nomor",
+      "Lompat"
+     ],
+     [
+      "A",
+      "1",
+      "-"
+     ],
+     [
+      "C",
+      "3",
+      "+2"
+     ],
+     [
+      "F",
+      "6",
+      "+3"
+     ],
+     [
+      "J",
+      "10",
+      "+4"
+     ],
+     [
+      "O",
+      "15",
+      "+5"
+     ]
+    ],
+    "highlight": [
+     5
+    ]
+   }
+  },
+  {
+   "chip": "JAWABAN",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "Tambah enam, jadi dua puluh satu. Itu huruf U. Jawabannya B."
+    ]
+   ],
+   "blocks": [
+    [
+     "15 + 6 =",
+     "ExtraBold",
+     90,
+     "ink"
+    ],
+    [
+     "21",
+     "ExtraBold",
+     140,
+     "green",
+     {
+      "count": true
+     }
+    ],
+    [
+     "huruf ke-21 = U  →  B",
+     "ExtraBold",
+     80,
+     "green"
+    ],
+    [
+     "Lolos TIU: minimal 16 dari 35 benar",
+     "Bold",
+     52,
+     "ink"
+    ],
+    [
+     "passing grade TIU 80: KepmenPANRB 674/2026 via CNBC Indonesia",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KOMENTAR",
+   "icon": "komentar",
+   "voice": [
+    [
+     "id",
+     "Berapa detik kamu? Tulis di komentar. Besok soal TWK."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kamu butuh berapa detik?",
+     "ExtraBold",
+     80,
+     "ink"
+    ],
+    [
+     "Tulis di komentar",
+     "ExtraBold",
+     96,
+     "alert"
+    ],
+    [
+     "besok: 1 soal TWK Pancasila",
+     "Bold",
+     60,
+     "ink"
+    ]
+   ]
+  }
+ ]
+}
