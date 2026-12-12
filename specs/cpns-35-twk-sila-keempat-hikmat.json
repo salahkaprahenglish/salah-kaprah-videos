@@ -1,0 +1,229 @@
+{
+ "theme": "lilac",
+ "series": "LATIHAN SKD #5",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TWK",
+   "icon": "bendera",
+   "voice": [
+    [
+     "id",
+     "Sila keempat Pancasila, satu hurufnya sering salah."
+    ]
+   ],
+   "blocks": [
+    [
+     "Sila ke-4 Pancasila",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "1 huruf sering salah",
+     "ExtraBold",
+     96,
+     "alert"
+    ],
+    [
+     "soal TWK",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SOAL",
+   "icon": "pensil",
+   "voice": [
+    [
+     "id",
+     "A, hikmah kebijaksanaan. B, hikmat kebijaksanaan. C, hikmat kebijakan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kerakyatan yang dipimpin oleh",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "......",
+     "ExtraBold",
+     80,
+     "alert"
+    ],
+    [
+     "dalam Permusyawaratan/Perwakilan",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "A. hikmah kebijaksanaan",
+     "ExtraBold",
+     64,
+     "ink"
+    ],
+    [
+     "B. hikmat kebijaksanaan",
+     "ExtraBold",
+     64,
+     "ink"
+    ],
+    [
+     "C. hikmat kebijakan",
+     "ExtraBold",
+     64,
+     "ink"
+    ],
+    [
+     "soal buatan Pejuang NIP, bukan soal asli",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "CEK SUMBER",
+   "icon": "buku",
+   "voice": [
+    [
+     "id",
+     "Cek Pembukaan UUD empat lima: hikmat pakai T, lalu kebijaksanaan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pembukaan UUD 1945 alinea ke-4",
+     "Bold",
+     60,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Salah",
+      "Benar"
+     ],
+     [
+      "hikmah",
+      "hikmat"
+     ],
+     [
+      "kebijakan",
+      "kebijaksanaan"
+     ]
+    ],
+    "highlight": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "chip": "JAWABAN",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "Jawabannya B. Lolos TWK butuh minimal tiga belas soal benar."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jawaban: B",
+     "ExtraBold",
+     120,
+     "green"
+    ],
+    [
+     "hikmat kebijaksanaan",
+     "ExtraBold",
+     72,
+     "green"
+    ],
+    [
+     "Lolos TWK minimal",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "13",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "dari 30 soal benar",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "teks: UUD 1945 satu naskah (JDIH Kemenkeu)",
+     "Bold",
+     34,
+     "muted"
+    ],
+    [
+     "passing grade TWK 65: KepmenPANRB 674/2026 via CNBC Indonesia",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TIM MANA?",
+   "icon": "komentar",
+   "voice": [
+    [
+     "id",
+     "Tadi kamu pilih apa? Tulis di komentar. Besok soal TIU."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tadi kamu pilih apa?",
+     "ExtraBold",
+     84,
+     "ink"
+    ],
+    [
+     "Tim A, B, atau C?",
+     "ExtraBold",
+     96,
+     "alert"
+    ],
+    [
+     "Tulis di komentar",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "besok: 1 soal TIU hitungan",
+     "Bold",
+     54,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

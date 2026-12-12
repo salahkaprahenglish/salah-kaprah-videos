@@ -1,0 +1,196 @@
+{
+ "theme": "sky",
+ "series": "ROAD TO NIP #5",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TUTUP 21 DES",
+   "icon": "jam_pasir",
+   "voice": [
+    [
+     "id",
+     "Enam ratus tiga puluh satu ribu pelamar CPNS belum submit."
+    ]
+   ],
+   "blocks": [
+    [
+     "±631 ribu pelamar",
+     "ExtraBold",
+     120,
+     "alert"
+    ],
+    [
+     "belum submit",
+     "ExtraBold",
+     100,
+     "ink"
+    ],
+    [
+     "data BKN 11 Des 2026",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TOTAL",
+   "icon": "orang_banyak",
+   "voice": [
+    [
+     "id",
+     "Dari satu koma satu tujuh juta pelamar, baru empat puluh enam persen yang submit."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar: 1.170.816",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "Submit: 539.239",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "46,1%",
+     "ExtraBold",
+     160,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "Data BKN per 11 Des 2026 12.30 via CNBC Indonesia",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SUBMIT NAIK",
+   "icon": "naik",
+   "voice": [
+    [
+     "id",
+     "Tapi submit naik hampir seratus delapan puluh ribu dalam tiga hari."
+    ]
+   ],
+   "blocks": [
+    [
+     "Yang sudah submit",
+     "Bold",
+     72,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "4 Des",
+      191426,
+      "191.426"
+     ],
+     [
+      "8 Des",
+      359451,
+      "359.451"
+     ],
+     [
+      "11 Des",
+      539239,
+      "539.239",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "9 HARI LAGI",
+   "icon": "stopwatch",
+   "voice": [
+    [
+     "id",
+     "Tutup dua puluh satu Desember, sembilan hari lagi. Cek akun SSCASN-mu."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tutup 21 Des 2026",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "9",
+     "ExtraBold",
+     170,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "hari lagi",
+     "ExtraBold",
+     90,
+     "alert"
+    ],
+    [
+     "Cek akun: status sudah submit?",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "link resmi: sscasn.bkn.go.id · seleksi gratis",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SUBSCRIBE",
+   "icon": "toa",
+   "voice": [
+    [
+     "id",
+     "Subscribe. Besok, Kemenkum. Hampir sembilan puluh pelamar per kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Subscribe",
+     "ExtraBold",
+     110,
+     "alert"
+    ],
+    [
+     "besok: Kemenkum",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "±89 pelamar per kursi",
+     "ExtraBold",
+     80,
+     "ink"
+    ],
+    [
+     "data BKN 11 Des 2026",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
