@@ -1,0 +1,220 @@
+{
+ "theme": "peach",
+ "series": "LATIHAN SKD #6",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TIU",
+   "icon": "struk",
+   "voice": [
+    [
+     "id",
+     "Diskon dua puluh lalu sepuluh persen, itu bukan tiga puluh persen."
+    ]
+   ],
+   "blocks": [
+    [
+     "Diskon 20% lalu 10%",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "bukan 30%",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "soal TIU hitungan",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SOAL",
+   "icon": "pensil",
+   "voice": [
+    [
+     "id",
+     "Baju dua ratus ribu, diskon dua puluh persen, lalu sepuluh persen. Total diskonnya berapa?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Baju Rp200.000",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "diskon 20%, lalu diskon 10%",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "Total diskon = ...?",
+     "ExtraBold",
+     80,
+     "alert"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "A. 30%",
+     "ExtraBold",
+     76,
+     "ink"
+    ],
+    [
+     "B. 28%",
+     "ExtraBold",
+     76,
+     "ink"
+    ],
+    [
+     "C. 25%",
+     "ExtraBold",
+     76,
+     "ink"
+    ],
+    [
+     "soal buatan Pejuang NIP, bukan soal asli",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "CARANYA",
+   "icon": "kalkulator",
+   "voice": [
+    [
+     "id",
+     "Diskon kedua dari harga baru. Seratus enam puluh ribu jadi seratus empat puluh empat ribu."
+    ]
+   ],
+   "blocks": [
+    [
+     "Diskon kedua dari harga baru",
+     "Bold",
+     60,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Langkah",
+      "Harga"
+     ],
+     [
+      "Awal",
+      "Rp200.000"
+     ],
+     [
+      "− 20%",
+      "Rp160.000"
+     ],
+     [
+      "− 10%",
+      "Rp144.000"
+     ]
+    ],
+    "highlight": [
+     3
+    ]
+   }
+  },
+  {
+   "chip": "JAWABAN",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "Jawabannya B, dua puluh delapan persen. Lolos TIU minimal enam belas soal benar."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jawaban: B",
+     "ExtraBold",
+     120,
+     "green"
+    ],
+    [
+     "28%",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "cepat: 0,8 × 0,9 = 0,72",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "Lolos TIU minimal 16 dari 35 soal benar",
+     "Bold",
+     48,
+     "ink"
+    ],
+    [
+     "passing grade TIU 80: KepmenPANRB 674/2026 via CNBC Indonesia",
+     "Bold",
+     32,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SUBSCRIBE",
+   "icon": "toa",
+   "voice": [
+    [
+     "id",
+     "Tadi jawab apa? Subscribe, besok satu soal TWK UUD."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tadi jawab apa?",
+     "ExtraBold",
+     90,
+     "ink"
+    ],
+    [
+     "Subscribe",
+     "ExtraBold",
+     110,
+     "alert"
+    ],
+    [
+     "besok: 1 soal TWK UUD 1945",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "latihan SKD tiap hari",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

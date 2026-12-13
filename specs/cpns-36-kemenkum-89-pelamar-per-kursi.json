@@ -1,0 +1,206 @@
+{
+ "theme": "mint",
+ "series": "PILIH INSTANSI #14",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "KEMENKUM",
+   "icon": "orang_banyak",
+   "voice": [
+    [
+     "id",
+     "Satu kursi CPNS Kemenkum kini direbut hampir delapan puluh sembilan orang."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kemenkum",
+     "ExtraBold",
+     110,
+     "ink"
+    ],
+    [
+     "±89 pelamar",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "per kursi",
+     "ExtraBold",
+     100,
+     "ink"
+    ],
+    [
+     "data BKN 11 Des 2026",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "NAIK TERUS",
+   "icon": "naik",
+   "voice": [
+    [
+     "id",
+     "Seminggu lalu baru lima puluh dua. Sekarang delapan puluh sembilan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar per kursi Kemenkum",
+     "Bold",
+     64,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "4 Des",
+      52,
+      "±52"
+     ],
+     [
+      "8 Des",
+      71,
+      "±71"
+     ],
+     [
+      "11 Des",
+      89,
+      "±89",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "HITUNGANNYA",
+   "icon": "kalkulator",
+   "voice": [
+    [
+     "id",
+     "Yang sudah submit saja empat puluh delapan per kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "114.905 pelamar",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "÷ 1.297 kursi",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "sudah submit per kursi",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "±48",
+     "ExtraBold",
+     160,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "(62.116 submit) · BKN 11 Des via CNBC Indonesia; kursi: Metro TV",
+     "Bold",
+     32,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "BANDINGKAN",
+   "icon": "timbangan",
+   "voice": [
+    [
+     "id",
+     "BPK tiga puluh delapan. Kemenhut cuma dua koma tujuh."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar per kursi",
+     "Bold",
+     64,
+     "ink"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Kemenkum",
+      88.6,
+      "±88,6",
+      true
+     ],
+     [
+      "BPK",
+      37.8,
+      "±37,8"
+     ],
+     [
+      "Kejaksaan",
+      3.4,
+      "±3,4"
+     ],
+     [
+      "Kemenhut",
+      2.7,
+      "±2,7"
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "TIM MANA?",
+   "icon": "komentar",
+   "voice": [
+    [
+     "id",
+     "Kamu tim A, tetap Kemenkum, atau B, cari yang sepi?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Kamu tim mana?",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "A. tetap Kemenkum",
+     "ExtraBold",
+     76,
+     "alert"
+    ],
+    [
+     "B. cari yang lebih sepi",
+     "ExtraBold",
+     76,
+     "ink"
+    ],
+    [
+     "tutup 21 Des 2026 · sscasn.bkn.go.id",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
