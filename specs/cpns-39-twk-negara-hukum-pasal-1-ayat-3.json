@@ -1,0 +1,202 @@
+{
+ "theme": "lilac",
+ "series": "LATIHAN SKD #7",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TWK",
+   "icon": "stopwatch",
+   "voice": [
+    [
+     "id",
+     "Negara Indonesia adalah negara hukum. Tebak pasalnya dalam sepuluh detik."
+    ]
+   ],
+   "blocks": [
+    [
+     "\"Negara Indonesia adalah negara hukum\"",
+     "ExtraBold",
+     80,
+     "ink"
+    ],
+    [
+     "tebak pasalnya",
+     "ExtraBold",
+     120,
+     "alert"
+    ],
+    [
+     "soal TWK UUD 1945 · 10 detik",
+     "Bold",
+     54,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SOAL",
+   "icon": "pensil",
+   "voice": [
+    [
+     "id",
+     "A, Pasal dua puluh tujuh. B, Pasal satu ayat tiga. C, Pembukaan alinea empat."
+    ]
+   ],
+   "blocks": [
+    [
+     "\"Negara Indonesia adalah negara hukum\" ada di ...",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     16,
+     "ink"
+    ],
+    [
+     "A. Pasal 27 ayat (1)",
+     "ExtraBold",
+     66,
+     "ink"
+    ],
+    [
+     "B. Pasal 1 ayat (3)",
+     "ExtraBold",
+     66,
+     "ink"
+    ],
+    [
+     "C. Pembukaan alinea 4",
+     "ExtraBold",
+     66,
+     "ink"
+    ],
+    [
+     "soal buatan Pejuang NIP, bukan soal asli",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JAWABAN",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "Jawabannya B, Pasal satu ayat tiga."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jawaban:",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "B",
+     "ExtraBold",
+     170,
+     "green"
+    ],
+    [
+     "Pasal 1 ayat (3)",
+     "ExtraBold",
+     90,
+     "ink"
+    ],
+    [
+     "ditambahkan lewat Perubahan Ketiga UUD 1945",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JEBAKAN",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Pasal dua puluh tujuh soal warga negara sama di depan hukum. Beda isi."
+    ]
+   ],
+   "blocks": [
+    [
+     "A juga soal hukum, tapi beda isi",
+     "Bold",
+     60,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Pasal",
+      "Isinya"
+     ],
+     [
+      "1 ayat (3)",
+      "negara hukum"
+     ],
+     [
+      "27 ayat (1)",
+      "warga setara"
+     ],
+     [
+      "Pembukaan al. 4",
+      "tujuan negara"
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   }
+  },
+  {
+   "chip": "KOMENTAR",
+   "icon": "komentar",
+   "voice": [
+    [
+     "id",
+     "Lolos TWK minimal tiga belas soal benar. Kamu pilih apa?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Lolos TWK minimal",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "13 soal benar",
+     "ExtraBold",
+     130,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "Kamu pilih A, B, atau C?",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "Sumber: UUD 1945 satu naskah (JDIH BKN), KepmenPANRB 674/2026 via CNBC Indonesia",
+     "Bold",
+     32,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
