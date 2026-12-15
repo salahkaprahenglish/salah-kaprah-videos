@@ -1,0 +1,208 @@
+{
+ "theme": "mint",
+ "series": "ROAD TO NIP #6",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TUTUP 21 DES",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Tujuh ratus empat puluh dua ribu pelamar CPNS belum submit."
+    ]
+   ],
+   "blocks": [
+    [
+     "±742 ribu",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "pelamar belum submit",
+     "ExtraBold",
+     84,
+     "ink"
+    ],
+    [
+     "data BKN 14 Des 2026",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "BARU SEPARUH",
+   "icon": "orang_banyak",
+   "voice": [
+    [
+     "id",
+     "Dari satu koma empat delapan juta pelamar, baru separuh yang submit."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar: 1.478.338",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "Submit: 736.506",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "49,8%",
+     "ExtraBold",
+     160,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "Data BKN per 14 Des 2026 14.30 via CNBC Indonesia",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "PALING SEDIKIT",
+   "icon": "grafik",
+   "voice": [
+    [
+     "id",
+     "Paling sedikit submit: BIN dan BSSN, baru sekitar dua puluh persen."
+    ]
+   ],
+   "blocks": [
+    [
+     "Persen submit terendah",
+     "Bold",
+     66,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Instansi",
+      "Submit"
+     ],
+     [
+      "BIN",
+      "19,9%"
+     ],
+     [
+      "BSSN",
+      "19,9%"
+     ],
+     [
+      "MA",
+      "30,4%"
+     ],
+     [
+      "Kejaksaan",
+      "30,6%"
+     ],
+     [
+      "Nasional",
+      "49,8%"
+     ]
+    ],
+    "highlight": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "chip": "6 HARI LAGI",
+   "icon": "jam_pasir",
+   "voice": [
+    [
+     "id",
+     "Tutup dua puluh satu Desember. Cek status di akun SSCASN-mu."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tutup 21 Des 2026",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "6",
+     "ExtraBold",
+     170,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "hari lagi (dari 15 Des)",
+     "ExtraBold",
+     70,
+     "alert"
+    ],
+    [
+     "Cek status: sudah submit?",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "link resmi: sscasn.bkn.go.id · seleksi gratis",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TIM MANA?",
+   "icon": "angkat_tangan",
+   "voice": [
+    [
+     "id",
+     "Kamu tim mana? A, sudah submit. B, masih cek berkas."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kamu tim mana?",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "A. Sudah submit",
+     "ExtraBold",
+     76,
+     "ink"
+    ],
+    [
+     "B. Masih cek berkas",
+     "ExtraBold",
+     76,
+     "ink"
+    ],
+    [
+     "tulis A atau B di komentar",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

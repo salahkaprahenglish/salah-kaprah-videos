@@ -1,0 +1,214 @@
+{
+ "theme": "lilac",
+ "series": "LATIHAN SKD #8",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TIU",
+   "icon": "otak",
+   "voice": [
+    [
+     "id",
+     "Soal silogisme ini menjebak: kata sebagian."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jebakan silogisme:",
+     "ExtraBold",
+     90,
+     "ink"
+    ],
+    [
+     "kata \"sebagian\"",
+     "ExtraBold",
+     120,
+     "alert"
+    ],
+    [
+     "soal TIU penalaran",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SOAL",
+   "icon": "kartu_id",
+   "voice": [
+    [
+     "id",
+     "Semua peserta SKD bawa KTP. Sebagian peserta SKD lulusan SMA. Kesimpulannya?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Semua peserta SKD bawa KTP.",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "Sebagian peserta SKD lulusan SMA.",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "Kesimpulan?",
+     "ExtraBold",
+     80,
+     "alert"
+    ],
+    [
+     "A. Semua lulusan SMA bawa KTP",
+     "Bold",
+     48,
+     "ink"
+    ],
+    [
+     "B. Sebagian pembawa KTP lulusan SMA",
+     "Bold",
+     48,
+     "ink"
+    ],
+    [
+     "C. Sebagian lulusan SMA tak bawa KTP",
+     "Bold",
+     48,
+     "ink"
+    ],
+    [
+     "soal buatan Pejuang NIP, bukan soal asli",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "CARANYA",
+   "icon": "mikir",
+   "voice": [
+    [
+     "id",
+     "Lulusan SMA yang ikut SKD pasti bawa KTP. Lulusan SMA lain, tidak ada info."
+    ]
+   ],
+   "blocks": [
+    [
+     "Cek satu per satu",
+     "Bold",
+     64,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Pilihan",
+      "Pasti benar?"
+     ],
+     [
+      "A",
+      "Belum tentu"
+     ],
+     [
+      "B",
+      "Pasti"
+     ],
+     [
+      "C",
+      "Belum tentu"
+     ]
+    ],
+    "highlight": [
+     2
+    ]
+   }
+  },
+  {
+   "chip": "JAWABAN",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "Jawabannya B. Lolos TIU minimal enam belas soal benar."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jawaban: B",
+     "ExtraBold",
+     110,
+     "green"
+    ],
+    [
+     "\"sebagian\" tidak bisa jadi \"semua\"",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "16",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "soal benar minimal untuk lolos TIU (dari 35)",
+     "Bold",
+     46,
+     "ink"
+    ],
+    [
+     "passing grade TIU 80: KepmenPANRB 674/2026 via CNBC Indonesia",
+     "Bold",
+     32,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SUBSCRIBE",
+   "icon": "toa",
+   "voice": [
+    [
+     "id",
+     "Tadi pilih apa? Subscribe, besok satu soal TWK."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tadi pilih apa?",
+     "ExtraBold",
+     90,
+     "ink"
+    ],
+    [
+     "Subscribe",
+     "ExtraBold",
+     110,
+     "alert"
+    ],
+    [
+     "besok: 1 soal TWK baru",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "latihan SKD tiap hari",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
