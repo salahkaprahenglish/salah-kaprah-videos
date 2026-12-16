@@ -1,0 +1,217 @@
+{
+ "theme": "peach",
+ "series": "ROAD TO NIP #7",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "KATA BKN",
+   "icon": "toa",
+   "voice": [
+    [
+     "id",
+     "Perpanjangan pendaftaran CPNS: belum ada."
+    ]
+   ],
+   "blocks": [
+    [
+     "Perpanjangan CPNS 2026:",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "BELUM ADA",
+     "ExtraBold",
+     160,
+     "alert"
+    ],
+    [
+     "kata BKN, 15 Des 2026",
+     "Bold",
+     48,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "±792 RIBU",
+   "icon": "orang_banyak",
+   "voice": [
+    [
+     "id",
+     "Padahal sekitar tujuh ratus sembilan puluh dua ribu pelamar belum submit."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pelamar: 1.653.481",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "Sudah submit: 861.931",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "791.550",
+     "ExtraBold",
+     160,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "belum submit",
+     "ExtraBold",
+     76,
+     "ink"
+    ],
+    [
+     "Data BKN 15 Des 2026 15.00 via Metro TV",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KUTIPAN",
+   "icon": "komentar",
+   "voice": [
+    [
+     "id",
+     "Kata BKN, sampai saat ini belum ada kebijakan untuk perpanjangan."
+    ]
+   ],
+   "blocks": [
+    [
+     "“Sampai saat ini",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "belum ada kebijakan",
+     "ExtraBold",
+     84,
+     "alert"
+    ],
+    [
+     "untuk perpanjangan pendaftaran”",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "Wisudo Putro Nugroho, Karo Hukum",
+     "Bold",
+     38,
+     "muted"
+    ],
+    [
+     "& Komunikasi Publik BKN (CNBC Indonesia)",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "CPNS 2024",
+   "icon": "kalender",
+   "voice": [
+    [
+     "id",
+     "Tahun dua ribu dua puluh empat pernah mundur empat hari, karena e-meterai bermasalah. Jangan dijadikan patokan."
+    ]
+   ],
+   "blocks": [
+    [
+     "2024 pernah diperpanjang",
+     "Bold",
+     68,
+     "ink"
+    ],
+    [
+     "Siaran pers BKN, 5 Sep 2024",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "CPNS 2024",
+      "Tutup"
+     ],
+     [
+      "Jadwal semula",
+      "6 Sep"
+     ],
+     [
+      "Diperpanjang",
+      "10 Sep"
+     ],
+     [
+      "Penyebab",
+      "e-meterai"
+     ]
+    ],
+    "highlight": [
+     2
+    ]
+   }
+  },
+  {
+   "chip": "5 HARI LAGI",
+   "icon": "jam_pasir",
+   "voice": [
+    [
+     "id",
+     "Jadwalnya tetap tutup dua puluh satu Desember. Subscribe, kalau berubah kita bahas di sini."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tutup 21 Des 2026",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "5 hari lagi",
+     "ExtraBold",
+     140,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "dihitung dari 16 Des",
+     "Bold",
+     46,
+     "muted"
+    ],
+    [
+     "Subscribe: update jadwal CPNS",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "link resmi: sscasn.bkn.go.id",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

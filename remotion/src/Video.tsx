@@ -213,7 +213,9 @@ const Captions: React.FC<{words: Word[]; portrait: boolean}> = ({words, portrait
   words.forEach((w, i) => {
     cur.push(w);
     const next = words[i + 1];
-    const end = /[.,!?]$/.test(w.w) || cur.length >= (portrait ? 4 : 7) || (next && next.s - w.e > 9);
+    const end = /[.,!?]$/.test(w.w) || cur.length >= (portrait ? 4 : 7) ||
+      (next && [...cur, next].map((x) => x.w).join(' ').length > (portrait ? 25 : 56)) || // keep the line inside its box
+      (next && next.s - w.e > 9);
     if (end || !next) { chunks.push(cur); cur = []; }
   });
   const idx = chunks.findIndex((c, i) => f >= c[0].s - 2 && (i === chunks.length - 1 ? f <= c[c.length - 1].e + 20 : f < chunks[i + 1][0].s - 2));
