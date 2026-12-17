@@ -1,0 +1,217 @@
+{
+ "theme": "mint",
+ "series": "ROAD TO NIP #8",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "CPNS KEMENHUT",
+   "icon": "dokumen",
+   "voice": [
+    [
+     "id",
+     "Sebelas ribu lebih pelamar CPNS Kemenhut tidak memenuhi syarat."
+    ]
+   ],
+   "blocks": [
+    [
+     "11.349",
+     "ExtraBold",
+     210,
+     "alert"
+    ],
+    [
+     "pelamar CPNS Kemenhut",
+     "ExtraBold",
+     76,
+     "ink"
+    ],
+    [
+     "tidak memenuhi syarat",
+     "ExtraBold",
+     76,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "SEMENTARA",
+   "icon": "grafik",
+   "voice": [
+    [
+     "id",
+     "Sementara, per enam belas Desember, sekitar sembilan dari seratus berkas yang sudah dicek."
+    ]
+   ],
+   "blocks": [
+    [
+     "±9 dari 100 berkas",
+     "ExtraBold",
+     92,
+     "alert"
+    ],
+    [
+     "yang sudah diverifikasi",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "ANTARA, data Kemenhut 16 Des 10.00 WIB",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Status berkas",
+      "Pelamar"
+     ],
+     [
+      "Memenuhi syarat",
+      "110.584"
+     ],
+     [
+      "Tidak memenuhi",
+      "11.349"
+     ],
+     [
+      "Belum dicek",
+      "35.666"
+     ]
+    ],
+    "highlight": [
+     2
+    ]
+   }
+  },
+  {
+   "chip": "PENYEBAB",
+   "icon": "toga",
+   "voice": [
+    [
+     "id",
+     "Yang sering jadi penyebab: akreditasi kampus atau prodi tidak dicantumkan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Sering karena ijazah:",
+     "Bold",
+     66,
+     "ink"
+    ],
+    [
+     "akreditasi",
+     "ExtraBold",
+     130,
+     "alert"
+    ],
+    [
+     "kampus dan/atau prodi",
+     "ExtraBold",
+     72,
+     "ink"
+    ],
+    [
+     "tidak dicantumkan",
+     "ExtraBold",
+     72,
+     "ink"
+    ],
+    [
+     "kata verifikator Kemenhut (ANTARA, 16 Des)",
+     "Bold",
+     38,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "YANG DILIHAT",
+   "icon": "mata",
+   "voice": [
+    [
+     "id",
+     "Akreditasinya dilihat saat kamu lulus, bukan yang terbaru."
+    ]
+   ],
+   "blocks": [
+    [
+     "Akreditasi yang dipakai:",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "saat kamu lulus",
+     "ExtraBold",
+     108,
+     "alert"
+    ],
+    [
+     "sesuai tanggal di ijazah",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "bukan yang terbaru",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "Pengumuman CPNS Kemenhut 2026; detikEdu 7 Des",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "CEK DULU",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "Cek tiga hal ini, lalu kirim ke teman yang belum submit."
+    ]
+   ],
+   "blocks": [
+    [
+     "1. Akreditasi saat lulus",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "2. Dokumen sesuai pengumuman",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "3. Scan jelas terbaca",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "Kirim ke teman yang belum submit",
+     "ExtraBold",
+     64,
+     "alert"
+    ],
+    [
+     "link resmi: sscasn.bkn.go.id",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

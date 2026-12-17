@@ -174,32 +174,38 @@
    ]
   },
   {
-   "chip": "JAM 20.00",
-   "icon": "toa",
+   "chip": "KUIS",
+   "icon": "kalkulator",
    "voice": [
     [
      "id",
-     "Subscribe. Jam delapan malam: pelamar Kejaksaan ternyata sepi."
+     "Kuis: tukin CPNS kelas delapan berapa, A atau B? Jawab di komentar."
     ]
    ],
    "blocks": [
     [
-     "Jam 20.00 di channel ini:",
-     "Bold",
-     62,
-     "ink"
-    ],
-    [
-     "Subscribe!",
+     "Tukin CPNS kelas 8?",
      "ExtraBold",
-     150,
-     "alert"
+     92,
+     "ink"
     ],
     [
-     "pelamar Kejaksaan 2026 ternyata sepi",
-     "Bold",
-     52,
+     "A. Rp3,68 juta",
+     "ExtraBold",
+     96,
      "ink"
+    ],
+    [
+     "B. Rp4,60 juta",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "jawab A atau B di komentar",
+     "Bold",
+     50,
+     "muted"
     ]
    ]
   }

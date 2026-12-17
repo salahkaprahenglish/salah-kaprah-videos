@@ -17,7 +17,7 @@
    "voice": [
     [
      "id",
-     "Lulusan SMA bisa jadi CPNS tahun ini. Di lima instansi saja, ada dua puluh delapan ribu dua ratus dua puluh empat kursi untuk ijazah SMA. Di video ini kita bahas instansinya, batas usianya, gajinya, dan saingannya."
+     "Lulusan SMA bisa jadi CPNS tahun ini. Di lima instansi saja, ada dua puluh delapan ribu dua ratus dua puluh empat kursi untuk ijazah SMA. Di video ini kita bahas instansinya, batas usianya, gajinya, dan syarat lolosnya."
     ]
    ],
    "blocks": [
@@ -28,7 +28,7 @@
      "ink"
     ],
     [
-     "instansi, usia, gaji, saingan",
+     "instansi, usia, gaji, syarat lolos",
      "ExtraBold",
      76,
      "alert"
@@ -41,7 +41,7 @@
    "voice": [
     [
      "id",
-     "Ada lima bagian. Instansi yang buka formasi SMA, batas usia, gaji per bulan, persaingan, dan yang wajib kamu cek sebelum dua puluh satu Desember."
+     "Ada lima bagian. Instansi yang buka formasi SMA, batas usia, gaji per bulan, syarat lolos SKD, dan yang wajib kamu cek sebelum dua puluh satu Desember."
     ]
    ],
    "blocks": [
@@ -64,7 +64,7 @@
      "ink"
     ],
     [
-     "4. Persaingan per 4 Des",
+     "4. Syarat lolos SKD",
      "Bold",
      58,
      "ink"
@@ -83,7 +83,7 @@
    "voice": [
     [
      "id",
-     "Sumbernya: data formasi SSCASN yang diberitakan Okezone, pengumuman instansi lewat Metro TV dan Katadata, data pelamar BKN lewat CNBC Indonesia, plus peraturan gaji dan tunjangan kinerja. Akun ini bukan akun resmi BKN atau KemenPANRB, jadi tetap cek SSCASN, ya."
+     "Sumbernya: data formasi SSCASN yang diberitakan Okezone, pengumuman instansi lewat Metro TV dan Katadata, ambang nilai SKD lewat CNBC Indonesia, plus peraturan gaji dan tunjangan kinerja. Akun ini bukan akun resmi BKN atau KemenPANRB, jadi tetap cek SSCASN, ya."
     ]
    ],
    "blocks": [
@@ -94,7 +94,7 @@
      "ink"
     ],
     [
-     "Pelamar: BKN via CNBC Indonesia, 4 Des",
+     "Passing grade: KepmenPANRB 674/2026 via CNBC",
      "Bold",
      52,
      "ink"
@@ -791,153 +791,12 @@
    ]
   },
   {
-   "chip": "4. SAINGAN",
-   "icon": "orang_banyak",
-   "voice": [
-    [
-     "id",
-     "Bagian keempat, persaingan. Data BKN per empat Desember jam sebelas, lewat CNBC Indonesia. Ini jumlah pelamar semua jenjang, bukan cuma SMA."
-    ]
-   ],
-   "blocks": [
-    [
-     "Pelamar per 4 Des 2026",
-     "Bold",
-     64,
-     "ink"
-    ],
-    [
-     "semua jenjang, bukan cuma SMA",
-     "ExtraBold",
-     70,
-     "alert"
-    ],
-    [
-     "BKN via CNBC Indonesia, 11.00 WIB",
-     "Bold",
-     46,
-     "muted"
-    ]
-   ]
-  },
-  {
-   "chip": "PELAMAR",
-   "icon": "grafik",
-   "voice": [
-    [
-     "id",
-     "Kemenhut sembilan puluh tujuh ribu pelamar. Kemenkum enam puluh tujuh ribu. Kementerian HAM lima puluh satu ribu. Mahkamah Agung hampir tiga puluh ribu. BSSN enam belas ribu."
-    ]
-   ],
-   "blocks": [
-    [
-     "Jumlah pelamar (semua jenjang)",
-     "Bold",
-     58,
-     "ink"
-    ]
-   ],
-   "bars": {
-    "items": [
-     [
-      "Kemenhut",
-      97788,
-      "97.788",
-      true
-     ],
-     [
-      "Kemenkum",
-      67288,
-      "67.288"
-     ],
-     [
-      "Kementerian HAM",
-      51403,
-      "51.403"
-     ],
-     [
-      "Mahkamah Agung",
-      29982,
-      "29.982"
-     ],
-     [
-      "BSSN",
-      16337,
-      "16.337"
-     ]
-    ]
-   }
-  },
-  {
-   "chip": "PER KURSI",
-   "icon": "target",
-   "voice": [
-    [
-     "id",
-     "Kalau dibagi total kursinya, Kemenkum sekitar lima puluh dua pelamar per kursi. Kemenhut cuma sekitar satu koma empat. Bedanya jauh sekali."
-    ]
-   ],
-   "blocks": [
-    [
-     "Pelamar per kursi (semua jabatan)",
-     "Bold",
-     56,
-     "ink"
-    ]
-   ],
-   "bars": {
-    "items": [
-     [
-      "Kemenkum",
-      52,
-      "±52",
-      true
-     ],
-     [
-      "Kemenhut",
-      1.4,
-      "±1,4"
-     ]
-    ]
-   }
-  },
-  {
-   "chip": "HATI-HATI",
-   "icon": "peringatan",
-   "voice": [
-    [
-     "id",
-     "Tapi hati-hati membaca angka ini. Ini rata-rata semua jabatan dan lokasi, dan pendaftaran masih buka sampai dua puluh satu Desember. Angkanya pasti naik."
-    ]
-   ],
-   "blocks": [
-    [
-     "Ini rata-rata",
-     "ExtraBold",
-     100,
-     "alert"
-    ],
-    [
-     "semua jabatan & lokasi",
-     "Bold",
-     58,
-     "ink"
-    ],
-    [
-     "pelamar masih naik s.d. 21 Des",
-     "Bold",
-     58,
-     "ink"
-    ]
-   ]
-  },
-  {
-   "chip": "SAINGAN ASLI",
+   "chip": "4. SYARAT LOLOS",
    "icon": "otak",
    "voice": [
     [
      "id",
-     "Dan saingan sebenarnya adalah passing grade SKD. Tahun ini formasi umum: TWK enam puluh lima, TIU delapan puluh, TKP seratus enam puluh enam. Satu di bawah ambang, kamu gugur."
+     "Bagian keempat, syarat lolos. Kalau berkasmu lolos administrasi, kamu ikut SKD dan harus melewati passing grade. Tahun ini untuk formasi umum: TWK enam puluh lima, TIU delapan puluh, TKP seratus enam puluh enam. Satu saja di bawah ambang, kamu gugur."
     ]
    ],
    "blocks": [
@@ -946,6 +805,12 @@
      "Bold",
      62,
      "ink"
+    ],
+    [
+     "formasi umum; KepmenPANRB 674/2026 via CNBC",
+     "Bold",
+     44,
+     "muted"
     ]
    ],
    "table": {
@@ -1069,45 +934,6 @@
    ]
   },
   {
-   "chip": "BELUM SUBMIT",
-   "icon": "jam",
-   "voice": [
-    [
-     "id",
-     "Poin lima sering dilupakan. Per empat Desember, dari lima ratus tujuh puluh ribu pelamar, baru seratus sembilan puluh satu ribu yang submit."
-    ]
-   ],
-   "blocks": [
-    [
-     "Baru submit (nasional)",
-     "Bold",
-     62,
-     "ink"
-    ],
-    [
-     "191.426",
-     "ExtraBold",
-     130,
-     "alert",
-     {
-      "count": true
-     }
-    ],
-    [
-     "dari 570.546 pelamar, per 4 Des",
-     "Bold",
-     52,
-     "ink"
-    ],
-    [
-     "BKN via CNBC Indonesia",
-     "Bold",
-     44,
-     "muted"
-    ]
-   ]
-  },
-  {
    "chip": "WASPADA",
    "icon": "silang",
    "voice": [
@@ -1220,7 +1046,7 @@
    "voice": [
     [
      "id",
-     "Kamu lulusan SMA dan incar instansi mana? Tulis di komentar. Subscribe juga, karena tiap hari kita cek gaji satu jabatan CPNS dua ribu dua puluh enam, lengkap dengan sumbernya."
+     "Kamu lulusan SMA dan incar instansi mana? Tulis di komentar. Subscribe juga, karena di channel ini kita cek gaji jabatan CPNS dua ribu dua puluh enam satu per satu, lengkap dengan sumbernya."
     ]
    ],
    "blocks": [
@@ -1243,7 +1069,7 @@
      "ink"
     ],
     [
-     "Subscribe: cek gaji 1 jabatan tiap hari",
+     "Subscribe: cek gaji jabatan CPNS 2026",
      "Bold",
      54,
      "alert"
