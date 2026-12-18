@@ -1,0 +1,218 @@
+{
+ "theme": "sky",
+ "series": "ROAD TO NIP #9",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "DATA BKN 17 DES",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Delapan ratus empat puluh enam ribu pelamar CPNS belum submit."
+    ]
+   ],
+   "blocks": [
+    [
+     "±846 ribu",
+     "ExtraBold",
+     170,
+     "alert"
+    ],
+    [
+     "pelamar CPNS belum submit",
+     "ExtraBold",
+     70,
+     "ink"
+    ],
+    [
+     "data BKN 17 Des 2026, 08.00 WIB",
+     "Bold",
+     42,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "MALAH NAIK",
+   "icon": "grafik",
+   "voice": [
+    [
+     "id",
+     "Angkanya malah naik, dari tujuh ratus sembilan puluh dua ribu."
+    ]
+   ],
+   "blocks": [
+    [
+     "Yang belum submit",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "846.530",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "BKN 15 Des via Metro TV; 17 Des via detikEdu & Medcom",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "15 Des",
+      791550,
+      "791.550"
+     ],
+     [
+      "17 Des",
+      846530,
+      "846.530",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "SUBMIT = KIRIM",
+   "icon": "kotak_surat",
+   "voice": [
+    [
+     "id",
+     "Daftar akun belum berarti melamar. Lamaran terkirim setelah submit."
+    ]
+   ],
+   "blocks": [
+    [
+     "Daftar akun",
+     "ExtraBold",
+     96,
+     "red"
+    ],
+    [
+     "belum berarti melamar",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "Submit",
+     "ExtraBold",
+     110,
+     "green"
+    ],
+    [
+     "= lamaran terkirim",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "1.967.538 pelamar, baru 1.121.008 submit (57%)",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TETAP 21 DES",
+   "icon": "jam_pasir",
+   "voice": [
+    [
+     "id",
+     "Perpanjangan belum ada. Tutup dua puluh satu Desember, jangan ditunda."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tutup Senin",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "21 Des 2026",
+     "ExtraBold",
+     140,
+     "alert"
+    ],
+    [
+     "belum ada perpanjangan",
+     "ExtraBold",
+     64,
+     "ink"
+    ],
+    [
+     "KemenPANRB via CNBC Indonesia 16 Des",
+     "Bold",
+     36,
+     "muted"
+    ],
+    [
+     "BKN: jangan tunda submit (Liputan6 15 Des)",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TIM MANA?",
+   "icon": "angkat_tangan",
+   "voice": [
+    [
+     "id",
+     "Kamu tim mana? A, sudah submit. B, submit hari ini."
+    ]
+   ],
+   "blocks": [
+    [
+     "Link resmi:",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "sscasn.bkn.go.id",
+     "ExtraBold",
+     96,
+     "green"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "A: sudah submit",
+     "ExtraBold",
+     72,
+     "ink"
+    ],
+    [
+     "B: submit hari ini",
+     "ExtraBold",
+     72,
+     "alert"
+    ],
+    [
+     "Jawab di komentar",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
