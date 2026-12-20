@@ -1,0 +1,224 @@
+{
+ "theme": "peach",
+ "series": "ROAD TO NIP #10",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "HITUNG MUNDUR",
+   "icon": "jam_pasir",
+   "voice": [
+    [
+     "id",
+     "Pendaftaran CPNS tutup Senin. Masih delapan ratus dua puluh sembilan ribu belum submit."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tutup Senin, 21 Des",
+     "ExtraBold",
+     116,
+     "alert"
+    ],
+    [
+     "±829 ribu belum submit",
+     "ExtraBold",
+     72,
+     "ink"
+    ],
+    [
+     "data BKN 19 Des 2026, 12.30 WIB",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KAMU YANG MANA?",
+   "icon": "grafik",
+   "voice": [
+    [
+     "id",
+     "Yang submit baru satu koma tujuh juta, dari dua koma lima juta pelamar."
+    ]
+   ],
+   "blocks": [
+    [
+     "Sudah submit",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "1.691.797",
+     "ExtraBold",
+     140,
+     "green",
+     {
+      "count": true
+     }
+    ],
+    [
+     "dari 2.521.247 pelamar (67,1%)",
+     "Bold",
+     48,
+     "ink"
+    ],
+    [
+     "BKN 19 Des via Liputan6 & Metro TV",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ],
+   "bars": {
+    "items": [
+     [
+      "Pelamar",
+      2521247,
+      "2,52 jt"
+     ],
+     [
+      "Submit",
+      1691797,
+      "1,69 jt",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "chip": "SEBELUM SUBMIT",
+   "icon": "dokumen",
+   "voice": [
+    [
+     "id",
+     "Cek tab Resume, centang persetujuan, lalu klik Akhiri Proses Pendaftaran."
+    ]
+   ],
+   "blocks": [
+    [
+     "1. Cek tab Resume",
+     "ExtraBold",
+     72,
+     "ink"
+    ],
+    [
+     "biodata · formasi · dokumen",
+     "Bold",
+     48,
+     "muted"
+    ],
+    [
+     "2. Centang persetujuan",
+     "ExtraBold",
+     72,
+     "ink"
+    ],
+    [
+     "3. Akhiri Proses Pendaftaran",
+     "ExtraBold",
+     66,
+     "alert"
+    ],
+    [
+     "detikKalimantan 29 Nov; CNN Indonesia 27 Nov 2026",
+     "Bold",
+     32,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "PERMANEN",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Ini permanen, jadi cetak kartunya. Perpanjangan belum ada."
+    ]
+   ],
+   "blocks": [
+    [
+     "Finalisasi = permanen",
+     "ExtraBold",
+     86,
+     "alert"
+    ],
+    [
+     "Cetak Kartu Pendaftaran",
+     "ExtraBold",
+     64,
+     "green"
+    ],
+    [
+     "",
+     "Bold",
+     16,
+     "ink"
+    ],
+    [
+     "Belum ada perpanjangan",
+     "ExtraBold",
+     62,
+     "ink"
+    ],
+    [
+     "KemenPANRB via CNBC Indonesia 16 Des",
+     "Bold",
+     32,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SETELAH 21 DES",
+   "icon": "pensil",
+   "voice": [
+    [
+     "id",
+     "Link resmi cuma SSCASN, gratis. Subscribe, habis ini tiap hari satu soal SKD."
+    ]
+   ],
+   "blocks": [
+    [
+     "Link resmi:",
+     "Bold",
+     52,
+     "ink"
+    ],
+    [
+     "sscasn.bkn.go.id",
+     "ExtraBold",
+     92,
+     "green"
+    ],
+    [
+     "seleksi CPNS gratis",
+     "Bold",
+     44,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     16,
+     "ink"
+    ],
+    [
+     "Subscribe:",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "1 soal SKD tiap hari",
+     "ExtraBold",
+     80,
+     "alert"
+    ]
+   ]
+  }
+ ]
+}
