@@ -1,0 +1,207 @@
+{
+ "theme": "peach",
+ "series": "LATIHAN SKD #10",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TIU",
+   "icon": "otak",
+   "voice": [
+    [
+     "id",
+     "Deret ini menjebak. Jawabannya bukan tujuh belas."
+    ]
+   ],
+   "blocks": [
+    [
+     "Deret ini menjebak:",
+     "ExtraBold",
+     90,
+     "ink"
+    ],
+    [
+     "jawabannya bukan 17",
+     "ExtraBold",
+     116,
+     "alert"
+    ],
+    [
+     "soal TIU deret angka · 10 detik",
+     "Bold",
+     54,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SOAL",
+   "icon": "pensil",
+   "voice": [
+    [
+     "id",
+     "Lima, delapan, empat, sebelas, tiga, empat belas. Berikutnya?"
+    ]
+   ],
+   "blocks": [
+    [
+     "5, 8, 4, 11, 3, 14, ...",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     16,
+     "ink"
+    ],
+    [
+     "A. 17",
+     "ExtraBold",
+     74,
+     "ink"
+    ],
+    [
+     "B. 2",
+     "ExtraBold",
+     74,
+     "ink"
+    ],
+    [
+     "C. 1",
+     "ExtraBold",
+     74,
+     "ink"
+    ],
+    [
+     "soal buatan Pejuang NIP, bukan soal asli",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "CARANYA",
+   "icon": "mata",
+   "voice": [
+    [
+     "id",
+     "Pisah ganjil dan genap. Ganjil turun satu, genap naik tiga."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pisahkan jadi 2 deret",
+     "Bold",
+     66,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Posisi",
+      "Deret",
+      "Pola"
+     ],
+     [
+      "ganjil",
+      "5, 4, 3, ?",
+      "−1"
+     ],
+     [
+      "genap",
+      "8, 11, 14",
+      "+3"
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   }
+  },
+  {
+   "chip": "JAWABAN",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "Jawabannya B, dua. Tujuh belas itu suku kedelapan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jawaban: B",
+     "ExtraBold",
+     110,
+     "green"
+    ],
+    [
+     "suku ke-7 = posisi ganjil",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "2",
+     "ExtraBold",
+     170,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "17 baru muncul di suku ke-8",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TIM MANA?",
+   "icon": "komentar",
+   "voice": [
+    [
+     "id",
+     "Tim A atau tim B? Tulis di komentar."
+    ]
+   ],
+   "blocks": [
+    [
+     "Lolos TIU minimal 16 soal benar",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "Tim mana?",
+     "ExtraBold",
+     120,
+     "alert"
+    ],
+    [
+     "A: langsung jawab 17",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "B: pisah deret dulu",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "passing grade TIU 80: KepmenPANRB 674/2026 via CNBC Indonesia",
+     "Bold",
+     32,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

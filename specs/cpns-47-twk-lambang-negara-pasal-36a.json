@@ -1,0 +1,206 @@
+{
+ "theme": "mint",
+ "series": "LATIHAN SKD #9",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TWK",
+   "icon": "bendera",
+   "voice": [
+    [
+     "id",
+     "Lambang negara beda pasal dari bendera. Tebak cepat."
+    ]
+   ],
+   "blocks": [
+    [
+     "Lambang negara Garuda Pancasila",
+     "ExtraBold",
+     84,
+     "ink"
+    ],
+    [
+     "beda pasal dari bendera",
+     "ExtraBold",
+     108,
+     "alert"
+    ],
+    [
+     "soal TWK UUD 1945 · 10 detik",
+     "Bold",
+     54,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SOAL",
+   "icon": "pensil",
+   "voice": [
+    [
+     "id",
+     "Pasal berapa? A, tiga puluh lima. B, tiga puluh enam. C, tiga puluh enam A."
+    ]
+   ],
+   "blocks": [
+    [
+     "Lambang negara Garuda Pancasila diatur di ...",
+     "Bold",
+     62,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     16,
+     "ink"
+    ],
+    [
+     "A. Pasal 35",
+     "ExtraBold",
+     70,
+     "ink"
+    ],
+    [
+     "B. Pasal 36",
+     "ExtraBold",
+     70,
+     "ink"
+    ],
+    [
+     "C. Pasal 36A",
+     "ExtraBold",
+     70,
+     "ink"
+    ],
+    [
+     "soal buatan Pejuang NIP, bukan soal asli",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JAWABAN",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "Jawabannya C, Pasal tiga puluh enam A."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jawaban:",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "C",
+     "ExtraBold",
+     170,
+     "green"
+    ],
+    [
+     "Pasal 36A",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "ditambahkan lewat Perubahan Kedua UUD 1945",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JEBAKAN",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Tiga puluh lima bendera, tiga puluh enam bahasa, tiga puluh enam B lagu."
+    ]
+   ],
+   "blocks": [
+    [
+     "Satu bab, empat simbol",
+     "Bold",
+     64,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Pasal",
+      "Isinya"
+     ],
+     [
+      "35",
+      "bendera"
+     ],
+     [
+      "36",
+      "bahasa"
+     ],
+     [
+      "36A",
+      "lambang"
+     ],
+     [
+      "36B",
+      "lagu"
+     ]
+    ],
+    "highlight": [
+     3
+    ]
+   }
+  },
+  {
+   "chip": "SUBSCRIBE",
+   "icon": "toa",
+   "voice": [
+    [
+     "id",
+     "Lolos TWK minimal tiga belas benar. Subscribe, besok soal TIU."
+    ]
+   ],
+   "blocks": [
+    [
+     "Lolos TWK minimal",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "13 soal benar",
+     "ExtraBold",
+     124,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "Subscribe: besok 1 soal TIU deret angka",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "Sumber: UUD 1945 satu naskah (JDIH Kemenkeu), KepmenPANRB 674/2026 via CNBC Indonesia",
+     "Bold",
+     32,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
