@@ -1,0 +1,215 @@
+{
+ "theme": "sky",
+ "series": "ROAD TO NIP #11",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "DITUTUP 27 DES",
+   "icon": "toa",
+   "voice": [
+    [
+     "id",
+     "Pendaftaran CPNS sudah ditutup dua puluh tujuh Desember. Lima Januari, cek hasil administrasimu."
+    ]
+   ],
+   "blocks": [
+    [
+     "5 Januari",
+     "ExtraBold",
+     150,
+     "alert"
+    ],
+    [
+     "cek hasil administrasimu",
+     "ExtraBold",
+     76,
+     "ink"
+    ],
+    [
+     "setelah diperpanjang dari 21 Des · jadwal bisa berubah",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TANGGAL 1",
+   "icon": "dokumen",
+   "voice": [
+    [
+     "id",
+     "Lima sampai delapan Januari, hasil administrasi keluar. Statusmu MS atau TMS."
+    ]
+   ],
+   "blocks": [
+    [
+     "Hasil administrasi",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "5-8 Jan 2027",
+     "ExtraBold",
+     120,
+     "green"
+    ],
+    [
+     "MS = memenuhi syarat",
+     "ExtraBold",
+     60,
+     "ink"
+    ],
+    [
+     "TMS = tidak memenuhi syarat",
+     "ExtraBold",
+     60,
+     "alert"
+    ],
+    [
+     "Surat BKN 7758/B-KS.04.01/SD/K/2026 via detikSumut",
+     "Bold",
+     32,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TANGGAL 2",
+   "icon": "timbangan",
+   "voice": [
+    [
+     "id",
+     "Kena TMS? Ada masa sanggah sembilan sampai sebelas Januari."
+    ]
+   ],
+   "blocks": [
+    [
+     "Masa sanggah",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "9-11 Jan 2027",
+     "ExtraBold",
+     120,
+     "alert"
+    ],
+    [
+     "detail & syaratnya diumumkan resmi",
+     "Bold",
+     48,
+     "ink"
+    ],
+    [
+     "pengumuman pascasanggah 14-16 Jan",
+     "Bold",
+     44,
+     "muted"
+    ],
+    [
+     "BKN via detikSumut 28 Nov & Katadata 9 Des; tahap lain tetap (Kepala BKN via CNBC 21 Des)",
+     "Bold",
+     30,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TANGGAL 3",
+   "icon": "stopwatch",
+   "voice": [
+    [
+     "id",
+     "Lalu SKD, dua sampai dua puluh satu Februari. Waktumu tiga puluh enam hari."
+    ]
+   ],
+   "blocks": [
+    [
+     "SKD: 2-21 Feb 2027",
+     "ExtraBold",
+     84,
+     "ink"
+    ],
+    [
+     "36",
+     "ExtraBold",
+     200,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "hari lagi (dihitung dari 28 Des)",
+     "Bold",
+     48,
+     "ink"
+    ],
+    [
+     "lolos: TWK 65 · TIU 80 · TKP 166",
+     "ExtraBold",
+     54,
+     "green"
+    ],
+    [
+     "KepmenPANRB 674/2026 via CNBC Indonesia",
+     "Bold",
+     32,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "MULAI SEKARANG",
+   "icon": "otak",
+   "voice": [
+    [
+     "id",
+     "Jangan nunggu. Subscribe, tiap hari satu soal SKD plus pembahasan."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jangan tunggu 5 Jan",
+     "ExtraBold",
+     80,
+     "ink"
+    ],
+    [
+     "buat mulai belajar",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     16,
+     "ink"
+    ],
+    [
+     "Subscribe:",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "1 soal SKD tiap hari",
+     "ExtraBold",
+     84,
+     "alert"
+    ],
+    [
+     "+ pembahasan",
+     "Bold",
+     48,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}

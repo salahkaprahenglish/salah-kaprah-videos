@@ -1,0 +1,209 @@
+{
+ "theme": "peach",
+ "series": "ROAD TO NIP #12",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "UPDATE BKN",
+   "icon": "toa",
+   "voice": [
+    [
+     "id",
+     "Pendaftaran CPNS diperpanjang sampai dua puluh tujuh Desember."
+    ]
+   ],
+   "blocks": [
+    [
+     "Pendaftaran CPNS diperpanjang",
+     "ExtraBold",
+     72,
+     "ink"
+    ],
+    [
+     "sampai 27 Des",
+     "ExtraBold",
+     140,
+     "alert"
+    ],
+    [
+     "Kepala BKN via CNBC Indonesia, detikNews 21-22 Des",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "BELUM SUBMIT",
+   "icon": "orang_banyak",
+   "voice": [
+    [
+     "id",
+     "Data BKN: masih empat ratus enam puluh delapan ribu pelamar belum submit."
+    ]
+   ],
+   "blocks": [
+    [
+     "468.183",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "pelamar belum submit",
+     "ExtraBold",
+     64,
+     "ink"
+    ],
+    [
+     "data BKN 22 Des 10.00 via Liputan6 · hitungan sendiri",
+     "Bold",
+     32,
+     "muted"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Data BKN 22 Des",
+      "Orang"
+     ],
+     [
+      "Pilih formasi",
+      "3.381.119"
+     ],
+     [
+      "Sudah submit",
+      "2.912.936"
+     ]
+    ],
+    "highlight": [
+     2
+    ]
+   }
+  },
+  {
+   "chip": "PENTING",
+   "icon": "dokumen",
+   "voice": [
+    [
+     "id",
+     "Punya akun belum tentu melamar. Klik akhiri proses pendaftaran."
+    ]
+   ],
+   "blocks": [
+    [
+     "Punya akun ≠ melamar",
+     "ExtraBold",
+     84,
+     "alert"
+    ],
+    [
+     "klik Akhiri Proses Pendaftaran",
+     "ExtraBold",
+     62,
+     "green"
+    ],
+    [
+     "lalu cetak Kartu Pendaftaran · CNBC Indonesia 22 Des",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "TAHAP LAIN TETAP",
+   "icon": "stopwatch",
+   "voice": [
+    [
+     "id",
+     "Tahap lain tetap. Hasil administrasi lima Januari, SKD dua Februari."
+    ]
+   ],
+   "blocks": [
+    [
+     "Yang diperpanjang cuma pendaftaran",
+     "ExtraBold",
+     58,
+     "ink"
+    ],
+    [
+     "jadwal bisa berubah · Kepala BKN via CNBC Indonesia 21 Des",
+     "Bold",
+     32,
+     "muted"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Tahap",
+      "Tanggal"
+     ],
+     [
+      "Hasil administrasi",
+      "5-8 Jan 2027"
+     ],
+     [
+      "Masa sanggah",
+      "9-11 Jan 2027"
+     ],
+     [
+      "SKD",
+      "2-21 Feb 2027"
+     ]
+    ],
+    "highlight": [
+     3
+    ]
+   }
+  },
+  {
+   "chip": "LINK RESMI",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "Link resmi cuma SSCASN, gratis. Subscribe, dua puluh delapan Desember kita rangkum."
+    ]
+   ],
+   "blocks": [
+    [
+     "Link resmi, gratis:",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "sscasn.bkn.go.id",
+     "ExtraBold",
+     88,
+     "green"
+    ],
+    [
+     "",
+     "Bold",
+     16,
+     "ink"
+    ],
+    [
+     "Subscribe: 28 Des",
+     "ExtraBold",
+     80,
+     "alert"
+    ],
+    [
+     "rangkuman tanggal berikutnya",
+     "Bold",
+     52,
+     "ink"
+    ]
+   ]
+  }
+ ]
+}
