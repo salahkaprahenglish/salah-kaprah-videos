@@ -1,0 +1,241 @@
+{
+ "theme": "lilac",
+ "series": "LATIHAN SKD #11",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TKP",
+   "icon": "target",
+   "voice": [
+    [
+     "id",
+     "Lolos TKP butuh rata-rata tiga koma tujuh poin per soal."
+    ]
+   ],
+   "blocks": [
+    [
+     "Lolos TKP butuh",
+     "ExtraBold",
+     90,
+     "ink"
+    ],
+    [
+     "±3,7 poin per soal",
+     "ExtraBold",
+     116,
+     "alert"
+    ],
+    [
+     "dari maksimal 5 · soal TKP pertama di seri ini",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "ATURANNYA",
+   "icon": "kalkulator",
+   "voice": [
+    [
+     "id",
+     "Empat puluh lima soal, ambang lolos seratus enam puluh enam."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tiap pilihan bernilai 1-5 poin",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "rata-rata 3,69",
+     "ExtraBold",
+     110,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "per soal (166 : 45)",
+     "Bold",
+     46,
+     "muted"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "TKP",
+      "Angka"
+     ],
+     [
+      "Jumlah soal",
+      "45"
+     ],
+     [
+      "Skor maksimal",
+      "225"
+     ],
+     [
+      "Ambang lolos",
+      "166"
+     ]
+    ],
+    "highlight": [
+     3
+    ]
+   }
+  },
+  {
+   "chip": "SOAL",
+   "icon": "laptop",
+   "voice": [
+    [
+     "id",
+     "Tugas mendadak, padahal tugas lama tenggat besok. Pilih mana?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Atasan kasih tugas mendadak.",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "Tugas lamamu tenggat besok.",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     12,
+     "ink"
+    ],
+    [
+     "A. Tolak tugas baru",
+     "Bold",
+     52,
+     "ink"
+    ],
+    [
+     "B. Kerjakan dua-duanya seadanya",
+     "Bold",
+     52,
+     "ink"
+    ],
+    [
+     "C. Lapor tenggat, minta prioritas",
+     "Bold",
+     52,
+     "ink"
+    ],
+    [
+     "D. Oper ke rekan tanpa bilang",
+     "Bold",
+     52,
+     "ink"
+    ],
+    [
+     "soal buatan Pejuang NIP, bukan soal asli",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "POLA SKOR",
+   "icon": "lampu",
+   "voice": [
+    [
+     "id",
+     "Pola umumnya C: tanggung jawab dan terbuka. A dan D biasanya rendah."
+    ]
+   ],
+   "blocks": [
+    [
+     "Skor tertinggi (pola umum): C",
+     "ExtraBold",
+     72,
+     "green"
+    ],
+    [
+     "tanggung jawab + terbuka + ikut arahan",
+     "Bold",
+     50,
+     "ink"
+    ],
+    [
+     "A dan D biasanya skor rendah",
+     "Bold",
+     54,
+     "alert"
+    ],
+    [
+     "bukan kunci resmi; soal latihan buatan sendiri",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JANGAN KOSONG",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Soal kosong nol poin, jadi jawab semua. Subscribe, TKP berikutnya pelayanan publik."
+    ]
+   ],
+   "blocks": [
+    [
+     "Tidak dijawab = 0 poin",
+     "ExtraBold",
+     84,
+     "alert"
+    ],
+    [
+     "pilihan terendah tetap 1 poin",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "45",
+     "ExtraBold",
+     150,
+     "ink",
+     {
+      "count": true
+     }
+    ],
+    [
+     "poin minimal kalau semua dijawab",
+     "Bold",
+     50,
+     "ink"
+    ],
+    [
+     "Subscribe: TKP berikutnya pelayanan publik",
+     "Bold",
+     54,
+     "green"
+    ],
+    [
+     "KepmenPANRB 674/2026 via Liputan6 30 Nov & CNBC Indonesia",
+     "Bold",
+     30,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
