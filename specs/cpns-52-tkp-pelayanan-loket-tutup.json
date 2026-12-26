@@ -1,0 +1,86 @@
+{
+ "theme": "peach",
+ "series": "LATIHAN SKD #12",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TKP",
+   "icon": "jam",
+   "voice": [["id", "Lima menit sebelum loket tutup, warga datang."]],
+   "blocks": [
+    ["5 menit sebelum loket tutup,", "ExtraBold", 84, "ink"],
+    ["warga datang.", "ExtraBold", 120, "alert"],
+    ["latihan TKP: pelayanan publik", "Bold", 46, "muted"]
+   ]
+  },
+  {
+   "chip": "SOAL",
+   "icon": "dokumen",
+   "voice": [["id", "Warga mau berkasnya beres hari ini. Kamu pilih A, B, C, atau D?"]],
+   "blocks": [
+    ["Warga mau urus berkas hari ini.", "Bold", 54, "ink"],
+    ["", "Bold", 12, "ink"],
+    ["A. Minta datang besok saja", "Bold", 52, "ink"],
+    ["B. Layani, cek berkasnya dulu", "Bold", 52, "ink"],
+    ["C. Bilang sistem sedang error", "Bold", 52, "ink"],
+    ["D. Layani sambil cemberut", "Bold", 52, "ink"],
+    ["soal buatan Pejuang NIP, bukan soal asli", "Bold", 34, "muted"]
+   ]
+  },
+  {
+   "chip": "POLA SKOR",
+   "icon": "lampu",
+   "voice": [["id", "Pola umumnya B: ramah dan cekatan. C paling berisiko: tidak jujur."]],
+   "blocks": [
+    ["Skor tertinggi (pola umum): B", "ExtraBold", 70, "green"],
+    ["", "Bold", 10, "ink"],
+    ["bukan kunci resmi; soal latihan buatan sendiri", "Bold", 34, "muted"]
+   ],
+   "table": {
+    "rows": [
+     ["Pilihan", "Kesannya"],
+     ["B. layani + cek", "ramah, cekatan"],
+     ["D. cemberut", "kurang ramah"],
+     ["A. suruh besok", "menunda"],
+     ["C. bilang error", "tidak jujur"]
+    ],
+    "highlight": [1]
+   }
+  },
+  {
+   "chip": "KISI-KISI",
+   "icon": "buku",
+   "voice": [["id", "Pelayanan publik itu satu dari enam aspek TKP tahun ini."]],
+   "blocks": [
+    ["Pelayanan publik =", "Bold", 60, "ink"],
+    ["1 dari 6", "ExtraBold", 130, "alert", {"count": true}],
+    ["aspek TKP SKD CPNS 2026", "Bold", 54, "ink"]
+   ],
+   "table": {
+    "rows": [
+     ["Aspek TKP"],
+     ["Pelayanan publik"],
+     ["Jejaring kerja"],
+     ["Sosial budaya"],
+     ["Adaptasi TIK"],
+     ["Profesionalisme"],
+     ["Anti radikalisme"]
+    ],
+    "highlight": [1]
+   }
+  },
+  {
+   "chip": "KOMENTAR",
+   "icon": "komentar",
+   "voice": [["id", "Lolos TKP minimal seratus enam puluh enam. Kamu pilih apa? Tulis di komentar."]],
+   "blocks": [
+    ["Lolos TKP minimal", "Bold", 64, "ink"],
+    ["166", "ExtraBold", 150, "alert", {"count": true}],
+    ["dari 225 · 45 soal · tiap pilihan 1-5 poin", "Bold", 44, "ink"],
+    ["Kamu pilih A, B, C, atau D? Tulis di komentar", "Bold", 52, "green"],
+    ["KepmenPANRB 674/2026 via detikFinance 29 Nov, Liputan6 30 Nov & CNBC Indonesia", "Bold", 30, "muted"]
+   ]
+  }
+ ]
+}
