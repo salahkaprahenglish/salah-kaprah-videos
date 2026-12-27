@@ -1,0 +1,233 @@
+{
+ "theme": "sky",
+ "series": "ROAD TO NIP #13",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "HASIL ADMINISTRASI",
+   "icon": "kalender",
+   "voice": [
+    [
+     "id",
+     "Hasil administrasi CPNS keluar lima sampai delapan Januari."
+    ]
+   ],
+   "blocks": [
+    [
+     "Hasil administrasi CPNS",
+     "Bold",
+     70,
+     "ink"
+    ],
+    [
+     "5-8 Jan 2027",
+     "ExtraBold",
+     140,
+     "alert"
+    ],
+    [
+     "jadwal bisa berubah",
+     "Bold",
+     40,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "ARTINYA",
+   "icon": "dokumen",
+   "voice": [
+    [
+     "id",
+     "MS artinya lolos, lanjut SKD. TMS artinya belum memenuhi syarat."
+    ]
+   ],
+   "blocks": [
+    [
+     "Di akunmu nanti tertulis:",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     16,
+     "ink"
+    ],
+    [
+     "MS = lanjut SKD",
+     "ExtraBold",
+     96,
+     "green"
+    ],
+    [
+     "Memenuhi Syarat",
+     "Bold",
+     44,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     16,
+     "ink"
+    ],
+    [
+     "TMS = belum lolos",
+     "ExtraBold",
+     96,
+     "red"
+    ],
+    [
+     "Tidak Memenuhi Syarat",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "CARA CEK",
+   "icon": "laptop",
+   "voice": [
+    [
+     "id",
+     "Cek di sscasn: login, buka Resume Pendaftaran, baca keterangannya."
+    ]
+   ],
+   "blocks": [
+    [
+     "1. Buka sscasn.bkn.go.id",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "2. Login: NIK + password",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "3. Menu Resume Pendaftaran",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "4. Baca status + keterangan instansi",
+     "Bold",
+     54,
+     "green"
+    ],
+    [
+     "",
+     "Bold",
+     10,
+     "ink"
+    ],
+    [
+     "detikSumbagsel 22 Des, Katadata 22 Des, Bisnis.com 23 Des 2026",
+     "Bold",
+     30,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "CONTOH TMS",
+   "icon": "peringatan",
+   "voice": [
+    [
+     "id",
+     "Di Kemenhut, sebelas ribu lebih TMS sementara. Sering karena akreditasi tidak dicantumkan."
+    ]
+   ],
+   "blocks": [
+    [
+     "TMS sementara di Kemenhut",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "11.349",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "berkas, data 16 Des 2026",
+     "Bold",
+     46,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     10,
+     "ink"
+    ],
+    [
+     "Sering: akreditasi tidak dicantumkan",
+     "Bold",
+     50,
+     "ink"
+    ],
+    [
+     "ANTARA 16 Des 2026",
+     "Bold",
+     30,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "KALAU TMS",
+   "icon": "kotak_surat",
+   "voice": [
+    [
+     "id",
+     "TMS? Sanggah sembilan sampai sebelas Januari. Subscribe buat latihan SKD."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kalau TMS: masa sanggah",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "9-11 Jan 2027",
+     "ExtraBold",
+     120,
+     "alert"
+    ],
+    [
+     "lewat akun SSCASN · gratis, tanpa calo",
+     "Bold",
+     44,
+     "ink"
+    ],
+    [
+     "Subscribe: latihan SKD sampai hari ujian",
+     "Bold",
+     52,
+     "green"
+    ],
+    [
+     "Jadwal: surat BKN via Katadata 22 Des 2026 · bisa berubah",
+     "Bold",
+     30,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
