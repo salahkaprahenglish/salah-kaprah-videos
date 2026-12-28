@@ -1,0 +1,253 @@
+{
+ "theme": "mint",
+ "series": "LATIHAN SKD #13",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TIU",
+   "icon": "stopwatch",
+   "voice": [
+    [
+     "id",
+     "Ani enam jam, Budi tiga jam. Bareng? Bukan empat setengah."
+    ]
+   ],
+   "blocks": [
+    [
+     "Ani 6 jam, Budi 3 jam.",
+     "ExtraBold",
+     88,
+     "ink"
+    ],
+    [
+     "Bareng? Bukan 4,5 jam",
+     "ExtraBold",
+     108,
+     "alert"
+    ],
+    [
+     "soal TIU kerja bersama · 10 detik",
+     "Bold",
+     50,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SOAL",
+   "icon": "dokumen",
+   "voice": [
+    [
+     "id",
+     "Satu laporan, dikerjakan bareng. Berapa jam?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Ani: 1 laporan = 6 jam",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "Budi: 1 laporan = 3 jam",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "Dikerjakan bareng, berapa jam?",
+     "ExtraBold",
+     60,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     12,
+     "ink"
+    ],
+    [
+     "A. 1,5 jam",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "B. 2 jam",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "C. 3 jam",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "D. 4,5 jam",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "soal buatan Pejuang NIP, bukan soal asli",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "PEMBAHASAN",
+   "icon": "kalkulator",
+   "voice": [
+    [
+     "id",
+     "Per jam: seperenam tambah sepertiga, setengah. Jadi dua jam, B."
+    ]
+   ],
+   "blocks": [
+    [
+     "Hitung per jam, jangan dirata-rata",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "2 jam",
+     "ExtraBold",
+     150,
+     "green",
+     {
+      "count": true
+     }
+    ],
+    [
+     "jawaban B",
+     "Bold",
+     56,
+     "ink"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Siapa",
+      "Per jam"
+     ],
+     [
+      "Ani",
+      "1/6"
+     ],
+     [
+      "Budi",
+      "1/3 = 2/6"
+     ],
+     [
+      "Bareng",
+      "3/6 = 1/2"
+     ]
+    ],
+    "highlight": [
+     3
+    ]
+   }
+  },
+  {
+   "chip": "CARA CEPAT",
+   "icon": "lampu",
+   "voice": [
+    [
+     "id",
+     "Cepatnya: enam kali tiga, bagi enam tambah tiga. Dua."
+    ]
+   ],
+   "blocks": [
+    [
+     "Rumus cepat 2 orang:",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "(6 × 3) : (6 + 3)",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "= 18 : 9 = 2 jam",
+     "ExtraBold",
+     84,
+     "green"
+    ],
+    [
+     "",
+     "Bold",
+     14,
+     "ink"
+    ],
+    [
+     "Bareng pasti < 3 jam",
+     "Bold",
+     58,
+     "ink"
+    ],
+    [
+     "C dan D langsung gugur",
+     "ExtraBold",
+     72,
+     "alert"
+    ]
+   ]
+  },
+  {
+   "chip": "SUBSCRIBE",
+   "icon": "target",
+   "voice": [
+    [
+     "id",
+     "Lolos TIU minimal enam belas benar. Subscribe, berikutnya TWK."
+    ]
+   ],
+   "blocks": [
+    [
+     "Lolos TIU minimal",
+     "Bold",
+     64,
+     "ink"
+    ],
+    [
+     "16",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "soal benar dari 35",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "Subscribe: berikutnya soal TWK",
+     "Bold",
+     58,
+     "green"
+    ],
+    [
+     "KepmenPANRB 674/2026 via CNBC Indonesia",
+     "Bold",
+     32,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
