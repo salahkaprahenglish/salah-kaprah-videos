@@ -1,0 +1,262 @@
+{
+ "theme": "cream",
+ "series": "LATIHAN SKD #14",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "TWK",
+   "icon": "pohon",
+   "voice": [
+    [
+     "id",
+     "Bumi dan air itu bukan Pasal tiga puluh tiga ayat dua."
+    ]
+   ],
+   "blocks": [
+    [
+     "“Bumi dan air”",
+     "ExtraBold",
+     96,
+     "ink"
+    ],
+    [
+     "bukan Pasal 33 ayat (2)",
+     "ExtraBold",
+     100,
+     "alert"
+    ],
+    [
+     "soal TWK UUD 1945 · 10 detik",
+     "Bold",
+     52,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "SOAL",
+   "icon": "buku",
+   "voice": [
+    [
+     "id",
+     "Bumi, air, dan kekayaan alam dikuasai negara. Pasal berapa?"
+    ]
+   ],
+   "blocks": [
+    [
+     "“Bumi dan air dan kekayaan alam",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "yang terkandung di dalamnya dikuasai",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "oleh negara dan dipergunakan untuk",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "sebesar-besar kemakmuran rakyat.”",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     14,
+     "ink"
+    ],
+    [
+     "A. Pasal 33 ayat (1)",
+     "ExtraBold",
+     62,
+     "ink"
+    ],
+    [
+     "B. Pasal 33 ayat (2)",
+     "ExtraBold",
+     62,
+     "ink"
+    ],
+    [
+     "C. Pasal 33 ayat (3)",
+     "ExtraBold",
+     62,
+     "ink"
+    ],
+    [
+     "D. Pasal 34 ayat (1)",
+     "ExtraBold",
+     62,
+     "ink"
+    ],
+    [
+     "soal buatan Pejuang NIP, bukan soal asli",
+     "Bold",
+     34,
+     "muted"
+    ]
+   ]
+  },
+  {
+   "chip": "JAWABAN",
+   "icon": "centang",
+   "voice": [
+    [
+     "id",
+     "Jawabannya C, ayat tiga. Ayat dua soal cabang produksi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Jawaban C: Pasal 33 ayat (3)",
+     "ExtraBold",
+     70,
+     "green"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Pasal 33",
+      "Kata kunci"
+     ],
+     [
+      "ayat (1)",
+      "kekeluargaan"
+     ],
+     [
+      "ayat (2)",
+      "hajat hidup"
+     ],
+     [
+      "ayat (3)",
+      "bumi & air"
+     ]
+    ],
+    "highlight": [
+     3
+    ]
+   }
+  },
+  {
+   "chip": "KATA KUNCI",
+   "icon": "lampu",
+   "voice": [
+    [
+     "id",
+     "Kata kuncinya: sebesar-besar kemakmuran rakyat. Ayat empat dan lima tambahan Perubahan Keempat."
+    ]
+   ],
+   "blocks": [
+    [
+     "Kata kunci ayat (3):",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "“sebesar-besar",
+     "ExtraBold",
+     92,
+     "alert"
+    ],
+    [
+     "kemakmuran rakyat”",
+     "ExtraBold",
+     92,
+     "alert"
+    ],
+    [
+     "",
+     "Bold",
+     14,
+     "ink"
+    ],
+    [
+     "Ayat (1)-(3): sejak naskah asli",
+     "Bold",
+     54,
+     "ink"
+    ],
+    [
+     "Ayat (4)-(5): Perubahan Keempat",
+     "Bold",
+     54,
+     "ink"
+    ]
+   ]
+  },
+  {
+   "chip": "KUIS",
+   "icon": "komentar",
+   "voice": [
+    [
+     "id",
+     "Lolos TWK minimal tiga belas benar. Kuis: fakir miskin dipelihara negara, A atau B?"
+    ]
+   ],
+   "blocks": [
+    [
+     "Lolos TWK minimal",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "13 soal benar",
+     "ExtraBold",
+     110,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "",
+     "Bold",
+     12,
+     "ink"
+    ],
+    [
+     "Kuis: “Fakir miskin dan anak-anak",
+     "Bold",
+     50,
+     "ink"
+    ],
+    [
+     "terlantar dipelihara oleh negara.”",
+     "Bold",
+     50,
+     "ink"
+    ],
+    [
+     "A. Pasal 33 ayat (2)",
+     "ExtraBold",
+     60,
+     "ink"
+    ],
+    [
+     "B. Pasal 34 ayat (1)",
+     "ExtraBold",
+     60,
+     "ink"
+    ],
+    [
+     "UUD 1945 satu naskah (JDIH Kemenkeu) · KepmenPANRB 674/2026 via CNBC Indonesia",
+     "Bold",
+     30,
+     "muted"
+    ]
+   ]
+  }
+ ]
+}
