@@ -1,0 +1,250 @@
+{
+ "theme": "mint",
+ "series": "ROAD TO NIP #14",
+ "music": true,
+ "voice_mode": "id_edge",
+ "scenes": [
+  {
+   "chip": "ANGKA AKHIR",
+   "voice": [
+    [
+     "id",
+     "Tiga koma sembilan juta pelamar, buat seratus empat puluh dua ribu kursi."
+    ]
+   ],
+   "blocks": [
+    [
+     "3,9 juta pelamar.",
+     "ExtraBold",
+     140,
+     "alert"
+    ],
+    [
+     "142.954 kursi.",
+     "ExtraBold",
+     120,
+     "ink"
+    ],
+    [
+     "data BKN 28 Des 07.30 WIB",
+     "Bold",
+     44,
+     "muted"
+    ]
+   ],
+   "icon": "orang_banyak"
+  },
+  {
+   "chip": "SUBMIT",
+   "voice": [
+    [
+     "id",
+     "Yang submit tiga koma enam juta. Sisanya nggak diproses."
+    ]
+   ],
+   "blocks": [
+    [
+     "Yang submit",
+     "Bold",
+     76,
+     "ink"
+    ],
+    [
+     "3.635.414",
+     "ExtraBold",
+     140,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "93,2% dari pelamar",
+     "Bold",
+     56,
+     "muted"
+    ]
+   ],
+   "table": {
+    "rows": [
+     [
+      "Status",
+      "Jumlah"
+     ],
+     [
+      "Pelamar",
+      "3.900.143"
+     ],
+     [
+      "Submit",
+      "3.635.414"
+     ],
+     [
+      "Tidak submit",
+      "264.729"
+     ]
+    ],
+    "highlight": [
+     2
+    ]
+   },
+   "icon": "centang"
+  },
+  {
+   "chip": "FORMASI TURUN",
+   "voice": [
+    [
+     "id",
+     "Formasinya turun, karena formasi Kemenpora batal."
+    ]
+   ],
+   "blocks": [
+    [
+     "Formasi CPNS 2026",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "142.954",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "di 23 instansi",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "awalnya 154.052, formasi Kemenpora batal",
+     "Bold",
+     44,
+     "muted"
+    ],
+    [
+     "Kepala BKN via CNBC Indonesia 29 Des",
+     "Bold",
+     36,
+     "muted"
+    ]
+   ],
+   "icon": "gedung"
+  },
+  {
+   "chip": "PER KURSI",
+   "voice": [
+    [
+     "id",
+     "Rata-rata, satu kursi direbut dua puluh lima orang. Aslinya beda per jabatan dan lokasi."
+    ]
+   ],
+   "blocks": [
+    [
+     "Rata-rata per kursi",
+     "Bold",
+     72,
+     "ink"
+    ],
+    [
+     "±25 submit",
+     "ExtraBold",
+     150,
+     "alert",
+     {
+      "count": true
+     }
+    ],
+    [
+     "3.635.414 : 142.954 = 25,4",
+     "Bold",
+     48,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "rata-rata nasional;",
+     "Bold",
+     52,
+     "ink"
+    ],
+    [
+     "persaingan sebenarnya per jabatan & lokasi",
+     "Bold",
+     44,
+     "ink"
+    ]
+   ],
+   "icon": "kalkulator"
+  },
+  {
+   "chip": "BERIKUTNYA",
+   "voice": [
+    [
+     "id",
+     "SKD mulai dua Februari. Subscribe, latihan SKD tiap hari!"
+    ]
+   ],
+   "blocks": [
+    [
+     "Hasil administrasi: 5-8 Jan",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "SKD: 2-21 Feb 2027",
+     "Bold",
+     60,
+     "ink"
+    ],
+    [
+     "jadwal bisa berubah",
+     "Bold",
+     40,
+     "muted"
+    ],
+    [
+     "",
+     "Bold",
+     20,
+     "ink"
+    ],
+    [
+     "Subscribe!",
+     "ExtraBold",
+     140,
+     "alert"
+    ],
+    [
+     "latihan SKD tiap hari",
+     "Bold",
+     56,
+     "ink"
+    ],
+    [
+     "Sumber: BKN via detikFinance, CNBC Indonesia, Medcom",
+     "Bold",
+     32,
+     "muted"
+    ]
+   ],
+   "icon": "kalender"
+  }
+ ]
+}
